@@ -112,3 +112,17 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #00C2
 .login .btn.pri{--c:#00C2FF}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+/* ---------- tablet: mesma coluna única, mais larga e com letra maior ---------- */
+@media (min-width:700px){
+  html,body{font-size:18px}
+  .wrap,.top,.faixa .in{max-width:780px}
+  .wrap{padding-left:24px;padding-right:24px}
+  .chips{margin:0 -24px;padding-left:24px;padding-right:24px}
+  .q{padding:20px 22px}
+  .op{font-size:17.5px;min-height:56px}
+  .faixa .tt b{font-size:19px}
+  .placar{gap:18px}.placar strong{font-size:23px}.placar span{font-size:12.5px}
+  .radar{width:56px;height:56px}
+}
+@media (min-width:1100px){ .wrap,.top,.faixa .in{max-width:860px} }
