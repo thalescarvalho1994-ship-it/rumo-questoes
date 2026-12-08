@@ -94,10 +94,11 @@ async function sincroniza(forca) {
   try { await puxa(); await carregaLiberacao(); } catch (e) {}
   marcaSync(); desenha();
 }
+const textoSync = () => (pendente ? `${Object.keys(fila).length} a enviar` : navigator.onLine === false ? 'Sem internet' : 'Sincronizado');
 function marcaSync() {
   const el = document.querySelector('.sync'); if (!el) return;
-  el.classList.toggle('pend', pendente);
-  el.lastElementChild.textContent = pendente ? `${Object.keys(fila).length} a enviar` : 'Sincronizado';
+  el.classList.toggle('pend', pendente); el.classList.toggle('off', !pendente && navigator.onLine === false);
+  el.lastElementChild.textContent = textoSync();
 }
 
 /* ================= liberação: lê os checks do RUMO (sem alterar nada) ================= */
@@ -143,7 +144,6 @@ async function carregaBancos() {
   const bs = await Promise.all(nomes.map(n => fetch('questoes/' + encodeURIComponent(n), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)));
   BANCOS = bs.filter(b => b && b.sessao && Array.isArray(b.questoes))
     .sort((a, b) => (ORDEM.indexOf(a.materia) - ORDEM.indexOf(b.materia)) || a.sessao.localeCompare(b.sessao, 'pt', { numeric: true }));
-  if (BANCOS.length) gravar('rq.bancos', BANCOS);
 }
 const visiveis = () => BANCOS.filter(b => liberada(b.sessao));
 const banco = id => BANCOS.find(b => b.sessao === id);
@@ -185,7 +185,7 @@ function telaInicio() {
   const todasErr = bs.flatMap(b => b.questoes).filter(errou).length;
   const bloqueadas = BANCOS.length - bs.length;
   let h = `<header class="top"><div class="marca">${logo(34)}<div>RUMO Questões<small>PSCPP 2027</small></div></div>
-    <div class="sync${pendente ? ' pend' : ''}" role="status"><i></i><span>${pendente ? Object.keys(fila).length + ' a enviar' : 'Sincronizado'}</span></div></header><main class="wrap">`;
+    <div class="sync${pendente ? ' pend' : navigator.onLine === false ? ' off' : ''}" role="status"><i></i><span>${textoSync()}</span></div></header><main class="wrap">`;
   if (!LIB) h += `<p class="nada">Carregando suas sessões estudadas…</p>`;
   else if (!mats.length) h += `<p class="nada">Nenhuma sessão liberada ainda.<br>Marque uma sessão como estudada no RUMO e ela aparece aqui.</p>`;
   else {
@@ -363,13 +363,17 @@ async function inicia() {
   R = ler(kResp(), {}); fila = ler(kFila(), {}); pendente = Object.keys(fila).length > 0;
   tela = deHash();
   calculaLib(ler('rq.plano', null), ler('rq.blocos.' + sess.user.id, null));   // cópia guardada: abre na hora
-  BANCOS = ler('rq.bancos', []); desenha(true);
-  await Promise.all([carregaLiberacao(), carregaBancos()]); desenha();
+  try { localStorage.removeItem('rq.bancos'); } catch (e) {}
+  desenha(true);
+  await carregaBancos(); desenha();      // sem internet, as questões vêm da cópia guardada no aparelho
+  await carregaLiberacao(); desenha();
   sincroniza(true);
 }
 setInterval(() => { if (sess && document.visibilityState === 'visible') sincroniza(); }, 30000);
 document.addEventListener('visibilitychange', () => { if (sess && document.visibilityState === 'visible') sincroniza(); });
 window.addEventListener('online', () => sess && sincroniza(true));
+window.addEventListener('offline', marcaSync);
+if (navigator.serviceWorker) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 
 inicia();
 })();

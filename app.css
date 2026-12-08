@@ -23,6 +23,7 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #00C2
 .marca small{font-weight:600;color:var(--muted);font-size:14px;display:block;line-height:1.1}
 .sync{font-size:13px;color:var(--muted);display:flex;align-items:center;gap:6px;min-height:44px}
 .sync i{width:8px;height:8px;border-radius:50%;background:var(--ok);box-shadow:0 0 8px var(--ok)}
+.sync.off i{background:var(--muted);box-shadow:none}
 .sync.pend i{background:var(--warn);box-shadow:0 0 8px var(--warn)}
 
 /* ---------- linhas de menu (matérias e sessões) ---------- */
