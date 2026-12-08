@@ -1,7 +1,7 @@
 /* RUMO Questões: guarda o app e as questões para abrir sem internet.
    Login e respostas (Supabase) e a lista do GitHub não passam por aqui. */
-const V = 'rq-v3';
-const BASE = ['./', 'index.html', 'app.js', 'app.css', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'questoes/lista.json'];
+const V = 'rq-v4';
+const BASE = ['./', 'index.html', 'app.js', 'app.css', 'manifest.webmanifest', 'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png', 'questoes/lista.json', 'flashcards/lista.json'];
 const FONTE = 'https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap';
 
 self.addEventListener('install', e => {

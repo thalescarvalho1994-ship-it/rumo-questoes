@@ -127,3 +127,21 @@ button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #00C2
   .radar{width:56px;height:56px}
 }
 @media (min-width:1100px){ .wrap,.top,.faixa .in{max-width:860px} }
+
+/* ---------- flashcards ---------- */
+.fc-entra{margin:8px 0 0}
+.linha .fc-n{flex:none;color:var(--ink);min-width:50px;height:50px;border-radius:50%;border:4px solid var(--c);display:grid;place-items:center;font-weight:900;font-size:18px;box-shadow:0 0 14px rgba(0,194,255,.35)}
+.fc-top{justify-content:flex-end}
+.fc{background:var(--panel);border:1px solid var(--line2);border-top:4px solid var(--c);border-radius:16px;padding:22px 18px;margin:10px 0 14px;min-height:200px}
+.fc-frente{margin:0;font-size:19px;font-weight:800;white-space:pre-line;line-height:1.45}
+.fc-verso{margin-top:18px;padding-top:16px;border-top:1px dashed var(--line)}
+.fc-verso p{margin:0 0 8px;white-space:pre-line;font-size:17px}
+.fc-verso .fonte{font-size:14px;color:var(--muted);margin:0}
+.notas{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.nt{min-height:64px;border-radius:12px;border:1.5px solid var(--line);background:var(--panel);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:6px 4px}
+.nt b{font-size:15.5px;font-weight:900}.nt span{font-size:13px;color:var(--muted);font-weight:700}
+.nt.n1{border-color:var(--err)}.nt.n1 b{color:var(--err)}
+.nt.n2{border-color:var(--warn)}.nt.n2 b{color:var(--warn)}
+.nt.n3{border-color:#00C2FF}.nt.n3 b{color:#00C2FF}
+.nt.n4{border-color:var(--ok)}.nt.n4 b{color:var(--ok)}
+@media (min-width:700px){.fc{padding:28px 26px;min-height:260px}.fc-frente{font-size:21px}.fc-verso p{font-size:18.5px}.nt{min-height:72px}.nt b{font-size:17px}}

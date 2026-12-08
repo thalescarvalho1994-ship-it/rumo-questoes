@@ -55,46 +55,73 @@ async function rest(method, tabela, query, body, prefer) {
   return r.status === 204 ? null : r.json().catch(() => null);
 }
 
-/* ================= respostas: cópia no aparelho + fila de envio ================= */
-const kResp = () => 'rq.resp.' + sess.user.id, kFila = () => 'rq.fila.' + sess.user.id;
+/* ================= cópia no aparelho + fila de envio (respostas e flashcards) ================= */
+const CHAVE = { rq_respostas: 'qid', rq_cartoes: 'card_id', rq_revisoes: 'id' };
+const kResp = () => 'rq.resp.' + sess.user.id, kFila = () => 'rq.filas.' + sess.user.id;
+const kCart = () => 'rq.cart.' + sess.user.id, kRev = () => 'rq.rev.' + sess.user.id;
 let R = {};                 // qid -> {s, b, e, c, n, t}   (e = escolha, c = certa, n = vezes que errou)
-let fila = {};              // qid -> linha a enviar (só a mais nova de cada questão)
-let pendente = false;       // há algo na fila que não subiu
+let CS = {};                // card_id -> estado do cartão {ef, int, rep, lapsos, venc, t}
+let RV = {};                // id -> {card, dia, nota}   revisões dos últimos dias (limite diário)
+let F = { rq_respostas: {}, rq_cartoes: {}, rq_revisoes: {} };   // o que ainda não subiu
+let pendente = false;
+const nFila = () => Object.values(F).reduce((a, t) => a + Object.keys(t).length, 0);
 const linha = (qid, r) => ({ qid, sessao: r.s, bloco: r.b ?? null, escolha: r.e ?? null, certa: r.e == null ? null : !!r.c, erros: r.n || 0, updated_at: r.t });
+const salvaFila = () => gravar(kFila(), F);
 function registra(qid, r) {
-  R[qid] = r; fila[qid] = linha(qid, r);
-  gravar(kResp(), R); gravar(kFila(), fila); envia();
+  R[qid] = r; F.rq_respostas[qid] = linha(qid, r);
+  gravar(kResp(), R); salvaFila(); envia();
+}
+function registraCartao(id, est, nota) {
+  const t = new Date().toISOString(), rid = 'r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+  CS[id] = { ...est, t }; F.rq_cartoes[id] = { card_id: id, estado: CS[id], updated_at: t };
+  RV[rid] = { card: id, dia: hojeISO(), nota }; F.rq_revisoes[rid] = { id: rid, card_id: id, dia: hojeISO(), nota, em: t };
+  gravar(kCart(), CS); gravar(kRev(), RV); salvaFila(); envia();
 }
 let enviando = null;
 function envia() {
-  if (enviando) return enviando.then(() => (Object.keys(fila).length ? envia() : null));
+  if (enviando) return enviando.then(() => (nFila() ? envia() : null));
   enviando = (async () => {
-    const lote = Object.values(fila);
-    if (!lote.length) { pendente = false; return; }
-    try {
-      await rest('POST', 'rq_respostas', '?on_conflict=owner,qid', lote, 'resolution=merge-duplicates,return=minimal');
-      for (const l of lote) if (fila[l.qid] && fila[l.qid].updated_at === l.updated_at) delete fila[l.qid];
-      gravar(kFila(), fila); pendente = Object.keys(fila).length > 0;
-    } catch (e) { pendente = true; }
+    if (!nFila()) { pendente = false; return; }
+    let falhou = false;
+    for (const [tab, k] of Object.entries(CHAVE)) {
+      const lote = Object.values(F[tab]); if (!lote.length) continue;
+      try {
+        await rest('POST', tab, '?on_conflict=owner,' + k, lote, (tab === 'rq_revisoes' ? 'resolution=ignore-duplicates' : 'resolution=merge-duplicates') + ',return=minimal');
+        for (const l of lote) { const x = F[tab][l[k]]; if (x && (x.updated_at || x.em) === (l.updated_at || l.em)) delete F[tab][l[k]]; }
+        salvaFila();
+      } catch (e) { falhou = true; }
+    }
+    pendente = falhou || nFila() > 0;
   })().finally(() => { enviando = null; marcaSync(); });
   return enviando;
 }
 async function puxa() {
-  const rows = await rest('GET', 'rq_respostas', '?select=qid,sessao,bloco,escolha,certa,erros,updated_at');
+  const [rows, cs, rv] = await Promise.all([
+    rest('GET', 'rq_respostas', '?select=qid,sessao,bloco,escolha,certa,erros,updated_at'),
+    rest('GET', 'rq_cartoes', '?select=card_id,estado'),
+    rest('GET', 'rq_revisoes', '?select=id,card_id,dia,nota&dia=gte.' + somaDias(hojeISO(), -7)),
+  ]);
   const novo = {};
   for (const x of rows || []) novo[x.qid] = { s: x.sessao, b: x.bloco, e: x.escolha, c: x.certa, n: x.erros, t: x.updated_at };
-  for (const [qid, l] of Object.entries(fila)) novo[qid] = { s: l.sessao, b: l.bloco, e: l.escolha, c: l.certa, n: l.erros, t: l.updated_at };  // o que não subiu ainda manda
+  for (const [qid, l] of Object.entries(F.rq_respostas)) novo[qid] = { s: l.sessao, b: l.bloco, e: l.escolha, c: l.certa, n: l.erros, t: l.updated_at };  // o que não subiu ainda manda
   R = novo; gravar(kResp(), R);
+  const c2 = {}; for (const x of cs || []) c2[x.card_id] = x.estado;
+  for (const [id, l] of Object.entries(F.rq_cartoes)) c2[id] = l.estado;
+  CS = c2; gravar(kCart(), CS);
+  const r2 = {}; for (const x of rv || []) r2[x.id] = { card: x.card_id, dia: x.dia, nota: x.nota };
+  for (const [id, l] of Object.entries(F.rq_revisoes)) r2[id] = { card: l.card_id, dia: l.dia, nota: l.nota };
+  RV = r2; gravar(kRev(), RV);
 }
 let ultimaSync = 0;
 async function sincroniza(forca) {
   if (!forca && Date.now() - ultimaSync < 5000) return;
+  if (tela.v === 'flash' && fcVirado) return;          // não redesenha no meio de um cartão
   ultimaSync = Date.now();
   await envia();
   try { await puxa(); await carregaLiberacao(); } catch (e) {}
-  marcaSync(); desenha();
+  marcaSync(); if (!(tela.v === 'flash' && fcVirado)) desenha();
 }
-const textoSync = () => (pendente ? `${Object.keys(fila).length} a enviar` : navigator.onLine === false ? 'Sem internet' : 'Sincronizado');
+const textoSync = () => (pendente ? `${nFila()} a enviar` : navigator.onLine === false ? 'Sem internet' : 'Sincronizado');
 function marcaSync() {
   const el = document.querySelector('.sync'); if (!el) return;
   el.classList.toggle('pend', pendente); el.classList.toggle('off', !pendente && navigator.onLine === false);
@@ -128,20 +155,20 @@ const liberada = sessao => !!LIB && (LIB.ses.has(sessao) || LIB.uni.has(sessao))
 
 /* ================= bancos de questões (pasta questoes/) ================= */
 let BANCOS = [];    // [{materia, sessao, titulo, fonte_geral, questoes}]
-async function listaArquivos() {
-  let nomes = ler('rq.arquivos', null);
-  if (!nomes || Date.now() - (ler('rq.arquivosEm', 0)) > 10 * 60000) {
+async function listaArquivos(pasta) {
+  let nomes = ler('rq.arq.' + pasta, null);
+  if (!nomes || Date.now() - (ler('rq.arqEm.' + pasta, 0)) > 10 * 60000) {
     try {   // o GitHub informa o que há na pasta: basta pôr um .json novo lá
-      const r = await fetch(`https://api.github.com/repos/${REPO}/contents/questoes`, { signal: tempo() });
-      if (r.ok) { nomes = (await r.json()).filter(f => /\.json$/i.test(f.name) && f.name !== 'lista.json').map(f => f.name); gravar('rq.arquivos', nomes); gravar('rq.arquivosEm', Date.now()); }
+      const r = await fetch(`https://api.github.com/repos/${REPO}/contents/${pasta}`, { signal: tempo() });
+      if (r.ok) { nomes = (await r.json()).filter(f => /\.json$/i.test(f.name) && f.name !== 'lista.json').map(f => f.name); gravar('rq.arq.' + pasta, nomes); gravar('rq.arqEm.' + pasta, Date.now()); }
     } catch (e) {}
   }
-  if (!nomes) { try { nomes = await (await fetch('questoes/lista.json', { cache: 'no-cache' })).json(); } catch (e) { nomes = []; } }
+  if (!nomes) { try { nomes = await (await fetch(pasta + '/lista.json', { cache: 'no-cache' })).json(); } catch (e) { nomes = []; } }
   return nomes;
 }
+const baixa = (pasta, nomes) => Promise.all(nomes.map(n => fetch(pasta + '/' + encodeURIComponent(n), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)));
 async function carregaBancos() {
-  const nomes = await listaArquivos();
-  const bs = await Promise.all(nomes.map(n => fetch('questoes/' + encodeURIComponent(n), { cache: 'no-cache' }).then(r => (r.ok ? r.json() : null)).catch(() => null)));
+  const bs = await baixa('questoes', await listaArquivos('questoes'));
   BANCOS = bs.filter(b => b && b.sessao && Array.isArray(b.questoes))
     .sort((a, b) => (ORDEM.indexOf(a.materia) - ORDEM.indexOf(b.materia)) || a.sessao.localeCompare(b.sessao, 'pt', { numeric: true }));
 }
@@ -154,6 +181,97 @@ function placar(qs) {
   return { resp, ac, tot: qs.length, p: pct(ac, resp) };
 }
 const errou = q => R[q.id] && R[q.id].e != null && !R[q.id].c;
+
+
+/* ================= flashcards (pasta flashcards/) ================= */
+const FC_DIA = 40, FC_NOVOS = 10, SRS_MAX = 60;   // por dia; desses, vagas guardadas para cartões novos
+const pad = n => String(n).padStart(2, '0');
+const isoLocal = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const hojeISO = () => isoLocal(new Date());
+const somaDias = (s, n) => { const d = new Date(s + 'T12:00:00'); d.setDate(d.getDate() + n); return isoLocal(d); };
+const hashStr = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } h ^= h >>> 16; h = Math.imul(h, 2246822507); h ^= h >>> 13; h = Math.imul(h, 3266489909); h ^= h >>> 16; return h >>> 0; };
+/* intervalos (os mesmos do RUMO): Não sei = 1 dia · Difícil = 2 · Médio = 3–4 · Fácil = 5–6; nas revisões seguintes o intervalo cresce */
+function srsNext(c, nota, hoje, id) {
+  c = { ef: 2.5, int: 0, rep: 0, lapsos: 0, ...c };
+  const dEf = { 1: -0.2, 2: -0.15, 3: 0, 4: 0.1 }[nota], j = hashStr((id || '') + '|' + hoje + '|' + c.rep) % 2;
+  if (nota === 1) { c.int = 1; c.rep = 0; c.lapsos++; }
+  else {
+    if (nota === 2) c.int = c.rep === 0 ? 2 : Math.max(2, Math.round(c.int * 1.2));
+    else if (nota === 3) c.int = c.rep === 0 ? 3 + j : Math.max(3, Math.round(c.int * c.ef * 0.8));
+    else c.int = c.rep === 0 ? 5 + j : Math.max(5, Math.round(c.int * c.ef * 1.3));
+    if (c.rep > 0 && c.int >= 8) c.int += j ? 1 : 0;
+    c.int = Math.min(SRS_MAX, c.int); c.rep++;
+  }
+  c.ef = Math.min(3, Math.max(1.3, +(c.ef + dEf).toFixed(2))); c.venc = somaDias(hoje, c.int); delete c.t; return c;
+}
+let CARTOES = [];   // [{id, frente, verso, fonte, materia, sessao}]
+async function carregaCartoes() {
+  const fs_ = await baixa('flashcards', await listaArquivos('flashcards'));
+  CARTOES = fs_.filter(f => f && f.sessao && Array.isArray(f.cartoes))
+    .flatMap(f => f.cartoes.filter(c => c && c.id && c.frente).map(c => ({ ...c, materia: c.materia || f.materia, sessao: f.sessao, titulo: f.titulo })));
+}
+let fcSemente = 0, fcVirado = false;
+function filaDoDia() {
+  const hoje = hojeISO(), seed = hoje + '|' + fcSemente;
+  const lib = CARTOES.filter(c => liberada(c.sessao)), byId = new Map(lib.map(c => [c.id, c]));
+  const hj = Object.entries(RV).filter(([, r]) => r.dia === hoje).sort((a, b) => (a[0] < b[0] ? -1 : 1)).map(([, r]) => r);
+  const feitos = new Set(hj.map(r => r.card)), cont = {}; let ult = null;
+  for (const r of hj) { const c = byId.get(r.card); if (!c) continue; cont[c.materia] = (cont[c.materia] || 0) + 1; ult = c.materia; }
+  const novosFeitos = [...feitos].filter(id => CS[id] && CS[id].desde === hoje).length;   // cartões vistos pela 1ª vez hoje
+  const due = {}, novos = {}; let nDue = 0, nNovos = 0;
+  for (const c of lib) {
+    if (feitos.has(c.id)) continue;
+    const s = CS[c.id];
+    if (!s) { (novos[c.materia] = novos[c.materia] || []).push(c); nNovos++; }
+    else if (s.venc <= hoje) { (due[c.materia] = due[c.materia] || []).push(c); nDue++; }
+  }
+  const h = c => hashStr(c.id + '|' + seed), atras = somaDias(hoje, -3), velho = c => (CS[c.id].venc < atras ? 0 : 1);
+  Object.values(novos).forEach(l => l.sort((a, b) => h(a) - h(b)));
+  Object.values(due).forEach(l => l.sort((a, b) => (velho(a) - velho(b)) || (h(a) - h(b))));   // muito atrasados primeiro; o resto sorteado
+  const ds0 = [...new Set([...Object.keys(due), ...Object.keys(novos)])].sort((a, b) => hashStr(a + '|' + seed) - hashStr(b + '|' + seed));
+  const tem = (o, d) => !!(o[d] && o[d].length), fila = [], ct = { ...cont }; let k = feitos.size, nv = novosFeitos, last = ult;
+  while (k < FC_DIA) {   // nunca duas seguidas da mesma matéria (enquanto houver outra); a matéria menos vista hoje vem primeiro
+    let ds = ds0.filter(d => tem(due, d) || tem(novos, d)); if (!ds.length) break;
+    const alt = ds.filter(d => d !== last); if (alt.length) ds = alt;
+    const min = Math.min(...ds.map(d => ct[d] || 0)); ds = ds.filter(d => (ct[d] || 0) === min);
+    const d = ds[hashStr(seed + '|' + k) % ds.length];
+    const novo = tem(novos, d) && (!tem(due, d) || nv < Math.ceil(((k + 1) * FC_NOVOS) / FC_DIA));
+    const c = novo ? novos[d].shift() : due[d].shift(); if (novo) nv++;
+    fila.push(c); ct[d] = (ct[d] || 0) + 1; last = d; k++;
+  }
+  return { fila, feitos: feitos.size, due: nDue, novos: nNovos, lib: lib.length };
+}
+function nota(id, n) {
+  const c = CARTOES.find(x => x.id === id); if (!c) return;
+  const ant = CS[id], est = srsNext(ant || {}, n, hojeISO(), id);
+  est.desde = (ant && ant.desde) || hojeISO();
+  registraCartao(id, est, n);
+  fcVirado = false; desenha(true);
+}
+const diasTxt = n => (n === 1 ? '1 dia' : n + ' dias');
+function telaFlash() {
+  const r = filaDoDia(), c = r.fila[0], d = c ? c.materia : '';
+  const restam = r.fila.length;
+  let h = `<header class="faixa" style="${cor(d)}"><div class="in">
+    <button class="voltar" data-ir="inicio" aria-label="Voltar">${seta}</button>
+    <div class="tt"><small>${c ? esc(NOME[d] || d) : 'Flashcards'}</small><b>${c ? esc(c.sessao) : 'Revisão do dia'}</b></div>
+    <div class="placar" aria-label="${r.feitos} feitos hoje, faltam ${restam}">
+      <div><strong>${r.feitos}</strong><span>feitos</span></div><div><strong>${restam}</strong><span>faltam</span></div><div><strong>${FC_DIA}</strong><span>meta</span></div>
+    </div></div></header><main class="wrap" style="${cor(d)}">`;
+  if (!c) {
+    h += r.lib ? `<p class="nada">${r.feitos >= FC_DIA ? `Meta de hoje cumprida: ${FC_DIA} cartões.` : 'Nenhum cartão para hoje.'}<br>Volte amanhã para a próxima revisão.</p>`
+               : `<p class="nada">Nenhum cartão liberado ainda.<br>Os cartões aparecem quando a sessão deles tem check no RUMO.</p>`;
+    return h + '</main>';
+  }
+  const est = CS[c.id] || {}, prox = n => srsNext(est, n, hojeISO(), c.id).int;
+  h += `<div class="acoes fc-top"><button class="btn" data-acao="embaralhar">Embaralhar</button></div>
+    <article class="fc" aria-live="polite"><p class="fc-frente">${esc(c.frente)}</p>`;
+  if (fcVirado) h += `<div class="fc-verso"><p>${esc(c.verso)}</p>${c.fonte ? `<p class="fonte">${esc(c.fonte)}</p>` : ''}</div>`;
+  h += '</article>';
+  if (!fcVirado) h += `<button class="btn pri larga fc-mostra" data-acao="virar">Mostrar resposta</button>`;
+  else h += `<div class="notas">${[[1, 'Não sei'], [2, 'Difícil'], [3, 'Médio'], [4, 'Fácil']].map(([n, l]) => `<button class="nt n${n}" data-acao="nota" data-n="${n}" data-id="${esc(c.id)}"><b>${l}</b><span>${diasTxt(prox(n))}</span></button>`).join('')}</div>`;
+  return h + '</main>';
+}
 
 /* ================= desenho ================= */
 let tela = { v: 'inicio' };       // inicio | materia | sessao | erradas
@@ -186,6 +304,10 @@ function telaInicio() {
   const bloqueadas = BANCOS.length - bs.length;
   let h = `<header class="top"><div class="marca">${logo(34)}<div>RUMO Questões<small>PSCPP 2027</small></div></div>
     <div class="sync${pendente ? ' pend' : navigator.onLine === false ? ' off' : ''}" role="status"><i></i><span>${textoSync()}</span></div></header><main class="wrap">`;
+  if (LIB && CARTOES.length) {
+    const r = filaDoDia();
+    h += `<button class="linha fc-entra" style="--c:#00C2FF" data-ir="flash"><div class="txt"><b>Flashcards</b><span>${r.fila.length ? `${r.fila.length} para hoje` : r.lib ? 'Revisão de hoje feita' : 'Nenhum cartão liberado ainda'}${r.feitos ? `, ${r.feitos} feitos` : ''}</span></div><span class="fc-n">${r.fila.length}</span></button><h2 class="sec-t">Questões</h2>`;
+  }
   if (!LIB) h += `<p class="nada">Carregando suas sessões estudadas…</p>`;
   else if (!mats.length) h += `<p class="nada">Nenhuma sessão liberada ainda.<br>Marque uma sessão como estudada no RUMO e ela aparece aqui.</p>`;
   else {
@@ -272,7 +394,8 @@ function desenha(rolarTopo) {
   if (!sess) return;
   const y = window.scrollY;
   const t = tela;
-  $app.innerHTML = t.v === 'materia' ? telaMateria(t.d) : t.v === 'sessao' ? telaSessao(t.id, t.f) : t.v === 'erradas' ? telaErradas() : telaInicio();
+  if (t.v !== 'flash') fcVirado = false;
+  $app.innerHTML = t.v === 'flash' ? telaFlash() : t.v === 'materia' ? telaMateria(t.d) : t.v === 'sessao' ? telaSessao(t.id, t.f) : t.v === 'erradas' ? telaErradas() : telaInicio();
   window.scrollTo(0, rolarTopo ? 0 : y);
 }
 
@@ -282,11 +405,12 @@ function deHash() {
   if (v === 'm' && a) return { v: 'materia', d: a };
   if (v === 's' && a) return { v: 'sessao', id: a, f: b };
   if (v === 'erradas') return { v: 'erradas' };
+  if (v === 'f') return { v: 'flash' };
   return { v: 'inicio' };
 }
 function ir(alvo) {
   const [v, a, b] = alvo.split(':');
-  const h = v === 'materia' ? `#/m/${a}` : v === 'sessao' ? `#/s/${encodeURIComponent(a)}${b ? '/' + b : ''}` : v === 'erradas' ? '#/erradas' : '#/';
+  const h = v === 'materia' ? `#/m/${a}` : v === 'sessao' ? `#/s/${encodeURIComponent(a)}${b ? '/' + b : ''}` : v === 'erradas' ? '#/erradas' : v === 'flash' ? '#/f' : '#/';
   const trocaFiltro = v === 'sessao' && tela.v === 'sessao' && tela.id === a;
   if (trocaFiltro) history.replaceState(null, '', h); else { history.pushState(null, '', h); fundo++; }
   confirmar = false; fixas = null; tela = deHash(); desenha(true);
@@ -309,6 +433,9 @@ document.addEventListener('click', e => {
   if (a === 'cancelar') { confirmar = false; desenha(); }
   if (a === 'zerar') zerar();
   if (a === 'refazer') refazer();
+  if (a === 'virar') { fcVirado = true; desenha(); }
+  if (a === 'nota') nota(alvo.dataset.id, +alvo.dataset.n);
+  if (a === 'embaralhar') { fcSemente++; fcVirado = false; desenha(true); }
 });
 
 function achaQ(qid) { for (const b of BANCOS) { const q = b.questoes.find(x => x.id === qid); if (q) return [q, b]; } return []; }
@@ -360,12 +487,16 @@ function telaLogin() {
 /* ================= início ================= */
 async function inicia() {
   if (!sess) return telaLogin();
-  R = ler(kResp(), {}); fila = ler(kFila(), {}); pendente = Object.keys(fila).length > 0;
+  R = ler(kResp(), {}); CS = ler(kCart(), {}); RV = ler(kRev(), {});
+  F = { rq_respostas: {}, rq_cartoes: {}, rq_revisoes: {}, ...ler(kFila(), {}) };
+  const antiga = ler('rq.fila.' + sess.user.id, null);   // fila da versão anterior
+  if (antiga) { Object.assign(F.rq_respostas, antiga); salvaFila(); localStorage.removeItem('rq.fila.' + sess.user.id); }
+  pendente = nFila() > 0;
   tela = deHash();
   calculaLib(ler('rq.plano', null), ler('rq.blocos.' + sess.user.id, null));   // cópia guardada: abre na hora
   try { localStorage.removeItem('rq.bancos'); } catch (e) {}
   desenha(true);
-  await carregaBancos(); desenha();      // sem internet, as questões vêm da cópia guardada no aparelho
+  await Promise.all([carregaBancos(), carregaCartoes()]); desenha();      // sem internet, vêm da cópia guardada no aparelho
   await carregaLiberacao(); desenha();
   sincroniza(true);
 }
