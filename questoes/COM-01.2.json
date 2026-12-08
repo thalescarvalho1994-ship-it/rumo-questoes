@@ -1,0 +1,983 @@
+{
+ "materia": "COM",
+ "sessao": "COM-01.2",
+ "titulo": "SMCP: Glossary (termos gerais e de VTS)",
+ "fonte_geral": "IMO Standard Marine Communication Phrases (Res. A.918(22)), Glossary (PDF 18–26)",
+ "cor": "#FF8A3D",
+ "questoes": [
+  {
+   "id": "com012-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Dragging (of anchor)\n(2) Dredging (of anchor)\n(3) Adrift\n(4) Drifting\n\n( ) Movimento sem controle no mar sob influência de corrente, maré ou vento\n( ) Ferro movendo-se sobre o fundo involuntariamente, por não mais segurar o navio\n( ) Ferro movendo-se sobre o fundo para controlar o movimento do navio\n( ) Ser levado pelo vento, maré ou corrente",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 1 – 3",
+    "4 – 1 – 2 – 3",
+    "3 – 2 – 1 – 4",
+    "2 – 1 – 3 – 4",
+    "3 – 1 – 2 – 4"
+   ],
+   "correta": 4,
+   "comentario": "Dredging (arrastar o ferro de propósito) controla o movimento; dragging (garrar) é involuntário. No Glossary, Adrift é o \"movimento sem controle\" e Drifting é \"ser levado\" pelo vento, maré ou corrente.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18 e 20"
+  },
+  {
+   "id": "com012-02",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Durante uma atracação, o prático larga o ferro com pouco filame e o faz arrastar de propósito pelo fundo para controlar a proa. No VHF, essa situação é descrita como:",
+   "afirmativas": [],
+   "opcoes": [
+    "dragging the anchor",
+    "walking out the anchor",
+    "foul anchor",
+    "dredging the anchor",
+    "veering out the anchor"
+   ],
+   "correta": 3,
+   "comentario": "Dredging é mover o ferro sobre o fundo para controlar o movimento. Dragging é garrar (involuntário); foul anchor é ferro enrascado na própria amarra ou em obstrução; veer out é soltar mais amarra; walk out é arriar o ferro pelo molinete até livrar o escovém.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20"
+  },
+  {
+   "id": "com012-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Veer out (to) (of anchors)\n(2) Walk out (to) (of anchors)\n(3) Walk back (to)\n(4) Let go (to)\n\n( ) Soltar um comprimento maior de amarra\n( ) Inverter o molinete para aliviar a amarra (ease the cable)\n( ) Inverter o molinete para arriar o ferro até livrar o escovém, pronto para largar\n( ) Largar, soltar ferros ou cabos",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3 – 4",
+    "3 – 1 – 2 – 4",
+    "1 – 3 – 2 – 4",
+    "2 – 3 – 1 – 4",
+    "1 – 3 – 4 – 2"
+   ],
+   "correta": 2,
+   "comentario": "Walk back: inverter o molinete para aliviar a amarra. Let go: largar. Veer out: dar mais amarra. Walk out: descer o ferro até ficar claro do escovém e pronto para ser largado. A troca clássica é entre walk out e walk back.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21 e 25"
+  },
+  {
+   "id": "com012-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "No Glossary, \"backing (of wind)\" significa mudança da direção do vento:",
+   "afirmativas": [],
+   "opcoes": [
+    "no sentido anti-horário, por exemplo de norte para oeste.",
+    "constante em direção e velocidade, sem sentido definido.",
+    "no sentido anti-horário, por exemplo de norte para leste.",
+    "no sentido horário, por exemplo de norte para leste.",
+    "no sentido horário, por exemplo de norte para oeste."
+   ],
+   "correta": 0,
+   "comentario": "Backing é a rotação anti-horária (ex.: de N para W), oposta de veering, que é horária. Vento que muda constantemente de direção e velocidade é \"variable\".",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18 e 25"
+  },
+  {
+   "id": "com012-05",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete: ______ é a direção de onde, em geral, sopra o vento; ______ é o lado abrigado do navio; e ______ é o deslocamento lateral do navio, para sotavento, em relação ao rumo desejado.",
+   "afirmativas": [],
+   "opcoes": [
+    "Windward / Leeward / Heading",
+    "Windward / Leeward / Leeway",
+    "Leeway / Leeward / Windward",
+    "Windward / Leeway / Leeward",
+    "Leeward / Windward / Leeway"
+   ],
+   "correta": 1,
+   "comentario": "Windward = barlavento; Leeward = sotavento (lado abrigado); Leeway = abatimento. Heading é a direção para onde a proa aponta, não um deslocamento.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21 e 25"
+  },
+  {
+   "id": "com012-06",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Course\n(2) Course made good\n(3) Heading\n(4) Track\n\n( ) Rumo efetivamente obtido no fundo, considerados correntes, marés e abatimento\n( ) Caminho percorrido, ou a percorrer, entre uma posição e outra\n( ) Direção pretendida de movimento do navio através da água\n( ) Direção horizontal da proa em um dado momento, medida em graus no sentido horário a partir do norte",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1 – 4",
+    "2 – 4 – 1 – 3",
+    "4 – 2 – 1 – 3",
+    "1 – 4 – 2 – 3",
+    "2 – 4 – 3 – 1"
+   ],
+   "correta": 1,
+   "comentario": "Heading = proa no instante; Course = direção pretendida através da água; Track = derrota (caminho); Course made good = rumo no fundo após os efeitos de corrente, maré, vento e mar.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 21 e 24"
+  },
+  {
+   "id": "com012-07",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a definição INCORRETA, conforme o Glossary.",
+   "afirmativas": [],
+   "opcoes": [
+    "Give way: manter-se fora do caminho de outra embarcação.",
+    "Hampered vessel: embarcação com restrição à capacidade de manobra pela natureza de seu serviço.",
+    "Not under command (NUC): embarcação que, por circunstâncias excepcionais, não pode manobrar como exige o COLREG.",
+    "Vessel constrained by her draft: severamente restrita pelo calado quanto a desviar do rumo, face à profundidade e largura disponíveis.",
+    "Underway: embarcação que não está fundeada nem amarrada à terra, podendo estar encalhada."
+   ],
+   "correta": 4,
+   "comentario": "Underway descreve a embarcação que NÃO está fundeada, nem amarrada à terra, nem encalhada. As demais reproduzem o Glossary.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 21, 22 e 25"
+  },
+  {
+   "id": "com012-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Stand on (to)\n(2) Stand by (to)\n(3) Stand clear (to)\n(4) Give way\n\n( ) Manter rumo e velocidade\n( ) Manter-se fora do caminho de outra embarcação\n( ) Estar pronto para executar uma ordem\n( ) Manter um bote afastado do navio",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 2 – 3",
+    "4 – 1 – 2 – 3",
+    "1 – 4 – 3 – 2",
+    "1 – 2 – 4 – 3",
+    "3 – 4 – 2 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Stand clear (no sentido do Glossary) = manter o bote afastado; Stand on = manter rumo e velocidade; Give way = sair do caminho; Stand by = ficar de prontidão.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21 e 24"
+  },
+  {
+   "id": "com012-09",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em um comboio no canal, o navio da frente está muito distante e o VTS pede que você diminua essa distância aumentando sua velocidade. A expressão do Glossary para essa ação é:",
+   "afirmativas": [],
+   "opcoes": [
+    "stand on",
+    "drop back",
+    "close up",
+    "resume",
+    "proceed"
+   ],
+   "correta": 2,
+   "comentario": "Close up = diminuir a distância ao navio à frente aumentando a própria velocidade. Drop back é o contrário (aumentar a distância reduzindo a velocidade). Stand on é manter rumo e velocidade; proceed é seguir para uma posição; resume é reiniciar viagem, serviço ou busca.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19 e 20"
+  },
+  {
+   "id": "com012-10",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Spill\n(2) Overflow\n(3) Leaking\n(4) Flooding\n\n( ) Escape de óleo ou líquido de um tanque por transbordamento, expansão térmica, mudança de trim ou movimento do navio\n( ) Escape de líquidos de tubulações, caldeiras ou tanques, ou pequena entrada de água por avaria no casco\n( ) Grande entrada não controlada de água do mar no navio\n( ) Escape acidental de óleo etc. de navio ou contêiner para o mar",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 4 – 1",
+    "2 – 4 – 3 – 1",
+    "1 – 3 – 4 – 2",
+    "2 – 3 – 4 – 1",
+    "2 – 3 – 1 – 4"
+   ],
+   "correta": 3,
+   "comentario": "Flooding = alagamento (entrada grande e descontrolada); Leaking = vazamento ou pequena infiltração; Spill = derramamento acidental no mar; Overflow = transbordamento de tanque.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20, 21, 22 e 24"
+  },
+  {
+   "id": "com012-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "\"To have seawater flowing into the vessel due to hull damage, or hatches awash and not properly closed\" é a definição de:",
+   "afirmativas": [],
+   "opcoes": [
+    "leaking",
+    "beach",
+    "make water",
+    "flooding",
+    "stripping"
+   ],
+   "correta": 2,
+   "comentario": "Make water (fazer água) tem exatamente essa definição. Flooding é a entrada grande e descontrolada; leaking inclui escape para fora ou infiltração pequena; beach é varar o navio de propósito; stripping é o bombeamento final dos resíduos de um tanque.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 22"
+  },
+  {
+   "id": "com012-12",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre termos de avarias e salvamento do Glossary, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Beach (to) é levar o navio à praia para evitar que afunde em águas rasas.",
+    "Refloat (to) é retirar o navio após um encalhe, fazendo-o flutuar de novo.",
+    "Jettison (to) é lançar carga ao mar para aliviar o navio ou melhorar sua estabilidade em emergência.",
+    "Derelict é o navio destruído e afundado, que não flutua mais."
+   ],
+   "opcoes": [
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I é falsa: beach é encalhar de propósito para evitar que o navio afunde em águas PROFUNDAS. IV é falsa: derelict é o navio ainda flutuando, abandonado no mar; o navio destruído, afundado ou abandonado é wreck. II (refloat) e III (jettison) são verdadeiras.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 19, 21, 23 e 25"
+  },
+  {
+   "id": "com012-13",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Os significados abaixo pertencem aos termos \"cable\" e \"shackle\" no Glossary, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "shackle: elo em forma de U fechado por um pino, usado para conexões.",
+    "cable: cabo de aço ou fibra usado principalmente para amarrar o navio.",
+    "cable: corrente que liga o navio ao ferro.",
+    "shackle: comprimento de amarra de 15 braças.",
+    "cable: unidade de medida igual a seis pés."
+   ],
+   "correta": 4,
+   "comentario": "Seis pés é a braça (fathom). A medida \"cable\" vale cem braças, ou um décimo de milha náutica.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 20 e 24"
+  },
+  {
+   "id": "com012-14",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "O Comandante informa ter \"four shackles\" de amarra na água. Pelas definições do Glossary, esse comprimento corresponde a:",
+   "afirmativas": [],
+   "opcoes": [
+    "90 braças (540 pés).",
+    "60 braças (360 pés).",
+    "48 braças (288 pés).",
+    "60 braças (180 pés).",
+    "100 braças (600 pés)."
+   ],
+   "correta": 1,
+   "comentario": "Cada shackle mede 15 braças (fathoms) e cada braça, 6 pés. Logo 4 × 15 = 60 braças = 360 pés. 180 pés usa braça de 3 pés; 100 braças é um cable; 48 braças usa quartel de 12; 90 braças são seis shackles.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20 e 24"
+  },
+  {
+   "id": "com012-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Foul (of anchor)\n(2) Foul (of propeller)\n(3) Dragging (of anchor)\n\n( ) Cabo, arame ou rede enrolado no hélice\n( ) Ferro com a própria amarra enrolada nele, ou preso em uma obstrução\n( ) Ferro que se move sobre o fundo sem se querer",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "2 – 3 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Foul propeller: algo enrolado no hélice. Foul anchor: ferro enrascado. Dragging: ferro garrando.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20"
+  },
+  {
+   "id": "com012-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o Glossary, \"datum\" pode significar o plano de referência das profundidades das cartas. O outro significado é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o ponto em que o navio deve alterar o rumo no plano de viagem.",
+    "a posição inicial informada pelo navio no alerta de socorro.",
+    "a posição mais provável de um alvo de busca em um dado momento.",
+    "o rumo determinado pelo OSC para o início de uma busca.",
+    "a área em que ocorreu o acidente."
+   ],
+   "correta": 2,
+   "comentario": "Datum .1 = posição mais provável do alvo de busca num dado momento. As demais descrevem, respectivamente, dado do distress alert, initial course, scene e waypoint.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19"
+  },
+  {
+   "id": "com012-17",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a definição INCORRETA, relativa a busca e salvamento e ao GMDSS.",
+   "afirmativas": [],
+   "opcoes": [
+    "Recover (to): recolher náufragos.",
+    "Initial course: rumo determinado pelo OSC ou outra pessoa autorizada para o início de uma busca.",
+    "OSC: autoridade em terra que coordena as operações SAR em toda uma região de busca e salvamento.",
+    "MRCC: autoridade em terra responsável pela organização e coordenação das operações SAR em uma região.",
+    "Search speed: velocidade das embarcações em busca, determinada pelo OSC."
+   ],
+   "correta": 2,
+   "comentario": "OSC (On-Scene Co-ordinator) é a pessoa designada para coordenar as operações SAR em uma área especificada, na cena. A autoridade em terra para a região é o MRCC.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 21, 22 e 23"
+  },
+  {
+   "id": "com012-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "De acordo com o Glossary, um \"distress alert\" (GMDSS) é um sinal de rádio de um navio em perigo, dirigido automaticamente a um MRCC, informando:",
+   "afirmativas": [],
+   "opcoes": [
+    "posição, identificação, rumo e velocidade do navio e a natureza do perigo.",
+    "identificação, MMSI e porto de saída do navio e a hora do acidente.",
+    "posição, identificação e porto de destino do navio e o número de pessoas a bordo.",
+    "posição, calado e tipo de carga do navio e a natureza do perigo.",
+    "posição, identificação, rumo e velocidade do navio e a assistência requerida."
+   ],
+   "correta": 0,
+   "comentario": "A definição lista posição, identificação, rumo, velocidade e natureza do perigo. Destino, pessoas a bordo, assistência requerida, calado, carga e porto de saída não constam dela.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20"
+  },
+  {
+   "id": "com012-19",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) EPIRB\n(2) SART\n(3) DSC\n(4) MMSI\n\n( ) Chamada seletiva digital\n( ) Transponder de busca e salvamento\n( ) Maritime Mobile Service Identity\n( ) Radiobaliza indicadora de posição em emergência",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 2 – 1",
+    "3 – 2 – 4 – 1",
+    "2 – 3 – 4 – 1",
+    "4 – 2 – 3 – 1",
+    "3 – 1 – 4 – 2"
+   ],
+   "correta": 1,
+   "comentario": "MMSI é o número de identidade do serviço móvel marítimo; EPIRB, a radiobaliza de emergência; DSC, a chamada seletiva digital; SART, o transponder de busca e salvamento.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20, 22 e 23"
+  },
+  {
+   "id": "com012-20",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Muster list\n(2) Roll call\n(3) Assembly station\n(4) Lifeboat station\n\n( ) Conferência de quantas pessoas estão presentes, lendo em voz alta a relação de nomes\n( ) Relação de tripulantes e passageiros com suas funções em emergência ou exercício\n( ) Local no convés, refeitório etc. onde se reúnem conforme a tabela, ao soar o alarme correspondente\n( ) Lugar designado para reunião antes da ordem de embarcar nas baleeiras",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1 – 4",
+    "2 – 1 – 4 – 3",
+    "3 – 1 – 2 – 4",
+    "2 – 1 – 3 – 4",
+    "1 – 2 – 3 – 4"
+   ],
+   "correta": 3,
+   "comentario": "Roll call = chamada nominal; Lifeboat station = posto de baleeira; Muster list = tabela mestra; Assembly station = posto de reunião.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 22 e 23"
+  },
+  {
+   "id": "com012-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Segundo o Glossary, o sinal do \"general emergency alarm\" é formado por:",
+   "afirmativas": [],
+   "opcoes": [
+    "seis apitos curtos e um longo.",
+    "sete apitos longos e um curto.",
+    "um apito longo e sete curtos.",
+    "sete apitos curtos e dois longos.",
+    "sete apitos curtos e um longo."
+   ],
+   "correta": 4,
+   "comentario": "São sete apitos curtos seguidos de um longo (seven short blasts and one prolonged blast), dados no sistema sonoro do navio. As demais trocam número, duração ou ordem.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21"
+  },
+  {
+   "id": "com012-22",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Julgue (V) ou (F) conforme o Glossary da SMCP e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Damage control team é o grupo de tripulantes treinados para combater alagamentos.",
+    "(   ) Fire patrol é obrigatória em navios que transportam mais de 12 passageiros.",
+    "(   ) Fire monitor é um canhão portátil, levado ao local do incêndio por dois tripulantes.",
+    "(   ) Retreat signal é o sinal que ordena a uma equipe o retorno à sua base."
+   ],
+   "opcoes": [
+    "F – F – V – V",
+    "V – V – F – V",
+    "V – F – F – V",
+    "F – V – F – V",
+    "V – F – V – F"
+   ],
+   "correta": 2,
+   "comentario": "1ª V. 2ª F: a ronda de incêndio é obrigatória em navios com MAIS de 36 passageiros, e não 12. 3ª F: o fire monitor é um canhão FIXO de espuma, pó ou água. 4ª V.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20, 21 e 23"
+  },
+  {
+   "id": "com012-23",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Accommodation ladder\n(2) Boarding arrangements\n(3) Elongated spreader\n(4) Boarding speed\n\n( ) Degrau da escada de prático que impede que ela se torça\n( ) Velocidade ajustada à da lancha para o prático embarcar ou desembarcar com segurança\n( ) Todo o equipamento necessário à transferência segura do prático\n( ) Escada presa a uma plataforma no costado, com degraus planos e corrimãos",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 3 – 1",
+    "1 – 4 – 2 – 3",
+    "3 – 2 – 4 – 1",
+    "3 – 4 – 1 – 2",
+    "3 – 4 – 2 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Elongated spreader = travessão (degrau alongado) antitorção; Accommodation ladder = escada de portaló; Boarding speed = velocidade de embarque do prático; Boarding arrangements = conjunto dos meios (escada de prático, de portaló, hoist etc.).",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18 e 24"
+  },
+  {
+   "id": "com012-24",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Antes de passar sob uma ponte, o prático pergunta o \"air draft\" do navio. Ele quer saber a altura:",
+   "afirmativas": [],
+   "opcoes": [
+    "do convés principal ao topo do mastro.",
+    "da quilha ao ponto mais alto do navio.",
+    "da linha-d'água ao convés principal.",
+    "da linha-d'água ao ponto mais alto do navio.",
+    "da quilha à linha-d'água."
+   ],
+   "correta": 3,
+   "comentario": "Air draft é a altura da linha-d'água ao ponto mais alto da embarcação. Da quilha à linha-d'água é o draught (calado); as demais não correspondem à definição.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18"
+  },
+  {
+   "id": "com012-25",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Berth\n(2) Moor (to)\n(3) Blast\n(4) Blind sector\n\n( ) Espaço de segurança em torno de navio, rocha ou plataforma; ou local designado ao navio\n( ) Prender o navio com cabos a terra, ferros ou boias, ou ficar fundeado com os dois ferros\n( ) Área que o radar não varre por estar encoberta por superestrutura ou mastros\n( ) Sinal de apito dado pelo navio",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 4 – 3",
+    "1 – 2 – 3 – 4",
+    "2 – 1 – 4 – 3",
+    "3 – 2 – 4 – 1",
+    "4 – 2 – 1 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Blast = apito; Moor = amarrar (inclui ficar com os dois ferros na água); Blind sector = setor cego do radar; Berth tem os dois sentidos: espaço de segurança e berço/local do navio.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18 e 22"
+  },
+  {
+   "id": "com012-26",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "facil",
+   "enunciado": "São definições corretas do Glossary, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Capsize (to): virar, emborcar.",
+    "Abandon vessel (to): evacuar tripulação e passageiros após um perigo.",
+    "Disabled: navio avariado a ponto de não poder prosseguir viagem.",
+    "Survivor: pessoa que continua viva apesar de ter passado por situação de extremo perigo.",
+    "Casualty: avaria de equipamento que não envolve mortes."
+   ],
+   "correta": 4,
+   "comentario": "No Glossary, \"casualty\" significa caso de MORTE em acidente ou desastre marítimo. As demais estão corretas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 19 e 24"
+  },
+  {
+   "id": "com012-27",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Located\n(2) Reported\n(3) Off station\n(4) Unlit\n\n( ) Luz de boia ou farol inoperante\n( ) Em aviso aos navegantes: posição do objeto não confirmada\n( ) Em aviso aos navegantes: posição do objeto confirmada\n( ) Boia fora da posição cartografada",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1 – 4",
+    "4 – 2 – 1 – 3",
+    "4 – 1 – 2 – 3",
+    "4 – 3 – 1 – 2",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Off station = fora de posição; Reported = informado, sem confirmação; Unlit = apagado; Located = localizado, confirmado. Located e Reported são a inversão clássica.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 22, 23 e 25"
+  },
+  {
+   "id": "com012-28",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Um aviso informa que uma estação de rádio está \"off air\". Isso significa que as transmissões:",
+   "afirmativas": [],
+   "opcoes": [
+    "estão restritas, por ora, a mensagens de socorro e urgência.",
+    "estão sendo feitas apenas por aeronaves.",
+    "estão com sinal muito fraco, mas ainda podem ser ouvidas.",
+    "passaram a ser feitas em outra frequência.",
+    "foram interrompidas por falha, desligamento ou suspensão."
+   ],
+   "correta": 4,
+   "comentario": "Off air: quando as transmissões de uma estação quebraram, foram desligadas ou suspensas. Não significa sinal fraco, mudança de frequência ou restrição de tráfego.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 22"
+  },
+  {
+   "id": "com012-29",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Cardinal points\n(2) Half cardinal points\n(3) Cardinal buoy\n(4) Seamark\n\n( ) Auxílio à navegação colocado para servir de baliza ou advertência\n( ) Boia que indica um dos quatro pontos principais a partir de um ponto fixo, como um casco soçobrado\n( ) NE, SE, SW e NW\n( ) N, E, S e W",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 1 – 2",
+    "3 – 4 – 2 – 1",
+    "2 – 3 – 4 – 1",
+    "4 – 1 – 2 – 3",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Half cardinal points são os colaterais (NE, SE, SW, NW); cardinal points, os quatro principais; cardinal buoy, a boia cardinal; seamark, o sinal ou marca em geral.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 19, 21 e 23"
+  },
+  {
+   "id": "com012-30",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Search pattern\n(2) Safe working load\n(3) Safe working pressure\n(4) Safe speed\n\n( ) Carga máxima de trabalho de um equipamento de içamento\n( ) Padrão segundo o qual navios ou aeronaves conduzem uma busca coordenada\n( ) Velocidade que permite ação eficaz contra abalroamento e parar em distância adequada\n( ) Pressão máxima admissível nos mangotes de carga",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 1 – 2 – 3",
+    "2 – 3 – 4 – 1",
+    "2 – 1 – 4 – 3",
+    "2 – 4 – 1 – 3",
+    "3 – 1 – 4 – 2"
+   ],
+   "correta": 2,
+   "comentario": "SWL = carga de trabalho segura; Safe working pressure = pressão em mangotes; Safe speed = velocidade segura; Search pattern = padrão de busca (o Glossary diz que o IMOSAR oferece sete).",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 23"
+  },
+  {
+   "id": "com012-31",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Full speed\n(2) Manoeuvring speed\n(3) Fairway speed\n(4) Transit speed\n\n( ) Velocidade requerida para a passagem por um canal etc.\n( ) Maior velocidade possível do navio\n( ) Velocidade obrigatória em um canal de navegação\n( ) Velocidade reduzida, quando pode ser preciso usar as máquinas em curto prazo",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 3 – 1",
+    "3 – 1 – 4 – 2",
+    "1 – 4 – 3 – 2",
+    "4 – 1 – 3 – 2",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Fairway speed é MANDATÓRIA no canal; transit speed é a requerida para a passagem; full speed é a máxima; manoeuvring speed é a reduzida, de prontidão de máquinas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21 e 24; Glossary, VTS special terms, PDF 25"
+  },
+  {
+   "id": "com012-32",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "No Glossary da SMCP, \"speed of advance\" é:",
+   "afirmativas": [],
+   "opcoes": [
+    "a velocidade do navio ao longo da derrota planejada.",
+    "a velocidade das embarcações em busca, definida pelo OSC.",
+    "a velocidade de deslocamento do centro de uma tempestade.",
+    "a velocidade com que o navio se aproxima do navio à frente.",
+    "a velocidade do navio em relação ao fundo."
+   ],
+   "correta": 2,
+   "comentario": "Speed of advance é a velocidade com que se move o centro de uma tempestade. É pegadinha: a expressão sugere velocidade do navio (SOA em navegação), mas o Glossary dá outro sentido. Velocidade em busca definida pelo OSC é search speed.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 24"
+  },
+  {
+   "id": "com012-33",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Quanto a siglas e abreviaturas do Glossary, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "ETA: Estimated Time of Arrival.",
+    "VHF: Very High Frequency, de 3 a 30 MHz.",
+    "GMDSS: Global Maritime Distress and Safety System.",
+    "UTC: Universal Time Co-ordinated (GMT).",
+    "ETD: Estimated Time of Departure."
+   ],
+   "correta": 1,
+   "comentario": "No Glossary, VHF vai de 30 a 300 MHz. As demais siglas estão corretas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20, 21 e 25"
+  },
+  {
+   "id": "com012-34",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre CPA/TCPA, o Glossary define como:",
+   "afirmativas": [],
+   "opcoes": [
+    "alcance mínimo do radar abaixo do qual os alvos ficam em setor cego.",
+    "tempo e distância necessários para o navio parar em uma manobra de emergência.",
+    "limite estabelecido pelo COLREG a partir do qual se considera haver risco de abalroamento.",
+    "limite fixado pelo VTS para alertar quando dois navios se aproximarem demais em um canal.",
+    "limite definido pelo observador para alertar quando um alvo acompanhado se aproximar dentro dele."
+   ],
+   "correta": 4,
+   "comentario": "CPA/TCPA (ponto e tempo de maior aproximação): limite DEFINIDO PELO OBSERVADOR para dar alarme. Não é fixado pelo VTS nem pelo COLREG, e não se refere a setor cego ou distância de parada.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19"
+  },
+  {
+   "id": "com012-35",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Para evitar um abalroamento iminente, o navio inverte em emergência a máquina principal. No Glossary, essa manobra chama-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "stand on",
+    "crash-stop",
+    "drop back",
+    "check",
+    "rig move"
+   ],
+   "correta": 1,
+   "comentario": "Crash-stop é a reversão de emergência da(s) máquina(s) principal(is) para evitar colisão. Rig move é mudança de posição de plataforma; drop back é aumentar a distância reduzindo a velocidade; stand on é manter rumo e velocidade; check é verificar ou controlar a corrida de um cabo.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19"
+  },
+  {
+   "id": "com012-36",
+   "bloco": 2,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Sobre os dois sentidos de \"check (to)\" e termos de manobra de cabos, são corretas as definições abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Check (to): aumentar a velocidade com que um cabo está saindo.",
+    "Let go (to): soltar, largar ferros ou cabos.",
+    "Check (to): certificar-se de que o equipamento está em condições e de que tudo está correto e seguro.",
+    "Moor (to): fixar o navio em um lugar com cabos, ou fundeado com os dois ferros.",
+    "Tension winch: guincho que aplica tensão às espias para mantê-las tesas."
+   ],
+   "correta": 0,
+   "comentario": "No segundo sentido, check é REGULAR o movimento de um cabo ou amarra quando está correndo rápido demais, e não acelerá-lo. As demais estão corretas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 21, 22 e 24"
+  },
+  {
+   "id": "com012-37",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) COW\n(2) Stripping\n(3) Inert (to)\n(4) TEU\n\n( ) Reduzir o oxigênio de um tanque com gás inerte para evitar atmosfera explosiva\n( ) Limpeza dos tanques de carga com o próprio óleo cru, durante a descarga\n( ) Dimensão padrão de contêiner de vinte pés\n( ) Bombeamento final dos resíduos de um tanque",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 1 – 2",
+    "2 – 1 – 4 – 3",
+    "3 – 1 – 4 – 2",
+    "1 – 3 – 4 – 2",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Stripping = esgotamento final; TEU = Twenty Foot Equivalent Unit; COW = Crude Oil Washing; Inert = inertizar.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 21 e 24"
+  },
+  {
+   "id": "com012-38",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Compatibility (of goods)\n(2) Segregation (of goods)\n(3) IMO Class\n(4) Transhipment\n\n( ) Grupo de cargas perigosas ou poluentes classificado no Código IMDG\n( ) Separação de mercadorias que não podem ser estivadas juntas\n( ) Indica se diferentes mercadorias podem ser estivadas com segurança no mesmo espaço ou em porão adjacente\n( ) Transferência de mercadorias de um navio para outro fora de portos",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2 – 4",
+    "3 – 2 – 1 – 4",
+    "4 – 2 – 1 – 3",
+    "1 – 2 – 3 – 4",
+    "3 – 4 – 1 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Segregation = segregação; Transhipment = transbordo (fora de portos, na definição do Glossary); Compatibility = compatibilidade; IMO Class = classe IMDG.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 21 e 24"
+  },
+  {
+   "id": "com012-39",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "\"Shifting cargo\", para o Glossary, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "movimento longitudinal da carga, sobretudo conteinerizada, causado por arfagem ou trim.",
+    "transferência de carga de um navio para outro fora de portos.",
+    "transferência de carga de um porão para outro para corrigir o trim do navio.",
+    "movimento transversal da carga, sobretudo a granel, causado por balanço ou banda acentuada.",
+    "lançamento de carga ao mar para melhorar a estabilidade do navio."
+   ],
+   "correta": 3,
+   "comentario": "É o movimento TRANSVERSAL, especialmente de granéis, por balanço (rolling) ou banda. Transferência entre navios fora de portos é transhipment; lançamento ao mar é jettison.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 24"
+  },
+  {
+   "id": "com012-40",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Preventers\n(2) Union purchase\n(3) Slings\n(4) Hatchrails\n\n( ) Método de movimentação de carga com dois paus de carga, um sobre a escotilha e outro sobre o costado\n( ) Cabos, redes e outros meios para manusear carga geral\n( ) Cabos presos aos paus de carga para impedir que balancem durante a operação\n( ) Cabos apoiados em balaústres em torno de escotilha aberta, para evitar quedas",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3 – 4",
+    "3 – 2 – 1 – 4",
+    "2 – 3 – 4 – 1",
+    "2 – 3 – 1 – 4",
+    "1 – 3 – 2 – 4"
+   ],
+   "correta": 3,
+   "comentario": "Union purchase = aparelho conjugado de dois paus de carga; Hatchrails = proteção da escotilha aberta; Preventers = contra-amantilhos/retenidas dos paus de carga; Slings = lingas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21, 23, 24 e 25"
+  },
+  {
+   "id": "com012-41",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Julgue (V) ou (F) conforme o Glossary da SMCP e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Icing é o revestimento de gelo sobre um objeto, como o mastro ou a superestrutura.",
+    "(   ) List é a inclinação do navio no sentido longitudinal, para a proa ou para a popa.",
+    "(   ) Fumes são gases muitas vezes nocivos, produzidos por incêndios, produtos químicos ou combustível.",
+    "(   ) Bob-cat é um pequeno guindaste de convés usado para movimentar contêineres."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "F – F – V – V",
+    "F – V – F – V",
+    "V – F – F – F",
+    "V – V – V – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V. 2ª F: no Glossary, list é a inclinação para BB ou BE (adernamento), e não no sentido longitudinal. 3ª V. 4ª F: bob-cat é uma pequena máquina de lagartas com lâmina, para distribuir granéis nos porões, e não um guindaste de contêineres.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 21 e 22"
+  },
+  {
+   "id": "com012-42",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Escort\n(2) Convoy\n(3) Close-coupled towing\n(4) Rendez-vous\n\n( ) Reboque no gelo polar por rebocador quebra-gelo com entalhe na popa que recebe a proa do rebocado\n( ) Encontro entre embarcações, normalmente combinado por rádio, em área ou posição definida\n( ) Acompanhar um navio para estar disponível em caso de necessidade\n( ) Grupo de navios que navegam juntos, por exemplo em canal ou no gelo",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 1 – 2",
+    "3 – 4 – 1 – 2",
+    "3 – 4 – 2 – 1",
+    "2 – 4 – 1 – 3",
+    "1 – 4 – 3 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Convoy = comboio; Rendez-vous = encontro marcado; Escort = escolta; Close-coupled towing = reboque acoplado no gelo.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 20 e 23"
+  },
+  {
+   "id": "com012-43",
+   "bloco": 2,
+   "tipo": "EXCETO",
+   "nivel": "facil",
+   "enunciado": "São definições corretas, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Proceed (to): navegar para uma posição ou continuar a viagem.",
+    "Disembark (to): sair de uma embarcação.",
+    "Resume (to): reiniciar uma viagem, um serviço ou uma busca.",
+    "Embark (to): ir para bordo de uma embarcação.",
+    "Destination: porto de onde o navio partiu."
+   ],
+   "correta": 4,
+   "comentario": "Destination é o porto PARA onde o navio se destina. As demais estão corretas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 19, 20 e 23"
+  },
+  {
+   "id": "com012-44",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) PA-system\n(2) Standing orders\n(3) Station\n(4) Briefing\n\n( ) Informação explicativa concisa à tripulação ou aos passageiros\n( ) Ordens do Comandante que o oficial de quarto deve cumprir\n( ) Lugar ou funções atribuídas a cada pessoa a bordo\n( ) Alto-falantes para difundir informações de um ponto central, em geral o passadiço",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 1 – 3",
+    "4 – 2 – 3 – 1",
+    "1 – 2 – 3 – 4",
+    "4 – 3 – 2 – 1",
+    "2 – 4 – 3 – 1"
+   ],
+   "correta": 1,
+   "comentario": "Standing orders = ordens permanentes; Station = posto; PA-system = sistema de fonoclama; Briefing = instrução breve.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 18, 23 e 24"
+  },
+  {
+   "id": "com012-45",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a definição INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Launch (to): arriar, por exemplo, baleeiras à água.",
+    "Operational: pronto para uso imediato.",
+    "Inoperative: que não está funcionando.",
+    "Restricted area: área vedada a qualquer tripulante.",
+    "Escape route: caminho claramente marcado a seguir em uma emergência."
+   ],
+   "correta": 3,
+   "comentario": "Restricted area é onde, por segurança, a entrada só é permitida a TRIPULANTES AUTORIZADOS, não proibida a todos. As demais estão corretas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 20, 21, 22 e 23"
+  },
+  {
+   "id": "com012-46",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos do Glossary da SMCP às definições e assinale a sequência correta.\n(1) Polluter\n(2) Oil clearance\n(3) Spill control gear\n(4) Ordnance exercise\n\n( ) Navio que emite substâncias nocivas no ar ou derrama óleo no mar\n( ) Exercício de tiro naval\n( ) Equipamento antipoluição para combater derramamentos acidentais\n( ) Recolhimento do óleo da superfície da água",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 3 – 2",
+    "4 – 1 – 3 – 2",
+    "2 – 4 – 3 – 1",
+    "3 – 4 – 1 – 2",
+    "1 – 4 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Oil clearance = recolhimento de óleo (skimming); Ordnance exercise = exercício de tiro; Polluter = poluidor; Spill control gear = material de controle de derramamento.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 22 e 24"
+  },
+  {
+   "id": "com012-47",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Os termos \"hoist\" e \"take off\", no sentido dado pelo Glossary, relacionam-se a operações com:",
+   "afirmativas": [],
+   "opcoes": [
+    "reboque: cabo do guincho do rebocador e largada do reboque.",
+    "helicópteros: cabo para içar ou arriar pessoas e decolagem do convés.",
+    "praticagem: guincho da escada de prático e afastamento da lancha.",
+    "carga: aparelho de içar volumes e retirada da carga do porão.",
+    "baleeiras: cabo do turco para arriar o bote e desatracação do costado."
+   ],
+   "correta": 1,
+   "comentario": "No Glossary, hoist é, \"aqui\", o cabo usado por helicópteros para içar ou arriar pessoas, e take off é decolar do convés (helicóptero). Hoist também aparece entre os boarding arrangements como meio de transferência do prático, mas a definição do verbete é a do helicóptero.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 21 e 24"
+  },
+  {
+   "id": "com012-48",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No radar, o termo \"target\" (alvo) designa:",
+   "afirmativas": [],
+   "opcoes": [
+    "o navio que o operador pretende ultrapassar.",
+    "a posição mais provável de um objeto procurado.",
+    "o ponto da derrota planejada em que o navio deve guinar.",
+    "o eco gerado, por exemplo, por um navio na tela do radar.",
+    "a área do radar encoberta pela superestrutura."
+   ],
+   "correta": 3,
+   "comentario": "Target é o eco na tela. Posição mais provável de um alvo de busca é datum; ponto de guinada é waypoint; área encoberta é blind sector.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 24"
+  },
+  {
+   "id": "com012-49",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete conforme os VTS special terms (termos especiais de VTS).\n______ é a marca ou posição em que o navio deve se reportar à estação VTS local; ______ é a marca ou lugar em que o navio passa a ficar obrigado a um procedimento de entrada, trânsito ou escolta; e ______ é a autorização do VTS para o navio prosseguir sob condições especificadas.",
+   "afirmativas": [],
+   "opcoes": [
+    "Reporting point / Receiving point / Traffic clearance",
+    "Reporting point / Receiving point / Fairway speed",
+    "Receiving point / Reporting point / Traffic clearance",
+    "Reporting point / Waypoint / Traffic clearance",
+    "Reference line / Receiving point / Traffic lane"
+   ],
+   "correta": 0,
+   "comentario": "Reporting point = ponto de informe; Receiving point = ponto a partir do qual o procedimento é obrigatório; Traffic clearance = liberação de tráfego. A inversão entre reporting e receiving é a pegadinha. Waypoint é termo do plano de viagem.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 2 VTS special terms, PDF 25 e 26"
+  },
+  {
+   "id": "com012-50",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre os termos de VTS e de roteamento, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Fairway é a parte navegável de uma via navegável.",
+    "Inshore Traffic Zone (ITZ) é a área entre o limite voltado para o mar de um esquema de separação de tráfego e o alto-mar.",
+    "Reference line é a linha apresentada nas telas de radar do VTS e/ou nas cartas eletrônicas que separa o canal para navios que entram e que saem.",
+    "Traffic lane é a área com limites definidos em que se estabelece tráfego em mão dupla."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "II é falsa: a ITZ fica entre o limite do esquema de separação voltado para TERRA e a costa adjacente. IV é falsa: a traffic lane é a área em que o tráfego é de mão ÚNICA. I e III são verdadeiras.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 2 VTS special terms, PDF 25 e 26"
+  },
+  {
+   "id": "com012-51",
+   "bloco": 2,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Segundo o Glossary, uma \"separation zone / line\" pode separar os elementos abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "uma via de tráfego da área marítima adjacente.",
+    "vias de tráfego em que os navios seguem em direções opostas.",
+    "vias designadas a classes de navios que seguem na mesma direção.",
+    "o canal (fairway) da área de fundeio dos navios que aguardam prático.",
+    "vias de tráfego em que os navios seguem em direções quase opostas."
+   ],
+   "correta": 3,
+   "comentario": "A definição cobre vias em direções opostas ou quase opostas, via e área marítima adjacente, e vias de classes particulares de navios na mesma direção. Não menciona separação entre canal e fundeadouro.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 2 VTS special terms, PDF 26"
+  },
+  {
+   "id": "com012-52",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre VTS.",
+   "afirmativas": [],
+   "opcoes": [
+    "VTS area é a área abrangida pelo esquema de separação de tráfego (TSS).",
+    "VTS são serviços destinados a melhorar a segurança e a eficiência do tráfego e a proteger o meio ambiente.",
+    "TSS é uma medida de roteamento para separar fluxos opostos de tráfego, com o estabelecimento de vias.",
+    "Traffic clearance é a autorização do VTS para o navio prosseguir sob condições especificadas.",
+    "Reference line permite que navios que entram e saem passem uns pelos outros com segurança."
+   ],
+   "correta": 0,
+   "comentario": "VTS area é a área CONTROLADA por um centro ou estação VTS, e não a área do esquema de separação. As demais estão corretas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 2 VTS special terms, PDF 25 e 26"
+  },
+  {
+   "id": "com012-53",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O plano de viagem indica posições pelas quais o navio deve passar ou nas quais deve alterar o rumo, e há ainda um ponto em que ele é obrigado a informar sua posição ao VTS. Esses dois conceitos são, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "track e reporting point",
+    "datum e reporting point",
+    "waypoint e reporting point",
+    "reporting point e waypoint",
+    "waypoint e receiving point"
+   ],
+   "correta": 2,
+   "comentario": "Waypoint é a posição por onde passar ou alterar o rumo segundo o plano de viagem; reporting point é onde se deve reportar ao VTS. Receiving point inicia procedimento obrigatório; track é o caminho; datum é posição de busca ou plano de referência.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Glossary, 1 General terms, PDF 25; IMO SMCP (Res. A.918(22)), Glossary, 2 VTS special terms, PDF 25"
+  }
+ ]
+}

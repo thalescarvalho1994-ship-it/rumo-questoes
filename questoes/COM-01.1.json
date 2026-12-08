@@ -1,0 +1,533 @@
+{
+ "materia": "COM",
+ "sessao": "COM-01.1",
+ "titulo": "SMCP: Introduction e General (procedimentos)",
+ "fonte_geral": "IMO Standard Marine Communication Phrases (Res. A.918(22)), Introduction e General (PDF 11–17)",
+ "cor": "#FF8A3D",
+ "questoes": [
+  {
+   "id": "com011-01",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Segundo a Introduction, a IMO SMCP foi compilada com os propósitos abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "auxiliar as instituições de ensino marítimo a atingir os objetivos da própria SMCP.",
+    "padronizar a linguagem usada a bordo de embarcações com tripulações multilíngues.",
+    "padronizar a linguagem usada na navegação no mar, em acessos a portos, hidrovias e portos.",
+    "servir como manual técnico com instruções operacionais para as manobras do navio.",
+    "contribuir para maior segurança da navegação e da condução do navio."
+   ],
+   "correta": 3,
+   "comentario": "O texto diz expressamente que a SMCP, por ser uma coletânea de frases, NÃO deve ser vista como manual técnico de instruções operacionais. As outras quatro opções reproduzem os propósitos listados no início da Introduction.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 1, PDF 11"
+  },
+  {
+   "id": "com011-02",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre a relação da IMO SMCP com outras normas, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Em caso de divergência, as frases da SMCP prevalecem sobre o RIPEAM.",
+    "Nas comunicações externas, o uso das frases deve obedecer estritamente aos procedimentos radiotelefônicos do Radio Regulations da UIT (ITU).",
+    "A SMCP atende aos requisitos das Convenções STCW e SOLAS relativos às comunicações verbais.",
+    "A SMCP foi concebida para substituir o Código Internacional de Sinais nas comunicações por rádio."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I é falsa: as frases não substituem nem contradizem o RIPEAM/COLREG 1972, as regras locais ou as recomendações da IMO sobre roteamento. IV é falsa: também não pretendem substituir o Código Internacional de Sinais. II (uso externo em estrita conformidade com os procedimentos radiotelefônicos do Radio Regulations da UIT) e III (atende STCW e SOLAS quanto às comunicações verbais) são verdadeiras.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 1, PDF 11"
+  },
+  {
+   "id": "com011-03",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "facil",
+   "enunciado": "Complete conforme a Introduction.\nAs frases da SMCP devem ser usadas ______ de preferência a outras expressões de sentido semelhante; como exigência mínima, os usuários devem ______ nas situações pertinentes.",
+   "afirmativas": [],
+   "opcoes": [
+    "somente nas comunicações externas / ater-se a elas o mais fielmente possível",
+    "tão frequentemente quanto possível / adaptá-las livremente ao próprio vocabulário",
+    "somente quando solicitado pelo VTS / conhecer o significado de cada uma delas",
+    "tão frequentemente quanto possível / ater-se a elas o mais fielmente possível",
+    "somente em situações de emergência / reproduzi-las palavra por palavra"
+   ],
+   "correta": 3,
+   "comentario": "O uso deve ser feito \"as often as possible\", em preferência a outras formulações, e o mínimo exigido é aderir o mais de perto possível às frases. Não há restrição a emergências, a comunicações externas ou a pedido do VTS, nem autorização para adaptação livre.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 1, PDF 11"
+  },
+  {
+   "id": "com011-04",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "A SMCP é dividida segundo dois critérios. Associe e assinale a sequência correta.\n(1) Quanto à aplicação\n(2) Quanto ao status no âmbito da STCW\n\n( ) Part A\n( ) External Communication Phrases (comunicações externas)\n( ) Part B\n( ) On-board Communication Phrases (comunicações a bordo)",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 2 – 1 – 1",
+    "2 – 1 – 2 – 1",
+    "2 – 1 – 1 – 2",
+    "1 – 1 – 2 – 2",
+    "1 – 2 – 1 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Quanto à aplicação, a divisão é em frases de comunicação externa e de comunicação a bordo; quanto ao status na STCW 1978 revisada, em Part A e Part B.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 2, PDF 11"
+  },
+  {
+   "id": "com011-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Sobre a Part A e a Part B da SMCP, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "A Part B é suplementar à Part A e também útil para o ensino de inglês marítimo.",
+    "A Part A trata apenas de comunicações externas, sem frases para uso a bordo.",
+    "A Part B chama a atenção para outras frases padronizadas de segurança usadas a bordo.",
+    "A Part A foi enriquecida com frases essenciais de manobra e segurança da navegação, sobretudo para quando o prático está no passadiço.",
+    "A Part A pode ser considerada a substituta do Standard Marine Navigational Vocabulary (SMNV) de 1985."
+   ],
+   "correta": 1,
+   "comentario": "A Part A cobre as comunicações externas, mas é enriquecida com frases essenciais de manobra e segurança para comunicação a bordo, especialmente com o prático no passadiço. As demais afirmações estão no item 2 da Introduction.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 2, PDF 11"
+  },
+  {
+   "id": "com011-06",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre a SMCP no ensino e treinamento marítimo, julgue (V) ou (F) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A SMCP pretende constituir um programa completo de inglês marítimo.",
+    "(   ) A Part A, em particular, deve ser parte indispensável de qualquer currículo destinado a atender às exigências correspondentes da STCW.",
+    "(   ) A SMCP deve ser ensinada e aprendida em sua totalidade, independentemente da função do aluno.",
+    "(   ) O ensino deve basear-se na prática no ambiente marítimo, com métodos modernos de ensino de línguas."
+   ],
+   "opcoes": [
+    "V – V – F – F",
+    "V – F – V – F",
+    "F – V – V – V",
+    "F – F – F – V",
+    "F – V – F – V"
+   ],
+   "correta": 4,
+   "comentario": "A 1ª é falsa: a SMCP não pretende ser um programa completo de inglês marítimo. A 2ª é verdadeira. A 3ª é falsa: deve ser ensinada seletivamente, conforme as necessidades de cada usuário, e não integralmente. A 4ª é verdadeira: o ensino deve basear-se na prática do ambiente marítimo, com métodos modernos de ensino de línguas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 3, PDF 12"
+  },
+  {
+   "id": "com011-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A SMCP aplica a chamada block language (linguagem em bloco), que usa com parcimônia ou omite palavras como the, a/an e is/are. Segundo a Introduction, ela é aplicada nas frases para:",
+   "afirmativas": [],
+   "opcoes": [
+    "emergências e outras situações sob pressão de tempo ou estresse, e nos avisos aos navegantes.",
+    "comunicações a bordo com tripulações multilíngues, exclusivamente na Part B.",
+    "todas as comunicações externas, inclusive as de rotina, mas nunca nas comunicações a bordo.",
+    "ordens de leme e de máquinas, exclusivamente quando há prático a bordo.",
+    "comunicações de rotina com o VTS e a atalaia, sendo evitada nas situações de emergência."
+   ],
+   "correta": 0,
+   "comentario": "A linguagem em bloco é aplicada nas frases para emergências e outras situações que se desenvolvem sob considerável pressão de tempo ou estresse psicológico, bem como em avisos aos navegantes (navigational warnings); os usuários podem ser flexíveis quanto a isso. As demais restrições não existem no texto.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 4, PDF 12"
+  },
+  {
+   "id": "com011-08",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "facil",
+   "enunciado": "São características comunicativas da SMCP, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "oferecer uma frase para cada evento.",
+    "estruturar frases correspondentes com uma parte invariável idêntica mais uma parte variável.",
+    "evitar formas contraídas.",
+    "dar respostas completas a perguntas do tipo sim/não.",
+    "usar sinônimos para reforçar mensagens importantes."
+   ],
+   "correta": 4,
+   "comentario": "A SMCP EVITA sinônimos (\"avoiding synonyms\"). As outras quatro são características listadas no item 4. Para reforçar parte importante usa-se a palavra \"Repeat\", não um sinônimo.",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 4, PDF 12"
+  },
+  {
+   "id": "com011-09",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe as convenções tipográficas da SMCP ao seu significado.\n(1) ( )  parênteses\n(2) /  barra oblíqua\n(3) ...  reticências\n(4) ~  til\n\n( ) trecho que pode ser acrescentado, quando pertinente\n( ) local onde a informação pertinente deve ser preenchida\n( ) precede palavras ou frases que podem ser usadas após a frase padrão ou associadas a ela\n( ) itens alternativos",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 3 – 2",
+    "1 – 3 – 4 – 2",
+    "2 – 3 – 4 – 1",
+    "1 – 2 – 4 – 3",
+    "1 – 3 – 2 – 4"
+   ],
+   "correta": 1,
+   "comentario": "Barra oblíqua indica alternativas; parênteses, parte que pode ser acrescentada; til precede palavras ou frases que podem seguir ou acompanhar a frase padrão; reticências marcam onde preencher a informação. (As letras em itálico entre parênteses indicam o tipo de informação pedida.)",
+   "fonte": "IMO SMCP (Res. A.918(22)), Introduction, item 5, PDF 12"
+  },
+  {
+   "id": "com011-10",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "facil",
+   "enunciado": "Em uma chamada por VHF, você percebe dificuldades de linguagem e quer indicar que a SMCP deve ser usada. A mensagem prevista é:",
+   "afirmativas": [],
+   "opcoes": [
+    "\"Advise you change to IMO Standard Marine Communication Phrases.\"",
+    "\"Please speak IMO Standard Marine Navigational Vocabulary.\"",
+    "\"Please use IMO Standard Marine Communication Phrases.\"",
+    "\"Say again with IMO Standard Marine Communication Phrases.\"",
+    "\"You should use IMO Standard Marine Communication Phrases.\""
+   ],
+   "correta": 2,
+   "comentario": "A frase do item Procedure é \"Please use IMO Standard Marine Communication Phrases\", respondida com \"I will use IMO Standard Marine Communication Phrases\". SMNV é o vocabulário antigo; \"Advise you change to\" é para canal VHF; \"should\" é palavra ambígua a evitar; \"Say again\" pede repetição. Já caiu (2008, q37).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 1, PDF 13"
+  },
+  {
+   "id": "com011-11",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada dígito à pronúncia prevista na SMCP.\n(1) 3\n(2) 4\n(3) 5\n(4) 9\n\n( ) FIFE\n( ) NINER\n( ) FOWER\n( ) TREE",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 1 – 2",
+    "3 – 4 – 2 – 1",
+    "3 – 2 – 4 – 1",
+    "1 – 4 – 2 – 3",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 1,
+   "comentario": "9 = NINER, 5 = FIFE, 3 = TREE e 4 = FOWER. Os demais: 0 ZEERO, 1 WUN, 2 TOO, 6 SIX, 7 SEVEN, 8 AIT e 1000 TOUSAND.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 2.2, PDF 13"
+  },
+  {
+   "id": "com011-12",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Sobre a soletração (spelling) na SMCP, assinale o par INCORRETO.",
+   "afirmativas": [],
+   "opcoes": [
+    "Número 8 – pronúncia \"EIT-ER\"",
+    "Letra S – código \"Sierra\"",
+    "Número 0 – pronúncia \"ZEERO\"",
+    "Letra J – código \"Juliet\"",
+    "Número 1000 – pronúncia \"TOUSAND\""
+   ],
+   "correta": 0,
+   "comentario": "O 8 pronuncia-se \"AIT\". Os demais pares estão na tabela: zero ZEERO, thousand TOUSAND, S Sierra e J Juliet.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 2, PDF 13"
+  },
+  {
+   "id": "com011-13",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "facil",
+   "enunciado": "Os seguintes são Message Markers (marcadores de mensagem) previstos na SMCP, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Order (ordem)",
+    "Request (solicitação)",
+    "Advice (conselho)",
+    "Intention (intenção)",
+    "Answer (resposta)"
+   ],
+   "correta": 0,
+   "comentario": "Os oito marcadores são Instruction, Advice, Warning, Information, Question, Answer, Request e Intention. \"Order\" não está na lista; o marcador correspondente a uma determinação é \"Instruction\".",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 3, PDF 14"
+  },
+  {
+   "id": "com011-14",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre as respostas (responses) na SMCP, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Resposta afirmativa a uma pergunta: \"Yes ...\", seguida da frase apropriada completa.",
+    "Se a informação pedida não estiver imediatamente disponível, responde-se \"No information\".",
+    "\"Stand by\" é seguido do intervalo de tempo em que a informação estará disponível.",
+    "Ao concordar com um ADVICE, basta responder \"Roger\"."
+   ],
+   "opcoes": [
+    "Apenas II e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "II é falsa: se a informação não está disponível de imediato, diz-se \"Stand by\" seguido do intervalo de tempo; \"No information\" é para informação que não pode ser obtida. IV é falsa: a resposta deve repetir o conselho por extenso (\"I will not ...\"/\"I will ...\"), não apenas \"Roger\". I e III são verdadeiras. A frase de III com \"Stand by\" já caiu (2008, q37).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 4, PDF 14"
+  },
+  {
+   "id": "com011-15",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "O VTS transmite: \"ADVICE. Do not overtake the vessel North of you.\" Você vai cumprir o conselho. A resposta, conforme a SMCP, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "\"I cannot overtake the vessel North of me.\"",
+    "\"Yes, I will not overtake.\"",
+    "\"I will not overtake the vessel North of you.\"",
+    "\"I will not overtake the vessel North of me.\"",
+    "\"I will not overtake the vessel South of me.\""
+   ],
+   "correta": 3,
+   "comentario": "É o próprio exemplo da SMCP: repete-se o conselho por extenso, ajustando a pessoa (\"of you\" vira \"of me\"). \"Yes\" serve para perguntas e a forma encurtada não repete o conselho; \"cannot\" indicaria impossibilidade (resposta negativa); \"South\" inverte a posição. Atenção: no gabarito de 2006 (q51) a frase com \"North of you\" foi marcada como correta, o que diverge do exemplo do texto da resolução.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 4.5, PDF 14"
+  },
+  {
+   "id": "com011-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio derivando com falha de máquina, sem perigo imediato para a vida ou a embarcação, precisa anunciar uma mensagem de urgência. Depois, a estação costeira transmite um aviso de segurança à navegação. Os sinais que antecedem essas duas mensagens são, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "MAYDAY e PAN PAN",
+    "MAYDAY e SECURITE",
+    "PAN PAN e SECURITE",
+    "SECURITE e PAN PAN",
+    "PAN PAN e WARNING"
+   ],
+   "correta": 2,
+   "comentario": "MAYDAY anuncia mensagem de socorro (distress), PAN PAN de urgência e SECURITE de segurança. WARNING é marcador de mensagem, não o sinal de segurança. A classificação do caso como urgência foi dada no enunciado.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 5, PDF 14"
+  },
+  {
+   "id": "com011-17",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe as respostas à pergunta \"How do you read (me)?\".\n(1) bad / one\n(2) poor / two\n(3) fair / three\n(4) good / four\n\n( ) weak (fraco)\n( ) good (bom)\n( ) barely perceptible (mal perceptível)\n( ) fairly good (razoavelmente bom)",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2 – 4",
+    "2 – 3 – 1 – 4",
+    "3 – 4 – 1 – 2",
+    "2 – 4 – 1 – 3",
+    "1 – 4 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "bad/one = mal perceptível; poor/two = fraco; fair/three = razoavelmente bom; good/four = bom. O nível excellent/five corresponde a \"very good\".",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 6.1, PDF 15"
+  },
+  {
+   "id": "com011-18",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "A estação pede que você permaneça na escuta no canal 14 e você aceita. A resposta padrão é:",
+   "afirmativas": [],
+   "opcoes": [
+    "\"Standing by on VHF Channel fourteen.\"",
+    "\"Stand by on VHF Channel one-four.\"",
+    "\"Standing by on VHF Channel one-four.\"",
+    "\"Changing to VHF Channel one-four.\"",
+    "\"I am ready on VHF Channel one-four.\""
+   ],
+   "correta": 2,
+   "comentario": "Quem aconselha usa \"Stand by on VHF Channel ...\"; quem aceita responde \"Standing by on VHF Channel ...\". \"Changing to\" aceita uma mudança de canal; \"I am ready\" não é a frase prevista; o número do canal é dito dígito por dígito (one-four). A frase com \"Stand by on VHF channel one-four\" já caiu (2011, q68).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 6.2, PDF 15"
+  },
+  {
+   "id": "com011-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Você transmitiu \"My present speed is 14 knots\", mas a velocidade correta é 12 nós. A forma padrão de corrigir é:",
+   "afirmativas": [],
+   "opcoes": [
+    "\"... mistake. Correction, my present speed is one-two knots.\"",
+    "\"... say again. Correction, my present speed is one-two knots.\"",
+    "\"... mistake. Repeat, my present speed is one-two knots.\"",
+    "\"... correction, my present speed is one-two knots.\"",
+    "\"... mistake. Correction, my present speed is twelve knots.\""
+   ],
+   "correta": 0,
+   "comentario": "Diz-se \"Mistake ...\" seguido de \"Correction ...\" com a parte corrigida, e os números em dígitos separados (one-two). Omitir \"mistake\" é a pegadinha clássica; \"Repeat\" serve para reforçar parte importante; \"Say again\" pede ao outro que repita; \"twelve\" contraria a regra dos números. Já caiu (2011, q68).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 7, PDF 15"
+  },
+  {
+   "id": "com011-20",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Para reforçar uma parte importante da própria mensagem, diz-se ______; para pedir que o interlocutor repita o que não foi bem ouvido, diz-se ______.",
+   "afirmativas": [],
+   "opcoes": [
+    "\"Correction\" / \"Say again (please)\"",
+    "\"I say again\" / \"Repeat your last\"",
+    "\"Repeat\" / \"How do you read me?\"",
+    "\"Say again\" / \"Repeat (please)\"",
+    "\"Repeat\" / \"Say again (please)\""
+   ],
+   "correta": 4,
+   "comentario": "\"Repeat\" é seguido da parte que se quer salvaguardar (ex.: \"Do not overtake - repeat - do not overtake\"). Mensagem não bem ouvida: \"Say again (please)\". Inverter os dois é o erro mais comum; \"Correction\" corrige erro.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 9, PDF 15"
+  },
+  {
+   "id": "com011-21",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Quanto à pronúncia de números na SMCP, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Em uma ordem de leme, 20 graus é falado \"two-zero\".",
+    "O número 150 é falado \"one-five-zero\".",
+    "Um calado de 12.6 m, repetido para reforço, é dito \"one-two decimal six metres\".",
+    "O número 2.5 pode ser falado \"two point five\".",
+    "O número 2.5 pode ser falado \"two decimal five\"."
+   ],
+   "correta": 0,
+   "comentario": "Nos ângulos de leme (wheel orders) diz-se o número inteiro: \"Twenty\", \"Fifteen\". A regra geral, para os demais números, é dígito por dígito, e o decimal pode ser \"decimal\" ou \"point\". Já caiu (2011, q68: \"Port two-zero\" foi considerada errada).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 10, PDF 16"
+  },
+  {
+   "id": "com011-22",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio informa: \"My position is two-three degrees five-seven minutes zero-four-five degrees two-nine decimal six minutes.\" Quanto à SMCP, a mensagem está:",
+   "afirmativas": [],
+   "opcoes": [
+    "incorreta, porque a posição só pode ser dada por marcação e distância de uma marca.",
+    "incorreta, porque não se admitem decimais de minuto.",
+    "correta, porque os hemisférios são subentendidos pela área de navegação.",
+    "incorreta, porque graus e minutos não devem ser falados dígito por dígito.",
+    "incompleta, porque faltam as indicações North/South e East/West."
+   ],
+   "correta": 4,
+   "comentario": "Latitude e longitude são expressas em graus e minutos (com decimais, se necessário), Norte ou Sul do Equador e Leste ou Oeste de Greenwich. Números são ditos em dígitos separados, a posição também pode ser dada por latitude e longitude, e decimais de minuto são admitidos. Já caiu (2008, q37).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 11.1, PDF 16"
+  },
+  {
+   "id": "com011-23",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "De bordo, você marca o farol Big Head aos 317° verdadeiros, a 2,4 milhas náuticas. Ao informar sua posição em relação ao farol, conforme a SMCP, a frase correta é:",
+   "afirmativas": [],
+   "opcoes": [
+    "\"My position bearing one-three-seven degrees from Big Head lighthouse, distance two decimal four nautical miles.\"",
+    "\"My position bearing three-one-seven degrees from Big Head lighthouse, distance two decimal four nautical miles.\"",
+    "\"My position bearing two-two-seven degrees from Big Head lighthouse, distance two decimal four nautical miles.\"",
+    "\"My position bearing zero-four-three degrees from Big Head lighthouse, distance two decimal four nautical miles.\"",
+    "\"My position bearing one-three-seven degrees to Big Head lighthouse, distance two decimal four nautical miles.\""
+   ],
+   "correta": 0,
+   "comentario": "Quando a posição se refere a uma marca, a marcação é a da posição A PARTIR DA marca (FROM), em 360°, do norte verdadeiro. É a recíproca da observada de bordo: 317° − 180° = 137°. Usar 317° repete a marcação do farol visto do navio; \"to\" inverte o referencial; 227° e 043° são contas erradas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 11.2 e 12, PDF 16"
+  },
+  {
+   "id": "com011-24",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre marcações (bearings) e rumos (courses) na SMCP, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A marcação é dada em notação de 360° a partir do norte verdadeiro, salvo indicação em contrário, exceto nas marcações relativas.",
+    "As marcações só podem ser dadas a partir da marca, nunca a partir do navio.",
+    "As marcações relativas são mais frequentemente referidas ao través de BB ou BE.",
+    "Os rumos são expressos em notação de 360° a partir do norte (verdadeiro, salvo indicação), podendo-se declarar se são para a marca (TO) ou a partir dela (FROM)."
+   ],
+   "opcoes": [
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "II é falsa: as marcações podem ser tanto A PARTIR DA marca quanto A PARTIR DO navio (ex.: \"Pilot boat is bearing 215 degrees from you\"); apenas o navio que informa a própria posição deve sempre marcar a partir da marca. III é falsa: marcações relativas são mais frequentemente referidas à bochecha de BB ou BE. I e IV são verdadeiras.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 12 e 13, PDF 16"
+  },
+  {
+   "id": "com011-25",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na SMCP, a informação \"My speed is one-two knots\", sem qualquer complemento, significa velocidade:",
+   "afirmativas": [],
+   "opcoes": [
+    "segura (safe speed).",
+    "de avanço (speed of advance).",
+    "na superfície (through the water).",
+    "no fundo (over the ground).",
+    "de manobra (manoeuvring speed)."
+   ],
+   "correta": 2,
+   "comentario": "Sem outra indicação, a velocidade é a que se desenvolve através da água. Para a velocidade no fundo diz-se \"ground speed\". Manoeuvring, safe speed e speed of advance são termos do Glossary com outros sentidos.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 15, PDF 17"
+  },
+  {
+   "id": "com011-26",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Sobre distâncias, horas e nomes geográficos na SMCP, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "O cabo (cable) corresponde a um décimo de milha.",
+    "As horas devem ser expressas no formato de 24 horas em UTC.",
+    "A unidade de distância pode ser omitida quando for a milha náutica.",
+    "Se for usada hora local em portos, isso deve ser claramente declarado.",
+    "Se um nome geográfico não for compreendido, devem ser dadas latitude e longitude."
+   ],
+   "correta": 2,
+   "comentario": "A unidade deve SEMPRE ser declarada. As demais estão corretas; os nomes usados devem ser os da carta ou do Roteiro (Sailing Directions) em uso.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 14, 16 e 17, PDF 17"
+  },
+  {
+   "id": "com011-27",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "A SMCP aponta palavras ambíguas que já causaram acidentes. Associe cada frase a evitar com a substituta correta.\n(1) \"May I enter the fairway?\"\n(2) \"I might enter the fairway.\"\n(3) \"You should anchor in anchorage B 3.\"\n(4) \"You could be running into danger.\"\n\n( ) \"QUESTION. Do I have permission to enter the fairway?\"\n( ) \"INTENTION. I will enter the fairway.\"\n( ) \"WARNING. You are running into danger.\"\n( ) \"ADVICE. Anchor in anchorage B 3.\"",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 2 – 3",
+    "1 – 2 – 3 – 4",
+    "2 – 1 – 4 – 3",
+    "1 – 3 – 4 – 2",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 4,
+   "comentario": "May → QUESTION com \"Do I have permission\"; might → INTENTION com \"I will\"; should → ADVICE no imperativo; could → WARNING com afirmação direta. Já caíram might e could (2006, q51) e should (2011, q68).",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 18.1, PDF 17"
+  },
+  {
+   "id": "com011-28",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Você quer pedir autorização para usar o canal de pouco calado (shallow draft fairway) neste momento, sem ambiguidade. A mensagem adequada é:",
+   "afirmativas": [],
+   "opcoes": [
+    "\"REQUEST. May I use the shallow draft fairway at this time?\"",
+    "\"QUESTION. Do I have permission to use the shallow draft fairway at this time?\"",
+    "\"QUESTION. Can I be permitted to use the shallow draft fairway at this time?\"",
+    "\"INTENTION. I might use the shallow draft fairway at this time.\"",
+    "\"QUESTION. Could I use the shallow draft fairway at this time?\""
+   ],
+   "correta": 1,
+   "comentario": "É o exemplo do item sobre a palavra \"can\": ela pode indicar possibilidade ou capacidade; para pedir permissão, pergunta-se \"Do I have permission ...?\". \"Can\", \"may\", \"might\" e \"could\" são justamente as palavras ambíguas.",
+   "fonte": "IMO SMCP (Res. A.918(22)), General, item 18.2, PDF 17"
+  }
+ ]
+}
