@@ -1,0 +1,530 @@
+{
+ "materia": "AN",
+ "sessao": "AN-02.1",
+ "titulo": "Geometria do navio: planos, flutuações, centros, empuxo, metacentro e plano de linhas",
+ "fonte_geral": "Arte Naval (Fonseca), v.1, 8ª ed., Cap. 2, arts. 2.1 a 2.42 (PDF 75–89)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an021-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Plano diametral\n(2) Plano de flutuação\n(3) Plano transversal\n(4) Plano de meia-nau\n\n( ) Plano perpendicular ao diametral e ao de flutuação.\n( ) Plano da superfície da água.\n( ) Plano de simetria do casco, que passa pela quilha.\n( ) Plano vertical transversal a meio comprimento do navio.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1 – 4",
+    "3 – 4 – 1 – 2",
+    "3 – 4 – 2 – 1",
+    "2 – 4 – 1 – 3",
+    "1 – 2 – 3 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Plano diametral: plano de simetria do casco, que passa pela quilha. Plano de flutuação: plano da superfície da água. Plano transversal: plano perpendicular ao diametral e ao de flutuação. Plano de meia-nau: plano vertical transversal a meio comprimento do navio.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.1 e 2.40, PDF 75 e 88"
+  },
+  {
+   "id": "an021-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Flutuações direitas\n(2) Flutuações isocarenas\n(3) Flutuação normal\n(4) Flutuação leve\n\n( ) Paralelas entre si, obtidas com o navio não inclinado.\n( ) Corresponde ao navio completamente vazio, sem carga.\n( ) Corresponde ao navio no deslocamento normal.\n( ) Planos de flutuação que limitam volumes iguais de água deslocada.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 4 – 2",
+    "2 – 4 – 1 – 3",
+    "3 – 2 – 4 – 1",
+    "3 – 4 – 2 – 1",
+    "1 – 4 – 3 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Flutuações direitas: paralelas entre si, obtidas com o navio não inclinado. Flutuações isocarenas: planos de flutuação que limitam volumes iguais de água deslocada. Flutuação normal: corresponde ao navio no deslocamento normal. Flutuação leve: corresponde ao navio completamente vazio, sem carga.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.2 a 2.4, PDF 75"
+  },
+  {
+   "id": "an021-03",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio, sem embarcar nem desembarcar peso, aderna alguns graus para boreste em águas tranquilas. As duas flutuações, antes e depois, são:",
+   "afirmativas": [],
+   "opcoes": [
+    "direitas: a carena mantém a forma e também o volume.",
+    "isocarenas: a carena muda de forma, mas não de volume.",
+    "isocarenas: a carena muda de volume, mas não de forma.",
+    "direitas: a carena muda de forma, mas não de volume.",
+    "paralelas: a cunha que imerge é maior que a que emerge."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.4: na inclinação lateral a parte que emerge num bordo é igual à que imerge no outro. Flutuações direitas (2.3) são as paralelas entre si, sem inclinação.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.3 e 2.4, PDF 75–76"
+  },
+  {
+   "id": "an021-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A parte das obras vivas compreendida entre a flutuação carregada e a flutuação leve, cujo deslocamento indica, em peso, a capacidade total de carga do navio, é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "área de flutuação.",
+    "zona de flutuação.",
+    "superfície molhada.",
+    "borda-livre.",
+    "reserva de flutuabilidade."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.5 (bootoping). A reserva de flutuabilidade fica ACIMA da água (2.27).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.5, PDF 76"
+  },
+  {
+   "id": "an021-05",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre superfícies e volumes da carena, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A superfície molhada compreende a superfície da carena somada às dos apêndices.",
+    "A superfície da carena é tomada por fora do chapeamento e inclui os apêndices.",
+    "A superfície molhada é necessária para o cálculo da resistência de atrito ao movimento do navio.",
+    "O volume da carena é o que se emprega no cálculo dos deslocamentos."
+   ],
+   "opcoes": [
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas III é verdadeira."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 2.12. II – falsa: NÃO inclui os apêndices (2.11). III – verdadeira: art. 2.12. IV – verdadeira: art. 2.14.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.11, 2.12 e 2.14, PDF 79"
+  },
+  {
+   "id": "an021-06",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre a superfície moldada e as linhas moldadas.",
+   "afirmativas": [],
+   "opcoes": [
+    "O volume da forma moldada vai da superfície moldada da carena a um plano de flutuação.",
+    "As linhas do desenho de linhas de um navio são linhas moldadas.",
+    "No chapeamento liso, a superfície moldada coincide com a face interna deste.",
+    "A superfície moldada passa pelas faces externas do chapeamento do costado e do convés.",
+    "Nos cascos metálicos, linhas moldadas e externas diferem pela espessura do chapeamento."
+   ],
+   "correta": 3,
+   "comentario": "A superfície moldada passa pelas faces externas do CAVERNAME e dos vaus, não do chapeamento (2.9).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.9, 2.10 e 2.13, PDF 76–79"
+  },
+  {
+   "id": "an021-07",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Mediania\n(2) Flecha do vau\n(3) Adelgaçamento\n(4) Alargamento\n\n( ) Curvatura ou inclinação do costado para fora, muito comum na proa.\n( ) Interseção de um pavimento com o plano diametral.\n( ) Curvatura ou inclinação do costado para dentro, acima de certa altura.\n( ) Maior distância entre a face superior do vau e a sua linha reta.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 1 – 3 – 2",
+    "3 – 4 – 2 – 1",
+    "2 – 1 – 4 – 3",
+    "1 – 3 – 4 – 2",
+    "1 – 4 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Mediania: interseção de um pavimento com o plano diametral. Flecha do vau: maior distância entre a face superior do vau e a sua linha reta. Adelgaçamento: curvatura ou inclinação do costado para dentro, acima de certa altura. Alargamento: curvatura ou inclinação do costado para fora, muito comum na proa.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.17, 2.18, 2.37 e 2.38, PDF 80 e 87"
+  },
+  {
+   "id": "an021-08",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre a curvatura do vau e a seção mestra, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A curvatura do vau faz a água escorrer para o costado.",
+    "(   ) A flecha do vau é medida, por definição, no plano diametral.",
+    "(   ) A seção a meia-nau está a meio comprimento entre perpendiculares.",
+    "(   ) Navios com corpo paralelo extenso são navios de formas finas."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "F – F – V – F",
+    "V – F – F – F",
+    "V – V – V – F",
+    "F – V – V – F"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: art. 2.15. 2ª V: art. 2.17. 3ª V: art. 2.19. 4ª F: são navios de formas CHEIAS; nos de formas finas as seções variam muito (2.20).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.15 a 2.20, PDF 79–80"
+  },
+  {
+   "id": "an021-09",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre o centro de gravidade e o centro de carena, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O centro de gravidade é o ponto de aplicação da resultante de todos os pesos de bordo.",
+    "O centro de carena é o centro de gravidade do volume de água deslocada.",
+    "A posição do centro de gravidade não se altera com a distribuição de carga em porões e tanques.",
+    "Nos navios de superfície, o centro de carena está quase sempre acima do centro de gravidade."
+   ],
+   "opcoes": [
+    "Apenas I e III são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e IV são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 2.21. II – verdadeira: art. 2.22. III – falsa: altera-se com a distribuição da carga (2.21). IV – falsa: está quase sempre ABAIXO do CG (2.22).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.21 e 2.22, PDF 81"
+  },
+  {
+   "id": "an021-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O centro de flutuação (CF) é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "ponto de encontro das linhas de ação do empuxo.",
+    "centro de gravidade da área de flutuação.",
+    "centro de gravidade de todos os pesos de bordo.",
+    "ponto de aplicação da força de empuxo.",
+    "centro de gravidade do volume de água deslocada."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.23. O centro do volume deslocado e ponto de aplicação do empuxo é o centro de CARENA (2.22); o encontro das linhas de empuxo é o metacentro (2.29). É a confusão clássica CF × CC.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.23, PDF 82"
+  },
+  {
+   "id": "an021-11",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio está em repouso em águas tranquilas. Sobre as forças que atuam sobre ele, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Peso e empuxo têm igual intensidade, sentidos opostos e pontos de aplicação na mesma vertical.",
+    "O empuxo supera o peso na medida exata da reserva de flutuabilidade de que o navio dispõe.",
+    "Peso e empuxo têm igual intensidade, sentidos opostos e o mesmo ponto de aplicação, em G.",
+    "O peso tem aplicação no centro de carena e o empuxo, no centro de gravidade do navio.",
+    "O empuxo resulta das componentes horizontais das pressões que a água exerce sobre o casco."
+   ],
+   "correta": 0,
+   "comentario": "Art. 2.24: o empuxo, soma das componentes VERTICAIS das pressões, é igual ao peso; G e C ficam na mesma vertical (não no mesmo ponto). As componentes horizontais se equilibram entre si.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.24, PDF 82–83"
+  },
+  {
+   "id": "an021-12",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Há um orifício de 0,10 m² em um ponto da carena situado 5 m abaixo da superfície do mar (1 m³ de água do mar = 1.025 kg). O esforço que um tampão deve exercer para aguentar o veio d'água é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "102,5 kg.",
+    "51,25 kg.",
+    "5.125 kg.",
+    "256,25 kg.",
+    "512,5 kg."
+   ],
+   "correta": 4,
+   "comentario": "Art. 2.24: pressão = h × peso específico = 5 × 1.025 = 5.125 kg/m². Esforço = 5.125 × 0,10 = 512,5 kg.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.24, PDF 82"
+  },
+  {
+   "id": "an021-13",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Pelo Princípio de Arquimedes, um corpo total ou parcialmente mergulhado num fluido sofre uma força igual ao ________ do volume de fluido deslocado, vertical, de baixo para cima, aplicada no centro de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "volume; empuxo (CC)",
+    "peso; flutuação (CF)",
+    "peso; empuxo (CC)",
+    "peso; gravidade (G)",
+    "volume; flutuação (CF)"
+   ],
+   "correta": 2,
+   "comentario": "Art. 2.25.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.25, PDF 83"
+  },
+  {
+   "id": "an021-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um corpo totalmente imerso pesa mais que o volume de água que desloca. Para permanecer em equilíbrio na posição de imersão, ele precisa:",
+   "afirmativas": [],
+   "opcoes": [
+    "reduzir o volume de água que desloca.",
+    "receber uma força adicional para cima.",
+    "receber uma força adicional para baixo.",
+    "nada, pois o empuxo cresce com o tempo.",
+    "aumentar o seu peso por unidade de volume."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.26: se pesa mais, a força adicional é para cima; se pesa menos, para baixo ('respectivamente'). Num submarino, vem dos propulsores e lemes horizontais.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.26, PDF 84"
+  },
+  {
+   "id": "an021-15",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre a reserva de flutuabilidade, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "É o volume da parte do navio acima da superfície da água e que pode ser tornada estanque.",
+    "Pode incluir superestruturas como castelo e tombadilho, quando estanques.",
+    "Exprime-se em percentagem do volume deslocado, podendo referir-se também ao deslocamento.",
+    "Quanto menor for, mais capaz será o navio de suportar uma avaria no mar."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "I, II, III e IV são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: art. 2.27. II – verdadeira: art. 2.27. III – verdadeira: art. 2.27. IV – falsa: é o inverso: quanto menor, MENOS capaz (2.27). Tema já cobrado (2011, q13).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.27, PDF 84"
+  },
+  {
+   "id": "an021-16",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "A reserva de flutuabilidade dos navios de guerra de tipo usual varia de ________ do deslocamento normal; num submarino em deslocamento normal, é de cerca de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "50 a 75%; 10%",
+    "75 a 90%; 30%",
+    "25 a 50%; 30%",
+    "30 a 50%; 15%",
+    "50 a 75%; 30%"
+   ],
+   "correta": 4,
+   "comentario": "Art. 2.27.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.27, PDF 84"
+  },
+  {
+   "id": "an021-17",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre a borda-livre, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) É a distância vertical da superfície da água ao convés da borda-livre, medida a meia-nau.",
+    "(   ) Em navio mercante, borda-livre sem outra qualificação é a mínima, a partir da flutuação em plena carga.",
+    "(   ) Nos navios de guerra, é medida somente a meia-nau e refere-se à flutuação em plena carga.",
+    "(   ) Em geral é mínima a meia-nau, devido ao tosamento."
+   ],
+   "opcoes": [
+    "F – F – F – V",
+    "F – V – F – V",
+    "F – V – V – V",
+    "V – V – F – V",
+    "V – V – F – F"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: art. 2.28. 2ª V: art. 2.28. 3ª F: é medida na proa, a meia-nau e na popa, e refere-se à flutuação NORMAL (2.28). 4ª V: art. 2.28. Em 2011 (q13), a pegadinha foi colocar a borda-livre mínima na popa.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.28, PDF 84–85"
+  },
+  {
+   "id": "an021-18",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Para que um navio fique em equilíbrio estável, a posição do centro de gravidade (G) em relação ao metacentro (M) deve ser:",
+   "afirmativas": [],
+   "opcoes": [
+    "G abaixo do centro de carena, obrigatoriamente.",
+    "G coincidente com M.",
+    "G acima de M.",
+    "G abaixo de M.",
+    "G acima do centro de flutuação, obrigatoriamente."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.29: o metacentro deve estar ACIMA de G para haver equilíbrio estável. Se M ficar abaixo de G, o momento é de emborcamento. Nos navios de superfície o CC costuma ficar abaixo de G. Já caiu (2011, q2).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.22 e 2.29, PDF 81 e 85–86"
+  },
+  {
+   "id": "an021-19",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada grandeza à sua definição e assinale a sequência correta.\n(1) Raio metacêntrico transversal\n(2) Altura metacêntrica\n(3) Raio metacêntrico longitudinal\n(4) Braço de endireitamento\n\n( ) Distância entre o metacentro longitudinal e o centro de carena.\n( ) Distância entre o metacentro transversal e o centro de carena.\n( ) Segmento GZ, igual a GM vezes o seno do ângulo de inclinação.\n( ) Distância entre o centro de gravidade e o metacentro.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1 – 4",
+    "3 – 1 – 4 – 2",
+    "3 – 4 – 2 – 1",
+    "2 – 3 – 4 – 1",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 1,
+   "comentario": "Raio metacêntrico transversal: distância entre o metacentro transversal e o centro de carena. Altura metacêntrica: distância entre o centro de gravidade e o metacentro. Raio metacêntrico longitudinal: distância entre o metacentro longitudinal e o centro de carena. Braço de endireitamento: segmento GZ, igual a GM vezes o seno do ângulo de inclinação.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.29, 2.31 a 2.33, PDF 86–87"
+  },
+  {
+   "id": "an021-20",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio de deslocamento 8.000 t tem altura metacêntrica de 1,2 m. Para uma inclinação em que o seno do ângulo é 0,5, e usando as relações GZ = GM·sen θ e ME = W·GZ, o momento de endireitamento é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "2.400 t·m.",
+    "6.667 t·m.",
+    "3.333 t·m.",
+    "9.600 t·m.",
+    "4.800 t·m."
+   ],
+   "correta": 4,
+   "comentario": "GZ = 1,2 × 0,5 = 0,6 m; ME = 8.000 × 0,6 = 4.800 t·m (relações da fig. 2-7, art. 2.29).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.29, PDF 86"
+  },
+  {
+   "id": "an021-21",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre o metacentro.",
+   "afirmativas": [],
+   "opcoes": [
+    "Para navios de forma usual, considera-se o metacentro invariável até inclinações de 30 graus.",
+    "Metacentro inicial é a posição limite quando o ângulo de inclinação se aproxima de zero.",
+    "Com M abaixo de G, forma-se um momento de emborcamento do navio.",
+    "Sem outra indicação, a palavra metacentro refere-se ao metacentro inicial.",
+    "Uma pequena inclinação longitudinal define o metacentro longitudinal."
+   ],
+   "correta": 0,
+   "comentario": "A invariabilidade é considerada para inclinações de até 10 graus (2.29).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.29 e 2.30, PDF 86"
+  },
+  {
+   "id": "an021-22",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre tosamento e alquebramento, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Tosamento é a curvatura do canto superior do costado, na interseção com o convés, vista em plano vertical longitudinal.",
+    "Alquebramento (hogging) é uma deformação temporária do casco, com convexidade para cima.",
+    "A deformação inversa do alquebramento é chamada de condição de tosamento (sagging).",
+    "Alquebramento é a curvatura dos vaus que faz a água escorrer para o costado."
+   ],
+   "opcoes": [
+    "Apenas III é verdadeira.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: art. 2.34. II – verdadeira: art. 2.35. III – verdadeira: art. 2.35. IV – falsa: isso é a curvatura do vau (2.15). Atenção: a prova de 2012 (q1), com base em edição anterior, descrevia o alquebramento como 'em geral permanente'; a 8ª edição diz temporária.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.34 e 2.35, PDF 87"
+  },
+  {
+   "id": "an021-23",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Pela distribuição de pesos e pela curva de empuxo, um navio carregado apresenta o casco temporariamente deformado, com as extremidades mais baixas que a meia-nau. Diz-se que o navio está:",
+   "afirmativas": [],
+   "opcoes": [
+    "em tosamento (sagging).",
+    "com alargamento a meia-nau.",
+    "alquebrado (hogging).",
+    "em flutuação isocarena.",
+    "com adelgaçamento nas extremidades."
+   ],
+   "correta": 2,
+   "comentario": "Art. 2.35: convexidade para cima (meio mais alto que as extremidades) é alquebramento; a deformação inversa é tosamento (sagging).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.35, PDF 87"
+  },
+  {
+   "id": "an021-24",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Linhas-d'água\n(2) Linhas do alto\n(3) Linhas de balizas\n(4) Linha de centro\n\n( ) Interseções do casco por planos horizontais.\n( ) Interseções do casco por planos verticais transversais.\n( ) Interseção do plano diametral por um plano horizontal ou vertical transversal.\n( ) Interseções do casco por planos verticais longitudinais.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3 – 4",
+    "1 – 3 – 4 – 2",
+    "4 – 3 – 1 – 2",
+    "3 – 1 – 4 – 2",
+    "2 – 1 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Linhas-d'água: interseções do casco por planos horizontais. Linhas do alto: interseções do casco por planos verticais longitudinais. Linhas de balizas: interseções do casco por planos verticais transversais. Linha de centro: interseção do plano diametral por um plano horizontal ou vertical transversal.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.41 e 2.42, PDF 89"
+  },
+  {
+   "id": "an021-25",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No plano de linhas, as distâncias transversais horizontais medidas a partir do plano diametral são chamadas de:",
+   "afirmativas": [],
+   "opcoes": [
+    "afastamentos (ou meias-larguras).",
+    "flechas medidas no plano.",
+    "abscissas das balizas no plano.",
+    "bocas moldadas na seção mestra.",
+    "alturas acima da base moldada."
+   ],
+   "correta": 0,
+   "comentario": "Art. 2.40b. Alturas são as distâncias verticais medidas a partir do plano da base moldada (2.40a).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.40, PDF 88"
+  },
+  {
+   "id": "an021-26",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre o plano de linhas, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O plano da base moldada é a origem de todas as distâncias verticais.",
+    "(   ) As linhas-d'água aparecem em verdadeira grandeza no plano de perfil.",
+    "(   ) A linha da base moldada é a linha-d'água zero.",
+    "(   ) O navio pode flutuar em qualquer das linhas-d'água traçadas no plano de linhas."
+   ],
+   "opcoes": [
+    "F – F – F – F",
+    "V – V – V – F",
+    "V – F – V – F",
+    "F – F – V – F",
+    "F – V – V – F"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: art. 2.40a. 2ª F: aparecem em verdadeira grandeza no plano das linhas-d'água; no plano de perfil, as linhas do alto (2.42). 3ª V: art. 2.42a. 4ª F: em algumas delas evidentemente não pode flutuar (2.42a).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.40 e 2.42, PDF 88–89"
+  },
+  {
+   "id": "an021-27",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada linha à vista em que aparece em verdadeira grandeza e assinale a sequência correta.\n(1) Plano das linhas-d'água\n(2) Plano de perfil\n(3) Plano das balizas\n\n( ) Linhas-d'água.\n( ) Linhas das balizas.\n( ) Linhas do alto.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "3 – 1 – 2",
+    "1 – 2 – 3",
+    "2 – 3 – 1",
+    "3 – 2 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Arts. 2.42 e 2.44: cada família de linhas aparece em verdadeira grandeza em uma vista e como retas nas outras duas.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.42 e 2.44, PDF 89–90"
+  }
+ ]
+}

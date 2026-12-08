@@ -1,0 +1,484 @@
+{
+ "materia": "AN",
+ "sessao": "AN-02.2",
+ "titulo": "Geometria do navio: dimensões, coeficientes, deslocamento e tonelagem",
+ "fonte_geral": "Arte Naval (Fonseca), v.1, 8ª ed., Cap. 2, arts. 2.43 a 2.81 (PDF 90–106)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an022-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Nas embarcações com leme e hélice no plano diametral, a perpendicular a ré (PP-AR):",
+   "afirmativas": [],
+   "opcoes": [
+    "passa pelo extremo da flutuação carregada a ré.",
+    "passa pelo centro do hélice.",
+    "passa pela face de ré do cadaste.",
+    "passa pelo centro da madre do leme.",
+    "passa pelo ponto mais saliente da popa."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.49. A PP-AV passa pela interseção da linha-d'água no calado de projeto com o contorno da roda de proa (2.48).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.47 a 2.49, PDF 92"
+  },
+  {
+   "id": "an022-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada comprimento à sua definição e assinale a sequência correta.\n(1) Comprimento entre perpendiculares\n(2) Comprimento no convés\n(3) Comprimento de roda a roda\n(4) Comprimento de arqueação\n\n( ) Entre os pontos mais salientes da roda de proa e do cadaste, paralelo à linha de verão.\n( ) Distância entre as perpendiculares a vante e a ré.\n( ) Entre as interseções do convés principal com a roda de proa e com o cadaste ou eixo do leme.\n( ) No plano diametral, entre as faces internas do chapeamento de proa e popa, sob o convés superior.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 1 – 3",
+    "3 – 1 – 4 – 2",
+    "1 – 2 – 3 – 4",
+    "2 – 1 – 3 – 4",
+    "3 – 1 – 2 – 4"
+   ],
+   "correta": 4,
+   "comentario": "Comprimento entre perpendiculares: distância entre as perpendiculares a vante e a ré. Comprimento no convés: entre as interseções do convés principal com a roda de proa e com o cadaste ou eixo do leme. Comprimento de roda a roda: entre os pontos mais salientes da roda de proa e do cadaste, paralelo à linha de verão. Comprimento de arqueação: no plano diametral, entre as faces internas do chapeamento de proa e popa, sob o convés superior. Em 2012 (q1), as definições de roda a roda e comprimento no convés apareceram com nomes trocados.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.50 e 2.53 a 2.55, PDF 92–94"
+  },
+  {
+   "id": "an022-03",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "O comprimento de borda-livre corresponde a ________ do comprimento total em uma linha-d'água a ________ do menor pontal moldado, ou à distância da roda de proa ao eixo da madre do leme nessa linha, se esta for maior.",
+   "afirmativas": [],
+   "opcoes": [
+    "85%; 96%",
+    "97%; 85%",
+    "96%; 85%",
+    "96%; 75%",
+    "90%; 85%"
+   ],
+   "correta": 2,
+   "comentario": "Art. 2.51. Referência para regulamentos da IMO (SOLAS, ICTM 1969).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.51, PDF 93"
+  },
+  {
+   "id": "an022-04",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o comprimento alagável, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A linha marginal fica a não menos de 76 mm abaixo do convés até o qual as anteparas são estanques.",
+    "Um fator admissível de 0,5 permite que o compartimento estanque tenha o dobro do comprimento alagável.",
+    "O comprimento alagável é normalmente máximo a meio-navio.",
+    "É normalmente mínimo a um quarto do comprimento a partir da proa e da popa."
+   ],
+   "opcoes": [
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: art. 2.56. II – falsa: permite somente a METADE (2.56). III – verdadeira: art. 2.56. IV – verdadeira: art. 2.56.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.56, PDF 94"
+  },
+  {
+   "id": "an022-05",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada dimensão à sua definição e assinale a sequência correta.\n(1) Boca moldada\n(2) Boca máxima\n(3) Pontal moldado\n(4) Calado\n\n( ) Distância vertical a meia-nau entre a linha reta do vau do convés principal e a base moldada.\n( ) Maior largura externa, incluindo chapeamento, couraça ou verdugo.\n( ) Maior largura medida entre as faces internas do chapeamento do costado.\n( ) Distância vertical entre a superfície da água e a parte mais baixa do navio no ponto.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1 – 4",
+    "1 – 3 – 2 – 4",
+    "1 – 3 – 4 – 2",
+    "1 – 2 – 4 – 3",
+    "1 – 4 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Boca moldada: maior largura medida entre as faces internas do chapeamento do costado. Boca máxima: maior largura externa, incluindo chapeamento, couraça ou verdugo. Pontal moldado: distância vertical a meia-nau entre a linha reta do vau do convés principal e a base moldada. Calado: distância vertical entre a superfície da água e a parte mais baixa do navio no ponto. Pontal: tema de 2012 (q1).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.58 a 2.61, PDF 95"
+  },
+  {
+   "id": "an022-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O prático vai conduzir um navio apopado por um trecho de pouca profundidade e o imediato precisa informar o calado que interessa à passagem. Segundo o Arte Naval, deve ser considerado:",
+   "afirmativas": [],
+   "opcoes": [
+    "o calado médio, entre as perpendiculares.",
+    "o maior dos calados, geralmente o de ré.",
+    "o calado moldado, lido nas curvas.",
+    "o calado a meia-nau, no meio do navio.",
+    "o calado normal do projeto do navio."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.61: para entrada em diques e águas de pouco fundo mede-se o maior calado, geralmente AR. O calado médio serve para manobra de pesos e deslocamento.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.61, PDF 96"
+  },
+  {
+   "id": "an022-07",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre calados, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O calado médio é a média aritmética dos calados sobre as perpendiculares AV e AR.",
+    "(   ) O calado a meia-nau coincide sempre com o calado médio.",
+    "(   ) O calado moldado é referido à linha da base moldada.",
+    "(   ) Diz-se que o navio está em quilha paralela quando não há diferença entre os calados AV e AR."
+   ],
+   "opcoes": [
+    "F – F – V – V",
+    "V – F – F – V",
+    "F – F – V – F",
+    "V – F – V – V",
+    "V – F – F – F"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: art. 2.61. 2ª F: nem sempre corresponde (2.61). 3ª V: art. 2.62. 4ª V: art. 2.61.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.61 e 2.62, PDF 96"
+  },
+  {
+   "id": "an022-08",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Em uma escala de calado em decímetros, com algarismos de 1 dm de altura, a superfície da água está rasando o limbo SUPERIOR do número 72. O calado é:",
+   "afirmativas": [],
+   "opcoes": [
+    "7,30 m.",
+    "7,20 m.",
+    "7,25 m.",
+    "7,10 m.",
+    "7,40 m."
+   ],
+   "correta": 0,
+   "comentario": "Art. 2.65: o número indica o calado quando a água rasa o limbo INFERIOR (72 = 7,20 m); no limbo superior soma-se uma unidade (1 dm): 7,30 m.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.65, PDF 97"
+  },
+  {
+   "id": "an022-09",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre as escalas de calado.",
+   "afirmativas": [],
+   "opcoes": [
+    "O zero das escalas é referido à linha da base moldada do casco.",
+    "Com algarismos de meio decímetro, marcam-se todos os números inteiros de decímetros.",
+    "Com algarismos de 1 dm, escrevem-se somente os números pares de decímetros.",
+    "As escalas ficam próximas das perpendiculares, nem sempre sobre elas.",
+    "A graduação pode ser em decímetros ou em pés ingleses."
+   ],
+   "correta": 0,
+   "comentario": "O zero é referido à linha do FUNDO DA QUILHA ou à dos pontos mais baixos do casco (2.65).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.65, PDF 97"
+  },
+  {
+   "id": "an022-10",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada coeficiente à sua relação e assinale a sequência correta.\n(1) Coeficiente de bloco (CB)\n(2) Coeficiente prismático (CP)\n(3) Coeficiente da seção mestra (CSM)\n(4) Coeficiente da área de flutuação (CWL)\n\n( ) Volume deslocado sobre o sólido de comprimento do navio e seção igual à mestra imersa.\n( ) Volume deslocado sobre o volume do paralelepípedo L × B × C.\n( ) Área imersa da seção a meia-nau sobre o retângulo circunscrito.\n( ) Área de flutuação sobre o retângulo que a circunscreve.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 3 – 2",
+    "4 – 1 – 3 – 2",
+    "2 – 3 – 1 – 4",
+    "3 – 2 – 4 – 1",
+    "2 – 1 – 3 – 4"
+   ],
+   "correta": 4,
+   "comentario": "Coeficiente de bloco (CB): volume deslocado sobre o volume do paralelepípedo L × B × C. Coeficiente prismático (CP): volume deslocado sobre o sólido de comprimento do navio e seção igual à mestra imersa. Coeficiente da seção mestra (CSM): área imersa da seção a meia-nau sobre o retângulo circunscrito. Coeficiente da área de flutuação (CWL): área de flutuação sobre o retângulo que a circunscreve.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.66, PDF 98–99"
+  },
+  {
+   "id": "an022-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio desloca um volume de 6.000 m³, com comprimento entre perpendiculares de 100 m, boca de 15 m e calado médio de 6 m. O coeficiente de bloco é aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "0,75.",
+    "0,67.",
+    "0,60.",
+    "0,40.",
+    "1,50."
+   ],
+   "correta": 1,
+   "comentario": "CB = V / (L × B × C) = 6.000 / (100 × 15 × 6) = 6.000 / 9.000 = 0,67.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.66, PDF 98"
+  },
+  {
+   "id": "an022-12",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Das definições dos coeficientes de forma resulta que CP = CB / CSM, quando referidos ao mesmo comprimento. Um navio com CB = 0,69 e CSM = 0,92 tem coeficiente prismático de:",
+   "afirmativas": [],
+   "opcoes": [
+    "1,33.",
+    "0,75.",
+    "0,92.",
+    "0,69.",
+    "0,63."
+   ],
+   "correta": 1,
+   "comentario": "CB = V/(L·B·C); CP = V/(L·A); CSM = A/(B·C). Logo CP = CB/CSM = 0,69/0,92 = 0,75.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.66, PDF 98–99"
+  },
+  {
+   "id": "an022-13",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Segundo o Arte Naval, as relações L/B, L/C e B/C variam aproximadamente, nesta ordem, de:",
+   "afirmativas": [],
+   "opcoes": [
+    "6 a 12; 10 a 30; 2 a 6.",
+    "1,8 a 4; 10 a 30; 4 a 10.",
+    "10 a 30; 4 a 10; 1,8 a 4.",
+    "4 a 10; 1,8 a 4; 10 a 30.",
+    "4 a 10; 10 a 30; 1,8 a 4."
+   ],
+   "correta": 4,
+   "comentario": "Art. 2.67.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.67, PDF 99"
+  },
+  {
+   "id": "an022-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Deslocamento (W) de um navio flutuando em águas tranquilas é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o volume total dos espaços fechados.",
+    "o peso da água deslocada pelo navio.",
+    "o peso máximo da carga que ele embarca.",
+    "a diferença entre o peso carregado e o leve.",
+    "o volume da água deslocada pelas obras vivas."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.68: é um PESO, igual ao peso do navio e tudo o que contém. A diferença entre máximo e leve é o expoente de carga (2.76).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.68, PDF 100"
+  },
+  {
+   "id": "an022-15",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Pelo sistema imperial, um navio com volume imerso de 126.000 pés cúbicos em água salgada tem deslocamento, em toneladas longas, de:",
+   "afirmativas": [],
+   "opcoes": [
+    "4.410.",
+    "2.835.",
+    "3.600.",
+    "3.150.",
+    "3.500."
+   ],
+   "correta": 2,
+   "comentario": "Art. 2.70b: W = pés³/35 na água salgada = 126.000/35 = 3.600. Dividir por 36 (3.500) é a fórmula da água doce.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.70, PDF 101"
+  },
+  {
+   "id": "an022-16",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada condição de deslocamento à sua descrição e assinale a sequência correta.\n(1) Leve\n(2) Normal\n(3) Plena carga\n(4) Padrão\n\n( ) Sem munição, provisões, combustível, água potável, lastro, tripulantes e passageiros.\n( ) Pronto para sair ao mar, com munição e provisões, sem combustível nem água de reserva.\n( ) Com o máximo de carga permitida, paióis e tanques de consumo atestados.\n( ) Pronto para o serviço, com cerca de 2/3 de combustível, munição e mantimentos.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 1 – 2",
+    "2 – 4 – 3 – 1",
+    "1 – 4 – 3 – 2",
+    "3 – 2 – 1 – 4",
+    "2 – 3 – 4 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Leve: sem munição, provisões, combustível, água potável, lastro, tripulantes e passageiros. Normal: pronto para o serviço, com cerca de 2/3 de combustível, munição e mantimentos. Plena carga: com o máximo de carga permitida, paióis e tanques de consumo atestados. Padrão: pronto para sair ao mar, com munição e provisões, sem combustível nem água de reserva.",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.71 a 2.74, PDF 101–102"
+  },
+  {
+   "id": "an022-17",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Tomando o deslocamento normal como 100%, os deslocamentos leve, em plena carga e padrão correspondem aproximadamente, nesta ordem, a:",
+   "afirmativas": [],
+   "opcoes": [
+    "75%, 115% e 85%.",
+    "80%, 110% e 95%.",
+    "85%, 115% e 80%.",
+    "80%, 115% e 85%.",
+    "80%, 125% e 90%."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.75.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.75, PDF 103"
+  },
+  {
+   "id": "an022-18",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre as condições de deslocamento, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Quando se fala em deslocamento de navio de guerra, entende-se o normal, salvo indicação em contrário.",
+    "Nos navios mercantes consideram-se principalmente os deslocamentos em plena carga e leve.",
+    "O deslocamento padrão foi estabelecido pelo Tratado de Washington, de 1922.",
+    "O deslocamento padrão é usado principalmente para comparar a capacidade de transporte dos mercantes."
+   ],
+   "opcoes": [
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas II é verdadeira."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: art. 2.72. II – verdadeira: art. 2.72. III – verdadeira: art. 2.75. IV – falsa: serve unicamente para comparar navios de GUERRA quanto ao valor militar (2.74).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.72, 2.74 e 2.75, PDF 102–103"
+  },
+  {
+   "id": "an022-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um cargueiro desloca 6.000 t leve e 22.000 t em plena carga. Para certa viagem, precisa levar 1.800 t de combustível, aguada, tripulação e consumíveis. O expoente de carga e a carga paga disponível são, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "16.000 t e 17.800 t.",
+    "16.000 t e 14.200 t.",
+    "22.000 t e 14.200 t.",
+    "16.000 t e 16.000 t.",
+    "14.200 t e 12.400 t."
+   ],
+   "correta": 1,
+   "comentario": "Expoente de carga = 22.000 − 6.000 = 16.000 t (2.76). Carga paga = 16.000 − 1.800 = 14.200 t (2.77).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.76 e 2.77, PDF 103–104"
+  },
+  {
+   "id": "an022-20",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre expoente de carga e porte útil.",
+   "afirmativas": [],
+   "opcoes": [
+    "Na carga paga incluem-se passageiros e suas bagagens.",
+    "O peso da carga paga depende da duração da viagem a realizar.",
+    "O expoente de carga é a diferença entre os deslocamentos máximo e mínimo.",
+    "Numa viagem curta, é possível transportar maior peso de carga paga.",
+    "O expoente de carga exprime exatamente o peso da carga paga do mercante."
+   ],
+   "correta": 4,
+   "comentario": "A carga paga é apenas uma PARTE do expoente de carga, que também inclui combustível, aguada, tripulação etc. (2.76 e 2.77).",
+   "fonte": "Arte Naval v.1, Cap. 2, arts. 2.76 e 2.77, PDF 103–104"
+  },
+  {
+   "id": "an022-21",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre arqueação, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A arqueação bruta é um valor adimensional, proporcional ao volume interno do navio.",
+    "A tonelada de arqueação correspondia a 100 pés cúbicos, ou 2,83 m³.",
+    "A arqueação líquida de um navio não deve ser inferior a 30% da arqueação bruta.",
+    "A arqueação bruta é uma medida de peso, equivalente ao deslocamento em plena carga."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 2.78. II – verdadeira: art. 2.78. III – verdadeira: art. 2.78. IV – falsa: nem AB nem TAB são medidas de massa ou peso (2.78).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.78, PDF 104"
+  },
+  {
+   "id": "an022-22",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre a Convenção Internacional para Medidas de Tonelagem de Navios (ICTM 1969), coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Substituiu a tonelagem bruta e a líquida pelas arqueações bruta e líquida.",
+    "(   ) Aplica-se a navios de guerra e a navios de qualquer comprimento.",
+    "(   ) As novas regras passaram a aplicar-se aos navios construídos após 18 de julho de 1982.",
+    "(   ) Os navios anteriores a essa data tiveram período de transição de 12 anos."
+   ],
+   "opcoes": [
+    "V – F – V – V",
+    "V – V – V – V",
+    "V – F – F – F",
+    "F – V – V – V",
+    "V – F – F – V"
+   ],
+   "correta": 0,
+   "comentario": "1ª V: art. 2.79. 2ª F: excetua navios de guerra, de menos de 24 m e os de águas interiores sem acesso ao mar aberto (2.79). 3ª V: art. 2.79. 4ª V: art. 2.79.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.79, PDF 104–105"
+  },
+  {
+   "id": "an022-23",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Pela fórmula aproximada AB = K1·VT, com K1 = 0,02·log VT + 0,2, um navio com 10.000 m³ de espaços fechados tem arqueação bruta de:",
+   "afirmativas": [],
+   "opcoes": [
+    "2.000.",
+    "3.600.",
+    "2.800.",
+    "8.200.",
+    "2.080."
+   ],
+   "correta": 2,
+   "comentario": "log 10.000 = 4; K1 = 0,02 × 4 + 0,2 = 0,28; AB = 0,28 × 10.000 = 2.800.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.80, PDF 105–106"
+  },
+  {
+   "id": "an022-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a capacidade cúbica (cubagem), assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "A cubagem para granel é medida até a aresta inferior dos vaus e entre as sarretas.",
+    "A cubagem inclui o volume ocupado por vaus, cavernas e pés-de-carneiro do porão.",
+    "A cubagem para carga geral é maior que a cubagem para granel do mesmo porão.",
+    "Nos navios-tanques, um barril corresponde a 42 galões ingleses do produto.",
+    "A cubagem para carga geral é medida até a aresta inferior dos vaus e entre as sarretas."
+   ],
+   "correta": 4,
+   "comentario": "Art. 2.81. A granel considera o espaço interno total deduzidas as obstruções; carga geral é menor, entre as sarretas e sob os vaus. 1 barril = 42 galões AMERICANOS = 34,97 ingleses.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.81, PDF 106"
+  },
+  {
+   "id": "an022-25",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Dois navios de porões iguais carregam, um, minério de ferro e, outro, trigo. A grandeza que relaciona o expoente de carga com a capacidade cúbica, em m³/t, e o valor médio adotado na carga geral são:",
+   "afirmativas": [],
+   "opcoes": [
+    "o fator admissível; 1,39 m³/t.",
+    "o coeficiente de bloco; 1,39 m³/t.",
+    "o fator de estiva; 2,83 m³/t.",
+    "o fator de estiva; 1,39 m³/t.",
+    "a arqueação líquida; 2,83 m³/t."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.81 (stowage factor). 2,83 m³ é a antiga tonelada de arqueação; fator admissível refere-se ao comprimento alagável.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.81, PDF 106–107"
+  }
+ ]
+}

@@ -1,0 +1,651 @@
+{
+ "materia": "AN",
+ "sessao": "AN-01.2",
+ "titulo": "Nomenclatura do navio: compartimentos, aberturas e acessórios",
+ "fonte_geral": "Arte Naval (Fonseca), v.1, 8ª ed., Cap. 1, arts. 1.66 a 1.184 (PDF 49–74)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an012-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Camarote\n(2) Alojamento\n(3) Câmara\n(4) Camarim\n\n( ) Compartimento para alojar mais de quatro tripulantes ou passageiros.\n( ) Compartimento onde trabalha o pessoal de um departamento.\n( ) Compartimento para alojar de um a quatro tripulantes ou passageiros.\n( ) Compartimento destinado ao Comandante de um navio ou de uma Força Naval.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 1 – 3",
+    "3 – 1 – 2 – 4",
+    "4 – 2 – 1 – 3",
+    "1 – 4 – 2 – 3",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Camarote: compartimento para alojar de um a quatro tripulantes ou passageiros. Alojamento: compartimento para alojar mais de quatro tripulantes ou passageiros. Câmara: compartimento destinado ao Comandante de um navio ou de uma Força Naval. Camarim: compartimento onde trabalha o pessoal de um departamento.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.71, 1.72, 1.76 e 1.77, PDF 49–50"
+  },
+  {
+   "id": "an012-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre paióis, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "O paiol da amarra fica obrigatoriamente por ante à ré da antepara de colisão.",
+    "O paiol onde se guardam o poleame e o massame é o paiol do Mestre.",
+    "A seção horizontal ideal do paiol da amarra é a quadrada.",
+    "O paiol da amarra não admite subdivisão entre os bordos.",
+    "Escoteria é o paiol de material de limpeza do pessoal do convés."
+   ],
+   "correta": 1,
+   "comentario": "Art. 1.69. Escoteria é o paiol de armamento portátil. O paiol da amarra pode ficar a ré OU a vante da antepara de colisão, o formato ideal é o circular e pode ser dividido em BE e BB (1.68).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.68 e 1.69, PDF 49"
+  },
+  {
+   "id": "an012-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Escotilha\n(2) Agulheiro\n(3) Vigia\n(4) Olho de boi\n\n( ) Abertura no convés ou antepara fechada com vidro grosso, para dar claridade.\n( ) Abertura circular no costado ou em antepara de superestrutura, para luz e ventilação.\n( ) Abertura geralmente retangular no convés para passagem de ar, luz, pessoal e carga.\n( ) Pequena escotilha circular ou elíptica que serve a um paiol ou praça de máquinas.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 1 – 2",
+    "3 – 1 – 4 – 2",
+    "4 – 1 – 2 – 3",
+    "2 – 1 – 4 – 3",
+    "2 – 3 – 1 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Escotilha: abertura geralmente retangular no convés para passagem de ar, luz, pessoal e carga. Agulheiro: pequena escotilha circular ou elíptica que serve a um paiol ou praça de máquinas. Vigia: abertura circular no costado ou em antepara de superestrutura, para luz e ventilação. Olho de boi: abertura no convés ou antepara fechada com vidro grosso, para dar claridade.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.82, 1.83, 1.85 e 1.86, PDF 51–52"
+  },
+  {
+   "id": "an012-04",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Enoras\n(2) Gateiras\n(3) Tubo do escovém\n(4) Bueiros\n\n( ) Aberturas no convés por onde as amarras passam para o paiol.\n( ) Orifícios nas hastilhas ou longarinas para escoar as águas para a rede de esgoto.\n( ) Tubo por onde gurne a amarra do convés para o costado.\n( ) Aberturas geralmente circulares nos conveses por onde enfurnam os mastros.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 3 – 1",
+    "1 – 4 – 2 – 3",
+    "3 – 4 – 2 – 1",
+    "3 – 1 – 4 – 2",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Enoras: aberturas geralmente circulares nos conveses por onde enfurnam os mastros. Gateiras: aberturas no convés por onde as amarras passam para o paiol. Tubo do escovém: tubo por onde gurne a amarra do convés para o costado. Bueiros: orifícios nas hastilhas ou longarinas para escoar as águas para a rede de esgoto. Já caiu (2011, q8): enoras. Em 2006 (q57), a prova trocou enora por gateira como pegadinha.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.80 e 1.87 a 1.89, PDF 51–52"
+  },
+  {
+   "id": "an012-05",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em mar grosso, uma grande massa de água embarca no convés. As aberturas na borda-falsa destinadas a dar-lhe saída, e que não se confundem com embornais, são:",
+   "afirmativas": [],
+   "opcoes": [
+    "os bueiros.",
+    "as seteiras.",
+    "as portinholas de visita.",
+    "as saídas de água.",
+    "as dalas."
+   ],
+   "correta": 3,
+   "comentario": "Art. 1.91: saídas de água (freeing ports), com grade ou portinhola que abre de dentro para fora. Embornal (1.90) escoa água de baldeação ou chuva, em geral junto à borda do convés.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.90 e 1.91, PDF 52–53"
+  },
+  {
+   "id": "an012-06",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Embornal\n(2) Portaló\n(3) Caixas de mar\n(4) Clara do hélice\n\n( ) Espaço onde trabalha o hélice, nos navios de um só.\n( ) Abertura na borda ou no costado por onde o pessoal entra e sai do navio.\n( ) Abertura no convés para escoar águas de baldeação ou da chuva.\n( ) Aberturas na carena para admissão de água nas válvulas de tomada de mar.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 1 – 2",
+    "2 – 3 – 1 – 4",
+    "4 – 2 – 1 – 3",
+    "1 – 2 – 4 – 3",
+    "1 – 3 – 2 – 4"
+   ],
+   "correta": 2,
+   "comentario": "Embornal: abertura no convés para escoar águas de baldeação ou da chuva. Portaló: abertura na borda ou no costado por onde o pessoal entra e sai do navio. Caixas de mar: aberturas na carena para admissão de água nas válvulas de tomada de mar. Clara do hélice: espaço onde trabalha o hélice, nos navios de um só.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.81, 1.90, 1.92 e 1.95, PDF 51–53"
+  },
+  {
+   "id": "an012-07",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre aberturas no casco.",
+   "afirmativas": [],
+   "opcoes": [
+    "Tampa de combate é a tampa metálica da vigia, contra embarque de água se o vidro romper.",
+    "Nos navios de guerra, o portaló de bombordo é o portaló de honra.",
+    "A portinhola de uma saída de água abre-se de dentro para fora.",
+    "A clara do hélice é limitada a vante pelo cadaste interior e a ré pelo cadaste exterior.",
+    "Nos navios mercantes, as escotilhas para passagem de pessoal chamam-se escotilhões."
+   ],
+   "correta": 1,
+   "comentario": "O portaló de honra é o de BORESTE (1.92).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.81, 1.84, 1.85, 1.91 e 1.92, PDF 51–53"
+  },
+  {
+   "id": "an012-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os braços que suportam a seção do eixo propulsor que se estende para fora da carena, nos navios de mais de um hélice, são os:",
+   "afirmativas": [],
+   "opcoes": [
+    "bossos do eixo.",
+    "jazentes do eixo.",
+    "tubos telescópicos.",
+    "pés-de-galinha.",
+    "pés-de-carneiro."
+   ],
+   "correta": 3,
+   "comentario": "Art. 1.98: pés-de-galinha (shaft brackets). Pés-de-carneiro são pilares que suportam vigas (1.54c).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.98, PDF 55"
+  },
+  {
+   "id": "an012-09",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Tubo telescópico\n(2) Tubulão do leme\n(3) Bolinas\n(4) Quilhas de docagem\n\n( ) Estruturas longitudinais na curva do bojo que amortecem a amplitude dos balanços.\n( ) Tubo por onde a madre do leme atravessa o casco.\n( ) Tubo por onde o eixo do hélice atravessa o casco.\n( ) Longarinas adicionais no fundo para melhor suporte nos blocos de docagem.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 4 – 1",
+    "3 – 2 – 1 – 4",
+    "3 – 1 – 2 – 4",
+    "2 – 4 – 3 – 1",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 1,
+   "comentario": "Tubo telescópico: tubo por onde o eixo do hélice atravessa o casco. Tubulão do leme: tubo por onde a madre do leme atravessa o casco. Bolinas: estruturas longitudinais na curva do bojo que amortecem a amplitude dos balanços. Quilhas de docagem: longarinas adicionais no fundo para melhor suporte nos blocos de docagem.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.99, 1.100, 1.102 e 1.103, PDF 55–56"
+  },
+  {
+   "id": "an012-10",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre zinco protetor e buchas, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Os zincos protetores protegem as peças de aço contra a ação galvânica da água do mar.",
+    "Os zincos protetores devem ser fundidos e nunca laminados.",
+    "Nos tubos telescópicos longos há uma bucha externa, junto à carena, e outra interna, junto à antepara de colisão AR.",
+    "As buchas dos eixos são feitas de metal ferroso, para resistir ao desgaste."
+   ],
+   "opcoes": [
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: art. 1.104. II – falsa: é o contrário: LAMINADOS e nunca fundidos (1.104). III – verdadeira: art. 1.105. IV – falsa: são de metal NÃO ferroso, material sintético ou pau de peso (1.105).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.104 e 1.105, PDF 56"
+  },
+  {
+   "id": "an012-11",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Verdugo\n(2) Pau de surriola\n(3) Verga de sécia\n(4) Raposas\n\n( ) Peça reforçada no costado, para proteção nas atracações.\n( ) Verga na popa que indica a posição de hélices sem guarda-hélice.\n( ) Recessos na extremidade inferior do escovém para alojar as âncoras, em navios de proa bulbosa.\n( ) Verga disparada do costado a vante para amarrar embarcações quando no porto.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 2 – 1",
+    "1 – 2 – 3 – 4",
+    "1 – 4 – 3 – 2",
+    "1 – 3 – 4 – 2",
+    "3 – 4 – 1 – 2"
+   ],
+   "correta": 3,
+   "comentario": "Verdugo: peça reforçada no costado, para proteção nas atracações. Pau de surriola: verga disparada do costado a vante para amarrar embarcações quando no porto. Verga de sécia: verga na popa que indica a posição de hélices sem guarda-hélice. Raposas: recessos na extremidade inferior do escovém para alojar as âncoras, em navios de proa bulbosa.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.107 a 1.109 e 1.115, PDF 57–59"
+  },
+  {
+   "id": "an012-12",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Nas castanhas que suportam os turcos, a superior chama-se ________ e a inferior, ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "palmatória; carlinga",
+    "cabide; cachimbo",
+    "cachimbo; palmatória",
+    "castanhola; patim",
+    "palmatória; cachimbo"
+   ],
+   "correta": 4,
+   "comentario": "Art. 1.117: palmatória a superior e cachimbo a inferior.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.117, PDF 59"
+  },
+  {
+   "id": "an012-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O conduto que, partindo de um embornal, atravessa o costado ou desce até próximo da linha-d'água, escoando as águas sem sujar o costado, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o agulheiro.",
+    "o suplemento de válvula.",
+    "a buzina.",
+    "a dala.",
+    "a descarga."
+   ],
+   "correta": 3,
+   "comentario": "Art. 1.110. Descargas são as aberturas no costado para as águas dos serviços do navio (1.96).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.110, PDF 58"
+  },
+  {
+   "id": "an012-14",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Buzina\n(2) Tamanca\n(3) Balaústre\n(4) Corrimão da borda\n\n( ) Coluna que sustenta o corrimão da borda, os cabos ou as correntes.\n( ) Peça elíptica fixada na borda que serve de guia aos cabos de amarração.\n( ) Peça fixada no convés ou na borda para passagem dos cabos de amarração.\n( ) Peça de madeira que forma o remate superior da borda.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3 – 4",
+    "1 – 3 – 4 – 2",
+    "3 – 1 – 2 – 4",
+    "2 – 4 – 3 – 1",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Buzina: peça elíptica fixada na borda que serve de guia aos cabos de amarração. Tamanca: peça fixada no convés ou na borda para passagem dos cabos de amarração. Balaústre: coluna que sustenta o corrimão da borda, os cabos ou as correntes. Corrimão da borda: peça de madeira que forma o remate superior da borda.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.118 a 1.121, PDF 60"
+  },
+  {
+   "id": "an012-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Carlinga\n(2) Jazentes\n(3) Quartel\n(4) Xadrez\n\n( ) Tabuado colocado nos patins, junto a portas ou postos de manobra, para servir de piso.\n( ) Estruturas para assentar máquinas e equipamentos de convés.\n( ) Seção desmontável de um assoalho, estrado ou cobertura.\n( ) Gola metálica onde se apoia o pé de um mastro.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1 – 4",
+    "2 – 4 – 1 – 3",
+    "4 – 2 – 3 – 1",
+    "1 – 4 – 3 – 2",
+    "2 – 1 – 3 – 4"
+   ],
+   "correta": 2,
+   "comentario": "Carlinga: gola metálica onde se apoia o pé de um mastro. Jazentes: estruturas para assentar máquinas e equipamentos de convés. Quartel: seção desmontável de um assoalho, estrado ou cobertura. Xadrez: tabuado colocado nos patins, junto a portas ou postos de manobra, para servir de piso. Já caiu (2008, q65): carlinga.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.122 a 1.125, PDF 61"
+  },
+  {
+   "id": "an012-16",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Sobre as portas a bordo, são afirmações corretas, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Portas de visita são praticadas no teto do fundo duplo ou em tanques, dando passagem a um homem.",
+    "Portas de visita dão passagem franca de um compartimento a outro no mesmo convés, em anteparas.",
+    "Portas estanques estabelecem ou interceptam o trânsito entre anteparas estanques.",
+    "O termo porta designa também as abas que giram sobre gonzos para fechar a abertura.",
+    "Portas de visita permitem a inspeção, a limpeza e o tratamento dos espaços."
+   ],
+   "correta": 1,
+   "comentario": "A passagem franca entre compartimentos num mesmo convés é a PORTA comum (1.129). Portas de visita fecham aberturas em tetos de fundo duplo e tanques (1.131).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.129 a 1.131, PDF 62"
+  },
+  {
+   "id": "an012-17",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre compartimentos de bordo, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Praça-d'armas é o refeitório dos Oficiais num navio de guerra.",
+    "Túnel de escotilha é o espaço vertical que comunica escotilhas superpostas em diferentes conveses.",
+    "Corredor é a passagem estreita entre anteparas que comunica compartimentos de conveses diferentes.",
+    "Antecâmara é o compartimento que precede uma câmara."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "I, II, III e IV são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: art. 1.70. II – verdadeira: art. 1.66. III – falsa: comunica compartimentos de um MESMO convés (1.78). IV – verdadeira: art. 1.73.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.66, 1.70, 1.73 e 1.78, PDF 49–50"
+  },
+  {
+   "id": "an012-18",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre acessórios na carena e no costado, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O suplemento de uma válvula liga o orifício da carena à válvula de aspiração do mar e a suporta.",
+    "(   ) A guarda do hélice protege, nas atracações, os hélices muito disparados do casco.",
+    "(   ) O tubulão do leme é por onde o eixo propulsor atravessa o casco.",
+    "(   ) O verdugo é comum especialmente nos rebocadores, como proteção nas atracações."
+   ],
+   "opcoes": [
+    "F – V – F – F",
+    "F – V – V – V",
+    "V – V – F – F",
+    "V – F – F – V",
+    "V – V – F – V"
+   ],
+   "correta": 4,
+   "comentario": "1ª V: art. 1.101. 2ª V: art. 1.106. 3ª F: é por onde passa a MADRE DO LEME; o eixo passa pelo tubo telescópico (1.99 e 1.100). 4ª V: art. 1.107.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.99 a 1.101, 1.106 e 1.107, PDF 55–57"
+  },
+  {
+   "id": "an012-19",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Cabeço\n(2) Cunho\n(3) Escoteira\n(4) Malagueta\n\n( ) Peça de metal em forma de cruz, fixada ao convés, para dar volta a cabos.\n( ) Peça de metal em forma de bigorna para dar volta a cabos.\n( ) Pino de metal ou madeira preso verticalmente para dar volta a cabos.\n( ) Colunas circulares duplas para dar volta às espias e cabos de reboque.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 4 – 1",
+    "4 – 2 – 1 – 3",
+    "2 – 1 – 4 – 3",
+    "4 – 3 – 2 – 1",
+    "3 – 1 – 4 – 2"
+   ],
+   "correta": 0,
+   "comentario": "Cabeço: colunas circulares duplas para dar volta às espias e cabos de reboque. Cunho: peça de metal em forma de bigorna para dar volta a cabos. Escoteira: peça de metal em forma de cruz, fixada ao convés, para dar volta a cabos. Malagueta: pino de metal ou madeira preso verticalmente para dar volta a cabos.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.136 a 1.138 e 1.140, PDF 64"
+  },
+  {
+   "id": "an012-20",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Reclamos\n(2) Retorno\n(3) Olhal\n(4) Arganéu\n\n( ) Anel de metal, que pode ter haste, para engatar aparelho ou amarrar cabo.\n( ) Peças curvas abertas em cima, fixadas em partes altas, que guiam os cabos do aparelho.\n( ) Olhal com uma argola móvel no anel.\n( ) Qualquer peça que muda a direção de um cabo sem forte atrito.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3 – 4",
+    "4 – 3 – 2 – 1",
+    "4 – 2 – 3 – 1",
+    "3 – 1 – 4 – 2",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 3,
+   "comentario": "Reclamos: peças curvas abertas em cima, fixadas em partes altas, que guiam os cabos do aparelho. Retorno: qualquer peça que muda a direção de um cabo sem forte atrito. Olhal: anel de metal, que pode ter haste, para engatar aparelho ou amarrar cabo. Arganéu: olhal com uma argola móvel no anel. Já caiu (2008, q65): reclamos.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.139 e 1.141 a 1.143, PDF 64–65"
+  },
+  {
+   "id": "an012-21",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre cabeços, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "A bordo, os cabeços são colunas singelas dotadas de tetas.",
+    "Os cabeços são colocados geralmente no plano diametral.",
+    "Nas pequenas embarcações, os cabeços são sempre de madeira.",
+    "No cais, os cabeços para amarração dos navios não são montados aos pares.",
+    "Os cabeços a bordo não fazem parte do arranjo de reboque de emergência."
+   ],
+   "correta": 3,
+   "comentario": "Art. 1.136. A bordo são colunas DUPLAS, junto à amurada ou balaustradas, e hoje integram o reboque de emergência; podem ser de bronze ou aço. Cabeço singelo com tetas é a ABITA (1.159).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.136 e 1.159, PDF 64 e 68"
+  },
+  {
+   "id": "an012-22",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Picadeiros\n(2) Berço\n(3) Pedestal\n(4) Gaiuta\n\n( ) Suporte sobre o convés para apoiar uma peça volante.\n( ) Suportes onde assenta uma embarcação miúda, com a forma do seu fundo.\n( ) Armação com abas envidraçadas que cobre escotilhas de ar e luz.\n( ) Jazente sobre o qual assentam peças que giram em torno de eixo vertical.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 1 – 3",
+    "4 – 1 – 3 – 2",
+    "2 – 1 – 4 – 3",
+    "3 – 2 – 1 – 4",
+    "3 – 4 – 2 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Picadeiros: suportes onde assenta uma embarcação miúda, com a forma do seu fundo. Berço: suporte sobre o convés para apoiar uma peça volante. Pedestal: jazente sobre o qual assentam peças que giram em torno de eixo vertical. Gaiuta: armação com abas envidraçadas que cobre escotilhas de ar e luz.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.144 a 1.146 e 1.148, PDF 65–66"
+  },
+  {
+   "id": "an012-23",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Para fundear, o navio dispõe da máquina de suspender e dos acessórios que aguentam a amarra. Pertencem ao aparelho de fundear e suspender, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a abita.",
+    "o mordente.",
+    "a boça da amarra.",
+    "o cabrestante.",
+    "o pino de braga."
+   ],
+   "correta": 0,
+   "comentario": "Art. 1.154: máquina de suspender (cabrestante ou molinete), mordente, boça da amarra e pino de braga. A abita é peça do arranjo de AMARRAÇÃO (1.159).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.154 e 1.159, PDF 67–68"
+  },
+  {
+   "id": "an012-24",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre cabrestante e molinete, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O cabrestante é constituído por um tambor vertical.",
+    "(   ) O molinete tem tambores ligados a um eixo vertical.",
+    "(   ) A coroa de barbotim tem formato próprio para acomodar os elos da amarra.",
+    "(   ) O cabrestante serve para suspender a amarra, mas não para alar espias."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "V – V – V – V",
+    "V – F – V – V",
+    "V – V – F – F",
+    "F – F – V – V"
+   ],
+   "correta": 0,
+   "comentario": "1ª V: art. 1.155. 2ª F: o eixo do molinete é HORIZONTAL (1.156). 3ª V: art. 1.156. 4ª F: serve para alar espia ou suspender a amarra (1.155).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.155 e 1.156, PDF 67"
+  },
+  {
+   "id": "an012-25",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Mordente\n(2) Boça da amarra\n(3) Abita\n(4) Quebra-mar\n\n( ) Cabeço de aço singelo, com tetas, onde a espia dá volta redonda.\n( ) Estrutura no convés, na proa, que desvia a água embarcada para as saídas.\n( ) Peça fixa no convés que aguenta a amarra, mordendo-a em um elo.\n( ) Pedaço de cabo ou corrente com que se aboça a amarra.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 3 – 1",
+    "2 – 3 – 4 – 1",
+    "4 – 1 – 3 – 2",
+    "4 – 3 – 2 – 1",
+    "3 – 4 – 1 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Mordente: peça fixa no convés que aguenta a amarra, mordendo-a em um elo. Boça da amarra: pedaço de cabo ou corrente com que se aboça a amarra. Abita: cabeço de aço singelo, com tetas, onde a espia dá volta redonda. Quebra-mar: estrutura no convés, na proa, que desvia a água embarcada para as saídas.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.151 e 1.157 a 1.159, PDF 66–68"
+  },
+  {
+   "id": "an012-26",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre peças do aparelho de fundear e acessórios.",
+   "afirmativas": [],
+   "opcoes": [
+    "O tubo da gateira tem na extremidade superior um meio de fechamento.",
+    "A amarra é uma corrente de elos sem malhete, usada para talingar a âncora.",
+    "A âncora faz presa no fundo e aguenta o navio por meio da amarra.",
+    "O aparelho de governo inclui as portas do leme, madres, gualdropes e a máquina do leme.",
+    "A bucha do escovém evita a entrada de água em alto-mar."
+   ],
+   "correta": 1,
+   "comentario": "A amarra é constituída por elos COM malhete (estai) (1.153).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.149, 1.150, 1.152, 1.153 e 1.160, PDF 66–68"
+  },
+  {
+   "id": "an012-27",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre mastros e bandeiras, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Nos navios de guerra com dois mastros, o de ré é o mastro de honra.",
+    "Nos navios de guerra, a Bandeira Nacional é içada no pau da bandeira somente com o navio fundeado ou atracado.",
+    "O pau do jeque fica na popa e nele se iça a bandeira de cruzeiro.",
+    "Nos navios mercantes de propulsão mecânica, o mastro principal é o de ré."
+   ],
+   "opcoes": [
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas IV é verdadeira.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: art. 1.162. II – verdadeira: art. 1.165. III – falsa: fica no BICO DE PROA (1.166). IV – verdadeira: art. 1.162: mastro de vante e mastro principal ou de ré.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.162, 1.165 e 1.166, PDF 68–69"
+  },
+  {
+   "id": "an012-28",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quando, no local do pau de carga, não há mastro, o amante é fixado a uma coluna vertical chamada:",
+   "afirmativas": [],
+   "opcoes": [
+    "estai da borda.",
+    "carlinga.",
+    "toco ou pescador.",
+    "espinhaço.",
+    "turco."
+   ],
+   "correta": 2,
+   "comentario": "Art. 1.163.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.163, PDF 69"
+  },
+  {
+   "id": "an012-29",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada elemento do toldo à sua descrição e assinale a sequência correta.\n(1) Sanefas\n(2) Espinhaço\n(3) Vergueiro\n(4) Fasquias\n\n( ) Vigas transversais de madeira da armação do toldo.\n( ) Cabo ou vergalhão na borda ou antepara onde se amarram os fiéis do toldo.\n( ) Cabo ou viga no plano diametral que suporta o toldo a meio.\n( ) Cortinas amarradas ao vergueiro para resguardar o convés.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 4 – 1",
+    "4 – 2 – 3 – 1",
+    "4 – 3 – 2 – 1",
+    "2 – 1 – 3 – 4",
+    "1 – 3 – 4 – 2"
+   ],
+   "correta": 2,
+   "comentario": "Sanefas: cortinas amarradas ao vergueiro para resguardar o convés. Espinhaço: cabo ou viga no plano diametral que suporta o toldo a meio. Vergueiro: cabo ou vergalhão na borda ou antepara onde se amarram os fiéis do toldo. Fasquias: vigas transversais de madeira da armação do toldo.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.169 a 1.171 e 1.173, PDF 70"
+  },
+  {
+   "id": "an012-30",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Meia-laranja\n(2) Capuchana\n(3) Sarilho\n(4) Selha\n\n( ) Tambor horizontal manual onde se colhem as espias.\n( ) Vaso em forma de tina para acondicionar um cabo de manobra.\n( ) Capa com que se cobre a meia-laranja.\n( ) Armação sobre escotilha de pessoal para sustentar cobertura de lona.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 1 – 3",
+    "1 – 2 – 3 – 4",
+    "2 – 3 – 4 – 1",
+    "3 – 4 – 2 – 1",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Meia-laranja: armação sobre escotilha de pessoal para sustentar cobertura de lona. Capuchana: capa com que se cobre a meia-laranja. Sarilho: tambor horizontal manual onde se colhem as espias. Selha: vaso em forma de tina para acondicionar um cabo de manobra. Já caiu (2008, q65): selha.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.174, 1.175, 1.178 e 1.179, PDF 70–71"
+  },
+  {
+   "id": "an012-31",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "O equipamento de içamento empregado para lançar e recolher embarcações é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "retorno.",
+    "pau de surriola.",
+    "turco.",
+    "ninho de pega.",
+    "cabrestante."
+   ],
+   "correta": 2,
+   "comentario": "Art. 1.181: turco (davit), que também pode içar pequenas cargas.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.181, PDF 71"
+  },
+  {
+   "id": "an012-32",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Quando há ventilação forçada, as bocas que extraem o ar viciado chamam-se exaustores.",
+    "Cabo de vaivém é passado para o pessoal segurar-se nas manobras ou em alto-mar.",
+    "Visor é a chapa sobre as janelas do passadiço contra sol e chuva.",
+    "Os ventiladores tipo cachimbo são quase sempre móveis, podendo ser voltados para o vento.",
+    "Ninho de pega é a armação fixa por ante à ré do mastro, usada como posto de vigia."
+   ],
+   "correta": 4,
+   "comentario": "O ninho de pega é fixo por ANTEAVANTE do mastro (1.183).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.176 e 1.182 a 1.184, PDF 71–72"
+  },
+  {
+   "id": "an012-33",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre o aparelho do navio e os toldos, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O aparelho do navio compreende mastros, mastaréus, vergas, paus de carga, moitões e os cabos necessários.",
+    "Aparelho de laborar é o conjunto dos cabos fixos do aparelho do navio.",
+    "As seções do toldo são numeradas de ré para vante.",
+    "O estai da borda é uma coluna inclinada que apoia a borda, um balaústre ou a estrutura de um toldo."
+   ],
+   "opcoes": [
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas IV é verdadeira.",
+    "Apenas I é verdadeira.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I e IV são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: art. 1.161. II – falsa: cabos fixos formam o aparelho FIXO (1.161). III – falsa: de VANTE para ré (1.168). IV – verdadeira: art. 1.180.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.161, 1.168 e 1.180, PDF 68, 70 e 71"
+  },
+  {
+   "id": "an012-34",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre escadas e acessórios do costado.",
+   "afirmativas": [],
+   "opcoes": [
+    "A dala da cozinha é um tubulão móvel adaptado a uma saída na borda para despejo do lixo triturado.",
+    "A escada do portaló é colocada por dentro do casco, junto ao portaló.",
+    "Os degraus da escada vertical são vergalhões de aço.",
+    "A figura de proa fica na parte superior e extrema da roda de proa.",
+    "As plataformas dos extremos da escada do portaló chamam-se patim superior e inferior."
+   ],
+   "correta": 1,
+   "comentario": "A escada do portaló é colocada POR FORA do casco (1.112).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.111 a 1.113 e 1.116, PDF 58–59"
+  }
+ ]
+}

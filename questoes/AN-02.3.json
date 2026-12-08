@@ -1,0 +1,515 @@
+{
+ "materia": "AN",
+ "sessao": "AN-02.3",
+ "titulo": "Geometria do navio: trim, banda, lastro, curvas hidrostáticas e cálculos de calado",
+ "fonte_geral": "Arte Naval (Fonseca), v.1, 8ª ed., Cap. 2, arts. 2.82 a 2.90 (PDF 107–121)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an023-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Compassar\n(2) Aprumar\n(3) Abicado\n(4) Derrabado\n\n( ) Inclinado para ré.\n( ) Tirar o trim do navio.\n( ) Tirar a banda do navio.\n( ) Inclinado para vante.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 1 – 2 – 3",
+    "2 – 1 – 3 – 4",
+    "3 – 2 – 1 – 4",
+    "2 – 1 – 4 – 3",
+    "3 – 1 – 2 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Compassar: tirar o trim do navio. Aprumar: tirar a banda do navio. Abicado: inclinado para vante. Derrabado: inclinado para ré.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.82, PDF 107"
+  },
+  {
+   "id": "an023-02",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre trim e banda, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Trim é também a diferença entre os calados AV e AR, expressa em metros ou pés.",
+    "A banda é medida em graus.",
+    "Navio sem banda nem trim está em flutuação direita.",
+    "Havendo trim, é preferível que o navio esteja abicado, para melhorar o governo."
+   ],
+   "opcoes": [
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 2.82. II – verdadeira: art. 2.82. III – verdadeira: art. 2.82. IV – falsa: é preferível APOPADO; abicado embarca mais água, perde eficiência propulsiva e governa pior (2.82).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.82, PDF 107"
+  },
+  {
+   "id": "an023-03",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre lastro, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O lastro temporário é sempre líquido.",
+    "(   ) O lastro permanente pode ser constituído por concreto, sucata ou linguados de ferro ou chumbo.",
+    "(   ) O lastro permanente é usado principalmente para corrigir o trim em cada viagem.",
+    "(   ) Compartimentos do fundo duplo podem servir de tanques de lastro, corrigindo trim ou banda."
+   ],
+   "opcoes": [
+    "V – F – F – V",
+    "F – V – F – F",
+    "V – V – F – V",
+    "V – V – V – V",
+    "V – F – F – F"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: art. 2.83. 2ª V: art. 2.83. 3ª F: corrige má distribuição de pesos por falha de projeto ou mudança de serviço (2.83). 4ª V: art. 2.83.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.83, PDF 107–108"
+  },
+  {
+   "id": "an023-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As curvas hidrostáticas apresentam as propriedades da forma da carena:",
+   "afirmativas": [],
+   "opcoes": [
+    "para um grande número de ângulos de banda.",
+    "para um grande número de flutuações direitas.",
+    "somente para a flutuação leve e a normal.",
+    "somente para a flutuação em plena carga.",
+    "para cada condição de mar e velocidade."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.84. Os valores de deslocamento valem para flutuações direitas ou suas isocarenas por inclinação transversal; com trim são aproximação.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.84, PDF 108 e 112"
+  },
+  {
+   "id": "an023-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre o uso das curvas hidrostáticas.",
+   "afirmativas": [],
+   "opcoes": [
+    "A escala vertical representa os calados médios na quilha.",
+    "A aproximação é julgada suficiente na prática para trim de até 1 grau, inclusive.",
+    "Há curva de correção ao deslocamento para o navio com trim pela popa.",
+    "Há curvas distintas de deslocamento para água salgada e para água doce.",
+    "Os deslocamentos lidos são corretos para qualquer inclinação longitudinal do navio."
+   ],
+   "correta": 4,
+   "comentario": "São corretos apenas para flutuações direitas (e isocarenas transversais); com trim são aproximação (2.84, curva 13).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.84, PDF 108–112"
+  },
+  {
+   "id": "an023-06",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio cala 8,5 pés AV e 10,5 pés AR. Para o calado médio, a curva dá 1.120 t de deslocamento, e a correção é de 2,5 t para cada pé de trim pela popa. O deslocamento corrigido é:",
+   "afirmativas": [],
+   "opcoes": [
+    "1.145 t.",
+    "1.115 t.",
+    "1.125 t.",
+    "1.120 t.",
+    "1.122,5 t."
+   ],
+   "correta": 2,
+   "comentario": "Trim = 10,5 − 8,5 = 2 pés pela popa; correção = 2 × 2,5 = 5 t, a somar: 1.125 t.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.84, PDF 112"
+  },
+  {
+   "id": "an023-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na escala de deslocamento dos navios mercantes, o zero do expoente de carga corresponde ao:",
+   "afirmativas": [],
+   "opcoes": [
+    "deslocamento leve.",
+    "deslocamento padrão.",
+    "deslocamento em plena carga.",
+    "deslocamento normal.",
+    "deslocamento moldado."
+   ],
+   "correta": 0,
+   "comentario": "Art. 2.85.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.85, PDF 113"
+  },
+  {
+   "id": "an023-08",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "A área do plano de flutuação de um navio em água salgada é de 2.000 m². Pela fórmula T = 0,01026·AF, as toneladas por centímetro de imersão são:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,05 t.",
+    "20,52 t.",
+    "21,50 t.",
+    "205,2 t.",
+    "19,50 t."
+   ],
+   "correta": 1,
+   "comentario": "T = 0,01026 × 2.000 = 20,52 t/cm.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.86, PDF 115"
+  },
+  {
+   "id": "an023-09",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um navio de formas cheias (CB > 0,7), com L = 150 m entre perpendiculares e B = 20 m, está em plena carga. Pela regra de Baistrocchi, as toneladas por centímetro são aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,52 t.",
+    "25,2 t.",
+    "22,5 t.",
+    "30,8 t.",
+    "21,0 t."
+   ],
+   "correta": 1,
+   "comentario": "Formas cheias: T = 0,0084·L·B = 0,0084 × 3.000 = 25,2 t. Os coeficientes 0,0075 (formas ordinárias) e 0,0070 (finas) dariam 22,5 e 21 t.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.86, PDF 115"
+  },
+  {
+   "id": "an023-10",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre toneladas por centímetro e por polegada, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "As regras de Baistrocchi aplicam-se ao navio em plena carga.",
+    "Dentro de cerca de 30 cm acima ou abaixo da linha-d'água normal, a variação pode ser tomada como proporcional.",
+    "Na água do mar, a área de flutuação em pés quadrados dividida por 432 dá as toneladas por polegada.",
+    "Uma regra prática é tomar 1/10 do comprimento do navio em pés como as toneladas por polegada."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas I e II são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: art. 2.86. II – verdadeira: art. 2.86. III – falsa: na água SALGADA divide-se por 420; 432 é da água doce (2.86b). IV – verdadeira: art. 2.86b.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.86, PDF 115–116"
+  },
+  {
+   "id": "an023-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "A área do plano de flutuação de um navio é de 8.400 pés quadrados. Em água salgada, o número de toneladas longas por polegada de imersão é:",
+   "afirmativas": [],
+   "opcoes": [
+    "24.",
+    "19,4.",
+    "240.",
+    "16,8.",
+    "20."
+   ],
+   "correta": 4,
+   "comentario": "Art. 2.86b: AF/420 na água salgada = 8.400/420 = 20. Dividir por 432 (≈19,4) vale para água doce.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.86, PDF 116"
+  },
+  {
+   "id": "an023-12",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Calcule o deslocamento aproximado em água salgada (1,026 t/m³) de um navio com L = 120 m, B = 16 m, calado médio de 6 m e CB = 0,65.",
+   "afirmativas": [],
+   "opcoes": [
+    "cerca de 6.739 t.",
+    "cerca de 7.488 t.",
+    "cerca de 4.994 t.",
+    "cerca de 7.683 t.",
+    "cerca de 11.820 t."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.87: V = L·B·C·CB = 120 × 16 × 6 × 0,65 = 7.488 m³; W = 1,026 × 7.488 ≈ 7.683 t. 7.488 é o volume; 11.820 esquece o CB.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.87, PDF 116–117"
+  },
+  {
+   "id": "an023-13",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio tem 16 t por centímetro de imersão. Após uma descarga sem alteração do trim, os calados AV e AR diminuíram 5 cm. O peso desembarcado foi de:",
+   "afirmativas": [],
+   "opcoes": [
+    "800 t.",
+    "160 t.",
+    "40 t.",
+    "80 t.",
+    "32 t."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.88: p = 16 × 5 = 80 t. A diminuição do calado médio é de 5 cm (não se somam AV e AR).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.88, PDF 118"
+  },
+  {
+   "id": "an023-14",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "facil",
+   "enunciado": "Com 20 t por centímetro, um navio consome 100 t de óleo de um tanque situado na vertical do centro de flutuação. O calado:",
+   "afirmativas": [],
+   "opcoes": [
+    "aumenta 5 cm, sem variar o trim.",
+    "diminui 0,5 cm, sem variar o trim.",
+    "diminui 5 cm, aumentando o trim.",
+    "diminui 20 cm, sem variar o trim.",
+    "diminui 5 cm, sem variar o trim."
+   ],
+   "correta": 4,
+   "comentario": "100/20 = 5 cm; peso retirado na vertical do CF não altera o trim.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.88, PDF 117–118"
+  },
+  {
+   "id": "an023-15",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Para embarcar um peso sem alterar o trim nem a banda, o centro de gravidade desse peso deve ficar na vertical que passa pelo:",
+   "afirmativas": [],
+   "opcoes": [
+    "centro de flutuação.",
+    "metacentro longitudinal.",
+    "centro de gravidade inicial do casco.",
+    "centro de carena.",
+    "meio do comprimento entre perpendiculares."
+   ],
+   "correta": 0,
+   "comentario": "Art. 2.88: na vertical do CF há apenas imersão paralela. Nos navios de guerra, o CF fica cerca de 0,04 L por ante à ré do meio, e não no meio.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.88, PDF 117"
+  },
+  {
+   "id": "an023-16",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Nos navios de guerra, considera-se o centro da flutuação normal a cerca de ________ do comprimento entre perpendiculares, medido a partir da perpendicular de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "0,50; vante",
+    "0,54; vante",
+    "0,04; vante",
+    "0,54; ré",
+    "0,46; vante"
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.88: 0,04 L por ante à ré do meio de L, ou 0,54 L a partir da PP-AV.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.88, PDF 117–118"
+  },
+  {
+   "id": "an023-17",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Ao sair do mar e entrar em um rio de água doce, sem alterar o peso, o navio:",
+   "afirmativas": [],
+   "opcoes": [
+    "diminui o calado, pois precisa deslocar menor volume de água.",
+    "diminui o calado, pois a água doce é menos densa que a salgada.",
+    "aumenta o calado, pois precisa deslocar maior volume de água.",
+    "aumenta o calado, pois o seu deslocamento em peso aumenta.",
+    "mantém o calado, pois o deslocamento em peso não se altera."
+   ],
+   "correta": 2,
+   "comentario": "Art. 2.89: o peso não muda; como a água doce pesa menos por m³, o volume deslocado cresce.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.89, PDF 118"
+  },
+  {
+   "id": "an023-18",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio de 3.000 t de deslocamento, com 6 t por centímetro e calado médio de 5,20 m no mar, entra em água doce (salgada 1,026; doce 1,010 t/m³). Pelo método do Arte Naval, o novo calado médio é:",
+   "afirmativas": [],
+   "opcoes": [
+    "5,36 m.",
+    "5,12 m.",
+    "5,25 m.",
+    "5,28 m.",
+    "6,00 m."
+   ],
+   "correta": 3,
+   "comentario": "Peso equivalente = 0,016 × 3.000 = 48 t; 48/6 = 8 cm de imersão: 5,28 m. Mesmo raciocínio cobrado em 2012 (q3).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.89, PDF 118–119"
+  },
+  {
+   "id": "an023-19",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "(Prova de 2012) Um navio tem deslocamento de 2.500 t, calado médio de 6,8 m em água salgada e 4 t por centímetro de variação de calado. Considerando 1,026 e 1,010 t/m³, seu calado em água doce será de:",
+   "afirmativas": [],
+   "opcoes": [
+    "7,8 m.",
+    "6,9 m.",
+    "7,2 m.",
+    "6,8 m.",
+    "6,7 m."
+   ],
+   "correta": 1,
+   "comentario": "0,016 × 2.500 = 40 t; 40/4 = 10 cm; 6,8 + 0,10 = 6,9 m. Já caiu (2012, q3).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.89, PDF 118"
+  },
+  {
+   "id": "an023-20",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio de formas ordinárias, em plena carga, com 8 m de calado, passa do mar para um rio. Pela regra aproximada de 1,3 cm por metro de calado, o aumento de calado será de:",
+   "afirmativas": [],
+   "opcoes": [
+    "6,2 cm.",
+    "8,0 cm.",
+    "10,4 cm.",
+    "13,0 cm.",
+    "1,3 cm."
+   ],
+   "correta": 2,
+   "comentario": "8 × 1,3 = 10,4 cm.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.89, PDF 119"
+  },
+  {
+   "id": "an023-21",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Para navio mercante com calado máximo de 32 pés, a regra prática indica, ao passar para a água doce, um aumento de calado de:",
+   "afirmativas": [],
+   "opcoes": [
+    "4 polegadas.",
+    "0,8 pé.",
+    "16 polegadas.",
+    "8 polegadas.",
+    "8 centímetros."
+   ],
+   "correta": 3,
+   "comentario": "Art. 2.89: 1/4 do calado máximo em pés = aumento em polegadas: 32/4 = 8 polegadas.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.89, PDF 119"
+  },
+  {
+   "id": "an023-22",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio passa de 6,00 m AV e 7,00 m AR para 6,40 m AV e 6,70 m AR. A variação de trim e o novo trim são:",
+   "afirmativas": [],
+   "opcoes": [
+    "0,10 m; 0,30 m pela popa.",
+    "0,30 m; 0,70 m pela popa.",
+    "0,70 m; 0,30 m pela proa.",
+    "0,40 m; 0,30 m pela popa.",
+    "0,70 m; 0,30 m pela popa."
+   ],
+   "correta": 4,
+   "comentario": "Variação de trim = aumento numa extremidade + diminuição na outra = 0,40 + 0,30 = 0,70 m; novo trim = 6,70 − 6,40 = 0,30 m pela popa.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.90, PDF 119"
+  },
+  {
+   "id": "an023-23",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Dados W = 5.000 t, L = 100 m e GM' = 100 m, um peso de 25 t já a bordo é movido 40 m para vante. Os calados iniciais são 5,00 m AV e 5,40 m AR. Considerando iguais as mudanças nas extremidades, os novos calados AV e AR são:",
+   "afirmativas": [],
+   "opcoes": [
+    "5,10 m e 5,30 m.",
+    "4,90 m e 5,50 m.",
+    "5,20 m e 5,20 m.",
+    "5,05 m e 5,35 m.",
+    "5,20 m e 5,60 m."
+   ],
+   "correta": 0,
+   "comentario": "Variação de trim = p·l·L/(W·GM') = 25 × 40 × 100 / (5.000 × 100) = 0,20 m, metade em cada extremidade. Peso para vante: AV aumenta 10 cm e AR diminui 10 cm.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.90, PDF 119–120"
+  },
+  {
+   "id": "an023-24",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um navio tem W = 8.000 t, L = 100 m e GM' = 125 m. O momento que faz variar o trim de 1 cm e a variação causada ao se mover 20 t por 30 m são:",
+   "afirmativas": [],
+   "opcoes": [
+    "80 t·m; 7,5 cm.",
+    "125 t·m; 4,8 cm.",
+    "10 t·m; 60 cm.",
+    "100 t·m; 6 cm.",
+    "100 t·m; 3 cm."
+   ],
+   "correta": 3,
+   "comentario": "Momento = W·GM'/(100·L) = 8.000 × 125 / 10.000 = 100 t·m. Variação = 20 × 30 / 100 = 6 cm. 80 t·m seria a regra aproximada W/100, que supõe GM' ≈ L.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.90, PDF 120"
+  },
+  {
+   "id": "an023-25",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a regra aproximada do momento para variar o trim em 1 cm (um centésimo do deslocamento), analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Supõe, para navios de guerra de proporções ordinárias, GM' quase igual ao comprimento L.",
+    "Não se aplica às embarcações de grande calado nem às de tipo especial.",
+    "Para navios mercantes, o momento real será provavelmente 30 a 40% superior ao da regra.",
+    "Nos navios curtos e largos, GM' é maior que L."
+   ],
+   "opcoes": [
+    "Apenas II, III e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: art. 2.90b. II – verdadeira: art. 2.90b. III – verdadeira: art. 2.90b. IV – falsa: nos curtos e largos GM' é MENOR que L; maior nos compridos e finos (2.90b).",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.90, PDF 120"
+  },
+  {
+   "id": "an023-26",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Calados iniciais: 8,20 m AV e 8,50 m AR; 20 t por centímetro; momento para variar 1 cm de trim: 150 t·m. Embarcam-se 40 t, 15 m a vante do centro de flutuação (CF a meia-nau). Os novos calados AV e AR são:",
+   "afirmativas": [],
+   "opcoes": [
+    "8,24 m e 8,50 m.",
+    "8,20 m e 8,54 m.",
+    "8,24 m e 8,54 m.",
+    "8,22 m e 8,52 m.",
+    "8,26 m e 8,48 m."
+   ],
+   "correta": 0,
+   "comentario": "Imersão paralela: 40/20 = 2 cm (8,22 e 8,52). Momento = 40 × 15 = 600 t·m; variação de trim = 600/150 = 4 cm, 2 cm em cada extremidade, para vante: AV 8,24 e AR 8,50.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.90, PDF 121"
+  },
+  {
+   "id": "an023-27",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No método do Arte Naval para o embarque de pesos, que dá boa aproximação quando eles são menores que 2% do deslocamento, a ordem correta é:",
+   "afirmativas": [],
+   "opcoes": [
+    "levar o peso à posição real e achar o trim; depois supô-lo no CF e achar a banda.",
+    "supor o peso no CF e achar a imersão; depois levá-lo à posição real e achar o trim.",
+    "supor o peso no metacentro e achar a imersão; depois corrigir pelo calado moldado.",
+    "achar o momento em relação à proa; depois dividi-lo pelas toneladas por centímetro.",
+    "supor o peso no CC e achar o trim; depois levá-lo ao CF e achar a imersão média."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2.90c: primeiro a imersão paralela (toneladas por cm), depois o deslocamento do peso e o momento que altera o trim.",
+   "fonte": "Arte Naval v.1, Cap. 2, art. 2.90, PDF 121"
+  }
+ ]
+}

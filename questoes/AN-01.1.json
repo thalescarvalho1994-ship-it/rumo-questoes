@@ -1,0 +1,815 @@
+{
+ "materia": "AN",
+ "sessao": "AN-01.1",
+ "titulo": "Nomenclatura do navio: o casco, a estrutura, os conveses e a subdivisão",
+ "fonte_geral": "Arte Naval (Fonseca), v.1, 8ª ed., Cap. 1, arts. 1.1 a 1.65 (PDF 23–48)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an011-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Alhetas\n(2) Bochechas\n(3) Almeida\n(4) Delgados\n\n( ) Partes mais afiladas da carena, a vante e a ré.\n( ) Parte curva do costado na popa, logo abaixo do painel.\n( ) Partes curvas do costado, de um e de outro bordo, junto à roda de proa.\n( ) Partes curvas do costado, de um e de outro bordo, junto à popa.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 2 – 3",
+    "4 – 3 – 2 – 1",
+    "2 – 1 – 4 – 3",
+    "4 – 1 – 2 – 3",
+    "3 – 2 – 1 – 4"
+   ],
+   "correta": 1,
+   "comentario": "Alhetas: partes curvas do costado, de um e de outro bordo, junto à popa. Bochechas: partes curvas do costado, de um e de outro bordo, junto à roda de proa. Almeida: parte curva do costado na popa, logo abaixo do painel. Delgados: partes mais afiladas da carena, a vante e a ré. Já caiu (2011, q8): alheta, amura e almeida.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.19, 1.24, 1.27 e 1.28, PDF 28–31"
+  },
+  {
+   "id": "an011-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Resbordo\n(2) Cintado\n(3) Bainha\n(4) Quina\n\n( ) Fiada de chapas do costado no encontro com o convés resistente.\n( ) Interstício, por meio de solda, entre duas chapas contíguas.\n( ) Qualquer mudança brusca de direção na superfície do casco ou de uma estrutura.\n( ) Primeira fiada de chapas do forro exterior do fundo, de um e outro lado da quilha.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 1 – 2",
+    "3 – 4 – 2 – 1",
+    "3 – 2 – 4 – 1",
+    "2 – 3 – 4 – 1",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Resbordo: primeira fiada de chapas do forro exterior do fundo, de um e outro lado da quilha. Cintado: fiada de chapas do costado no encontro com o convés resistente. Bainha: interstício, por meio de solda, entre duas chapas contíguas. Quina: qualquer mudança brusca de direção na superfície do casco ou de uma estrutura. Já caiu (2011, q8): resbordo.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.29, 1.30, 1.32 e 1.33, PDF 31–32"
+  },
+  {
+   "id": "an011-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Obras vivas\n(2) Obras mortas\n(3) Costado\n(4) Bojo\n\n( ) Transição entre o fundo e o costado, podendo ser curva ou reta.\n( ) Parte lateral do casco entre o bojo e o convés mais elevado.\n( ) Parte do casco abaixo do plano de flutuação em plena carga.\n( ) Parte do casco acima do plano de flutuação em plena carga, sempre emersa.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 1 – 2 – 3",
+    "4 – 3 – 1 – 2",
+    "1 – 3 – 2 – 4",
+    "4 – 2 – 3 – 1",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Obras vivas: parte do casco abaixo do plano de flutuação em plena carga. Obras mortas: parte do casco acima do plano de flutuação em plena carga, sempre emersa. Costado: parte lateral do casco entre o bojo e o convés mais elevado. Bojo: transição entre o fundo e o costado, podendo ser curva ou reta.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.11, 1.12, 1.15 e 1.16, PDF 27"
+  },
+  {
+   "id": "an011-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre os termos que designam regiões ao longo do casco, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Bico de proa é a metade do navio por anteavante da seção a meia-nau.",
+    "Um objeto que está mais para a popa do que outro está por anteavante dele.",
+    "Em seu significado original, meia-nau refere-se à parte próxima do plano diametral, equidistante dos bordos.",
+    "Corpo de proa é a parte do navio situada por anteavante da antepara de colisão AV, junto à roda de proa.",
+    "Proa, popa e meia-nau definem trechos do casco com comprimentos determinados em fração do navio."
+   ],
+   "correta": 2,
+   "comentario": "Art. 1.7: o sentido original de meia-nau é o de equidistância dos bordos. Proa, popa e meia-nau são regiões de tamanho indefinido; corpo de proa é a METADE por anteavante da seção a meia-nau (1.9); mais para a popa é 'por ante à ré' (1.6); bico de proa é a parte extrema da proa (1.8).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.6 a 1.9, PDF 25"
+  },
+  {
+   "id": "an011-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Painel de popa é a parte do costado na popa, entre as alhetas.",
+    "Amura é também uma direção qualquer entre a proa e o través.",
+    "Amurada é a parte do costado que se eleva acima do convés, de estrutura mais leve.",
+    "Borda é o limite superior do costado.",
+    "Borda-falsa é o parapeito do navio, de estrutura mais leve, em convés exposto ao tempo."
+   ],
+   "correta": 2,
+   "comentario": "A definição dada é a da BORDA-FALSA (1.22). Amurada é a parte INTERNA dos costados, usada mais para a parte interna da borda-falsa (1.23).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.20 a 1.25, PDF 28–30"
+  },
+  {
+   "id": "an011-06",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre fundo, linha-d'água e carena, coloque V (verdadeiro) ou F (falso) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Fundo do navio é a parte inferior do casco, desde a quilha até o bojo.",
+    "(   ) A aresta inferior da faixa pintada da linha-d'água é a linha de flutuação leve.",
+    "(   ) Carena significa, com mais propriedade, o volume interno do casco nas obras vivas.",
+    "(   ) Quando o fundo é chato, diz-se que o navio tem fundo duplo."
+   ],
+   "opcoes": [
+    "V – V – F – F",
+    "V – V – F – V",
+    "V – F – F – F",
+    "V – V – V – F",
+    "V – F – V – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V: art. 1.14. 2ª V: art. 1.13. 3ª F: carena é o INVÓLUCRO do casco nas obras vivas (1.11). 4ª F: diz-se que tem fundo de prato (1.14).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.11, 1.13 e 1.14, PDF 27"
+  },
+  {
+   "id": "an011-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete: construção feita sobre o convés principal, com suas laterais distando do costado não mais do que ________ da boca, é uma ________; caso a distância seja superior, passa a chamar-se ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "4%; superestrutura; plataforma",
+    "6%; superestrutura; casaria",
+    "10%; superestrutura; tombadilho",
+    "4%; casaria; superestrutura",
+    "4%; superestrutura; casaria"
+   ],
+   "correta": 4,
+   "comentario": "Art. 1.37: o limite é de 4% da boca; acima disso é casaria (deckhouse).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.37, PDF 32"
+  },
+  {
+   "id": "an011-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Castelo de proa\n(2) Tombadilho\n(3) Poço\n(4) Contrafeito\n\n( ) Espaço entre o castelo ou o tombadilho e a superestrutura central.\n( ) Superestrutura na parte extrema da popa.\n( ) Superestrutura na parte extrema da proa.\n( ) Parte rebaixada no costado para colocar uma peça de artilharia ou alojar uma embarcação.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 4 – 3",
+    "3 – 1 – 4 – 2",
+    "4 – 3 – 1 – 2",
+    "2 – 3 – 4 – 1",
+    "3 – 2 – 1 – 4"
+   ],
+   "correta": 4,
+   "comentario": "Castelo de proa: superestrutura na parte extrema da proa. Tombadilho: superestrutura na parte extrema da popa. Poço: espaço entre o castelo ou o tombadilho e a superestrutura central. Contrafeito: parte rebaixada no costado para colocar uma peça de artilharia ou alojar uma embarcação.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.38, 1.39, 1.41 e 1.43, PDF 32–33"
+  },
+  {
+   "id": "an011-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A parte saliente formada no fundo de alguns navios pelo pé de cadaste e pela parte extrema posterior da quilha, comum nos navios com leme compensado e que dá apoio a picadeiros de docagem a ré, é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "bosso do eixo.",
+    "talhamar.",
+    "balanço de popa.",
+    "calcanhar (skeg).",
+    "delgado de ré."
+   ],
+   "correta": 3,
+   "comentario": "Art. 1.31. Bosso é a saliência em torno do eixo do hélice (1.34); balanço de popa é a parte da popa por ante à ré da quilha (1.36).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.31, PDF 31"
+  },
+  {
+   "id": "an011-10",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Bosso do eixo\n(2) Balanço de popa\n(3) Recesso\n(4) Talhamar\n\n( ) Concavidade feita numa antepara, fundo, costado ou convés para alojar equipamento.\n( ) Saliência formada na carena em torno do eixo do hélice.\n( ) Parte da popa por ante à ré da quilha.\n( ) Nos navios de aço, prolongamento que faz parte da roda de proa.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2 – 4",
+    "3 – 2 – 1 – 4",
+    "2 – 1 – 3 – 4",
+    "2 – 3 – 4 – 1",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Bosso do eixo: saliência formada na carena em torno do eixo do hélice. Balanço de popa: parte da popa por ante à ré da quilha. Recesso: concavidade feita numa antepara, fundo, costado ou convés para alojar equipamento. Talhamar: nos navios de aço, prolongamento que faz parte da roda de proa.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.34, 1.36, 1.46 e 1.48, PDF 32–34"
+  },
+  {
+   "id": "an011-11",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São exemplos de apêndices do casco, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "o leme.",
+    "a borda-falsa.",
+    "os pés-de-galinha.",
+    "o cadaste exterior.",
+    "as bolinas."
+   ],
+   "correta": 1,
+   "comentario": "Apêndices são partes pequenas que se projetam além da superfície exterior do chapeamento da CARENA (parte saliente da quilha maciça, leme, bolinas, pés-de-galinha, cadaste exterior, soleira da clara do hélice). A borda-falsa fica acima do convés.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.50, PDF 35"
+  },
+  {
+   "id": "an011-12",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um prático, no passadiço, olhando para a proa a partir do plano diametral, recebe a informação de um objeto a bombordo e por ante à ré de outro. Isso significa que o objeto está:",
+   "afirmativas": [],
+   "opcoes": [
+    "no plano diametral e mais para a popa que o outro.",
+    "à esquerda e mais para a proa que o outro.",
+    "à direita e mais para a popa que o outro.",
+    "à direita e mais para a proa que o outro.",
+    "à esquerda e mais para a popa que o outro."
+   ],
+   "correta": 4,
+   "comentario": "Bombordo é o lado esquerdo (BE, direita) para quem olha para a proa (1.5); por ante à ré significa mais para a popa (1.6).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.5 e 1.6, PDF 25"
+  },
+  {
+   "id": "an011-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção que contém apenas vigas e chapas LONGITUDINAIS.",
+   "afirmativas": [],
+   "opcoes": [
+    "Quilha, cambotas e trincaniz.",
+    "Sicordas, longarinas e trincaniz.",
+    "Trincaniz, hastilhas e quilha.",
+    "Longarinas, cavernas e sicordas.",
+    "Sicordas, vaus e longarinas."
+   ],
+   "correta": 1,
+   "comentario": "Longitudinais (1.52): quilha, chapa quilha, longarinas, longitudinais, trincaniz e sicordas. Vaus, hastilhas, cavernas e cambotas são transversais (1.53). Já caiu (2012, q2) com a mesma ideia.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.52 e 1.53, PDF 36–38"
+  },
+  {
+   "id": "an011-14",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Sicordas\n(2) Trincaniz\n(3) Chapa quilha\n(4) Longitudinais\n\n( ) Vigas longitudinais nos conveses, normalmente com alma vertical e flange horizontal.\n( ) Reforços da estrutura secundária no fundo, teto do fundo duplo, costado e conveses.\n( ) Fiada de chapas horizontais do fundo que constitui o flange inferior da quilha.\n( ) Fiada de chapas do convés resistente mais próxima ao costado.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 3 – 2",
+    "4 – 3 – 1 – 2",
+    "4 – 2 – 1 – 3",
+    "3 – 4 – 2 – 1",
+    "2 – 1 – 3 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Sicordas: vigas longitudinais nos conveses, normalmente com alma vertical e flange horizontal. Trincaniz: fiada de chapas do convés resistente mais próxima ao costado. Chapa quilha: fiada de chapas horizontais do fundo que constitui o flange inferior da quilha. Longitudinais: reforços da estrutura secundária no fundo, teto do fundo duplo, costado e conveses.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.52, PDF 36–37"
+  },
+  {
+   "id": "an011-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Hastilhas\n(2) Vau\n(3) Caverna\n(4) Cambotas\n\n( ) Reforços do chapeamento da popa, com função análoga à das cavernas no costado.\n( ) Chapas verticais transversais no fundo, em cada caverna, aumentando-lhe a altura.\n( ) Elemento transversal cuja função principal é suportar o chapeamento do costado.\n( ) Elemento transversal nos conveses e cobertas, que suporta o respectivo chapeamento.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 3 – 1",
+    "2 – 3 – 1 – 4",
+    "2 – 4 – 3 – 1",
+    "4 – 1 – 3 – 2",
+    "4 – 2 – 1 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Hastilhas: chapas verticais transversais no fundo, em cada caverna, aumentando-lhe a altura. Vau: elemento transversal nos conveses e cobertas, que suporta o respectivo chapeamento. Caverna: elemento transversal cuja função principal é suportar o chapeamento do costado. Cambotas: reforços do chapeamento da popa, com função análoga à das cavernas no costado. Já caiu (2006, q57): hastilhas.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.53, PDF 37–38"
+  },
+  {
+   "id": "an011-16",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Sobre cavernas, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Espaçamento é o intervalo entre cavernas contíguas, medido entre linhas moldadas.",
+    "Caverna mestra é a situada na seção mestra.",
+    "Balizas são os braços das cavernas abaixo do bojo.",
+    "Cavernas altas são colocadas na proa e na popa para reforçar essas partes.",
+    "Gigante é uma caverna reforçada."
+   ],
+   "correta": 2,
+   "comentario": "Os braços das cavernas ACIMA do bojo é que se chamam balizas. Nas cavernas altas as hastilhas são mais altas que o comum, assemelhando-se a anteparas.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.53a e b, PDF 37"
+  },
+  {
+   "id": "an011-17",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre as definições gerais de navio e casco, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Casco é o corpo do navio sem mastreação, aparelhos acessórios ou qualquer outro arranjo.",
+    "O plano de simetria do casco, que se imagina passar pela quilha, é o plano diametral.",
+    "Da forma do casco dependem a resistência mínima à propulsão, a mobilidade e a estabilidade de plataforma.",
+    "Na Marinha brasileira, o termo embarcação designa particularmente os navios de maior porte."
+   ],
+   "opcoes": [
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: art. 1.2. II – verdadeira: art. 1.2. III – verdadeira: art. 1.2. IV – falsa: designa sobretudo as embarcações transportáveis a bordo e as de serviço de porto (1.1).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.1 e 1.2, PDF 24"
+  },
+  {
+   "id": "an011-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Sobre o cintado (sheer strake), assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "É fiada contínua de proa a popa, cuja largura diminui da meia-nau para as extremidades do navio.",
+    "É a primeira fiada de chapas do fundo, de um e outro lado da quilha, mais espessa que as contíguas.",
+    "É a fiada de chapas do convés resistente mais próxima ao costado, ligando os vaus às cavernas.",
+    "É fiada interrompida nas extremidades, situada na altura do bojo e mais espessa que as contíguas.",
+    "É fiada contínua de proa a popa, de largura constante e, em geral, mais espessa que as contíguas."
+   ],
+   "correta": 4,
+   "comentario": "Art. 1.29. A primeira fiada do fundo é o resbordo (1.30); a fiada do convés junto ao costado é o trincaniz (1.52d).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.29, PDF 31"
+  },
+  {
+   "id": "an011-19",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre superestruturas e balanços, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Balanço de proa é a parte da proa por anteavante da quilha.",
+    "(   ) Superestrutura central é a localizada a meia-nau do navio.",
+    "(   ) Superestrutura lateral é a disposta junto a um dos costados, como nos navios-aeródromos.",
+    "(   ) O poço é limitado lateralmente apenas pelas bordas-falsas, sendo aberto nas extremidades."
+   ],
+   "opcoes": [
+    "V – F – V – V",
+    "V – V – V – F",
+    "F – V – V – V",
+    "F – V – V – F",
+    "V – V – V – V"
+   ],
+   "correta": 1,
+   "comentario": "1ª V: art. 1.35. 2ª V: art. 1.40. 3ª V: art. 1.42. 4ª F: é limitado também pelas anteparas das extremidades do castelo ou tombadilho e da superestrutura central (1.41).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.35 e 1.40 a 1.42, PDF 32–33"
+  },
+  {
+   "id": "an011-20",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a estrutura do casco, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Para ser considerado viga da estrutura, um elemento longitudinal deve ser contínuo num comprimento considerável do navio.",
+    "Nas docagens e nos encalhes, é a quilha que suporta os maiores esforços.",
+    "As longarinas pertencem à estrutura secundária do fundo.",
+    "O vau gigante é um vau reforçado que integra a estrutura primária do convés."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas II, III e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: art. 1.51. II – verdadeira: art. 1.52a. III – falsa: longarinas são da estrutura PRIMÁRIA; os longitudinais é que são da secundária (1.52c). IV – verdadeira: art. 1.53c.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.51 a 1.53, PDF 36–37"
+  },
+  {
+   "id": "an011-21",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Na inspeção em dique, o vistoriador aponta os furos existentes nas hastilhas. Os de alívio, usados também para acesso e passagem de tubulações, e os destinados ao escoamento das águas para a rede de esgoto mostram que a hastilha:",
+   "afirmativas": [],
+   "opcoes": [
+    "nunca é estanque, e os orifícios de escoamento chamam-se agulheiros.",
+    "é sempre estanque, e os orifícios de escoamento chamam-se embornais.",
+    "pode ser estanque ou não, e os orifícios de escoamento chamam-se bueiros.",
+    "pode ser estanque ou não, e os orifícios de escoamento chamam-se embornais.",
+    "é sempre estanque, e os orifícios de escoamento chamam-se bueiros."
+   ],
+   "correta": 2,
+   "comentario": "Art. 1.53d: a hastilha pode ser estanque ou não, com furos de alívio. Art. 1.80: bueiros são os orifícios de escoamento nas hastilhas e longarinas. Embornal fica no convés.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.53d e 1.80, PDF 37 e 51"
+  },
+  {
+   "id": "an011-22",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Buçardas\n(2) Pés-de-carneiro\n(3) Borboletas\n(4) Prumos\n\n( ) Reforços dispostos verticalmente nas anteparas.\n( ) Pilares que suportam vigas primárias, como sicordas e vaus gigantes.\n( ) Chapas em forma de esquadro que mantêm invariável o ângulo entre duas peças.\n( ) Peças horizontais que contornam por dentro a proa ou a popa, de BE a BB.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 4 – 3",
+    "1 – 2 – 4 – 3",
+    "1 – 3 – 4 – 2",
+    "4 – 2 – 3 – 1",
+    "2 – 1 – 3 – 4"
+   ],
+   "correta": 3,
+   "comentario": "Buçardas: peças horizontais que contornam por dentro a proa ou a popa, de BE a BB. Pés-de-carneiro: pilares que suportam vigas primárias, como sicordas e vaus gigantes. Borboletas: chapas em forma de esquadro que mantêm invariável o ângulo entre duas peças. Prumos: reforços dispostos verticalmente nas anteparas. Já caiu (2008, q65): buçardas.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.54, PDF 39"
+  },
+  {
+   "id": "an011-23",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Latas\n(2) Vaus secos\n(3) Vau intermediário\n(4) Travessas\n\n( ) Vaus não contínuos de BB a BE, na altura de enora ou escotilha.\n( ) Vaus do porão, mais espaçados, sem assoalho, que servem para atracar as cavernas.\n( ) Vigas horizontais em anteparas e costados, modernamente chamadas escoas.\n( ) Vau de menor escantilhão colocado quando o espaço entre os vaus é maior que o usual.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 4 – 3",
+    "3 – 2 – 1 – 4",
+    "2 – 4 – 1 – 3",
+    "2 – 1 – 4 – 3",
+    "2 – 1 – 3 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Latas: vaus não contínuos de BB a BE, na altura de enora ou escotilha. Vaus secos: vaus do porão, mais espaçados, sem assoalho, que servem para atracar as cavernas. Vau intermediário: vau de menor escantilhão colocado quando o espaço entre os vaus é maior que o usual. Travessas: vigas horizontais em anteparas e costados, modernamente chamadas escoas.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.54d, e, f e i, PDF 39"
+  },
+  {
+   "id": "an011-24",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Calços\n(2) Chapa colar\n(3) Chapa de reforço\n(4) Cantoneira de contorno\n\n( ) Chapa em torno de um perfil que atravessa um chapeamento, para tornar estanque a junta.\n( ) Cantoneira em torno de tubo, túnel ou escotilha para manter a estanqueidade da junta.\n( ) Chapas ou blocos que enchem espaços vazios entre duas chapas ou peças.\n( ) Chapa no contorno de uma abertura, para compensar a perda de material.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 4 – 1",
+    "4 – 2 – 3 – 1",
+    "2 – 1 – 4 – 3",
+    "2 – 4 – 1 – 3",
+    "2 – 1 – 3 – 4"
+   ],
+   "correta": 3,
+   "comentario": "Calços: chapas ou blocos que enchem espaços vazios entre duas chapas ou peças. Chapa colar: chapa em torno de um perfil que atravessa um chapeamento, para tornar estanque a junta. Chapa de reforço: chapa no contorno de uma abertura, para compensar a perda de material. Cantoneira de contorno: cantoneira em torno de tubo, túnel ou escotilha para manter a estanqueidade da junta.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.54m a p, PDF 40"
+  },
+  {
+   "id": "an011-25",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O rebaixo feito na roda de proa, no qual é cravado o topo do chapeamento exterior, denomina-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "recesso.",
+    "gola.",
+    "alefriz.",
+    "resbordo.",
+    "bainha."
+   ],
+   "correta": 2,
+   "comentario": "Art. 1.54a: alefriz; o cadaste também o possui e, nos navios de madeira, há alefriz na quilha para as tábuas do resbordo.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.54a e b, PDF 39"
+  },
+  {
+   "id": "an011-26",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o chapeamento do casco, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Além de revestimento impermeável, o chapeamento exterior contribui para a resistência aos esforços longitudinais.",
+    "As fiadas mais importantes do chapeamento exterior são a da cinta, a do bojo e a do resbordo.",
+    "O chapeamento das cobertas contribui mais que o do convés resistente para a resistência longitudinal.",
+    "O chapeamento do teto do fundo duplo é estanque, mas não participa da resistência longitudinal."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: art. 1.55a. II – verdadeira: art. 1.55a. III – falsa: o convés resistente é o mais importante; as cobertas contribuem em menor extensão (1.55b). IV – falsa: contribui, com as demais peças do fundo duplo, para a resistência longitudinal (1.55c).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.55, PDF 41"
+  },
+  {
+   "id": "an011-27",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada antepara à sua descrição e assinale a sequência correta.\n(1) Antepara de colisão AV\n(2) Antepara frontal\n(3) Antepara diametral\n(4) Diafragma\n\n( ) Limita a parte de ré do castelo ou a parte de vante do tombadilho.\n( ) Estende-se apenas em uma parte de um compartimento ou tanque.\n( ) Situada no plano vertical longitudinal que passa pela quilha.\n( ) Primeira antepara transversal estanque a contar de vante.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 3 – 1",
+    "4 – 2 – 1 – 3",
+    "1 – 2 – 3 – 4",
+    "2 – 1 – 4 – 3",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Antepara de colisão AV: primeira antepara transversal estanque a contar de vante. Antepara frontal: limita a parte de ré do castelo ou a parte de vante do tombadilho. Antepara diametral: situada no plano vertical longitudinal que passa pela quilha. Diafragma: estende-se apenas em uma parte de um compartimento ou tanque.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.55d, PDF 42"
+  },
+  {
+   "id": "an011-28",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em um abalroamento de proa, a antepara destinada a limitar a entrada de água e a principal função das anteparas transversais principais são, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "a antepara de colisão AV; suportar os esforços longitudinais provocados pelo cavado e pela crista da vaga.",
+    "a antepara frontal; dividir o navio em compartimentos estanques que dificultem o alagamento progressivo.",
+    "a antepara frontal; suportar o chapeamento do convés resistente nas extremidades do navio.",
+    "a antepara diametral; reduzir o efeito de superfície livre nos tanques de lastro e de combustível.",
+    "a antepara de colisão AV; dividir o navio em compartimentos estanques que dificultem o alagamento progressivo."
+   ],
+   "correta": 4,
+   "comentario": "Art. 1.55d (1) e (2). A antepara frontal limita superestruturas; os esforços longitudinais cabem às vigas longitudinais e chapeamentos.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.55d, PDF 42"
+  },
+  {
+   "id": "an011-29",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada convés à sua definição e assinale a sequência correta.\n(1) Convés resistente\n(2) Convés de compartimentagem\n(3) Convés da borda-livre\n(4) Convés corrido\n\n( ) Considerado parte da estrutura resistente do casco no sentido longitudinal.\n( ) Completamente chapeado, com fechamentos permanentes, a partir do qual se mede a borda-livre.\n( ) O mais alto e contínuo até onde vão as anteparas estruturais.\n( ) Convés principal sem estruturas de um bordo a outro e sem tosamento.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 1 – 3 – 2",
+    "2 – 1 – 4 – 3",
+    "4 – 3 – 2 – 1",
+    "1 – 3 – 2 – 4",
+    "2 – 3 – 4 – 1"
+   ],
+   "correta": 3,
+   "comentario": "Convés resistente: considerado parte da estrutura resistente do casco no sentido longitudinal. Convés de compartimentagem: o mais alto e contínuo até onde vão as anteparas estruturais. Convés da borda-livre: completamente chapeado, com fechamentos permanentes, a partir do qual se mede a borda-livre. Convés corrido: convés principal sem estruturas de um bordo a outro e sem tosamento.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.56p a s, PDF 45"
+  },
+  {
+   "id": "an011-30",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Sobre a divisão do casco no sentido da altura, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "A parte de popa do convés principal, que é o primeiro contínuo, recebe o nome de tolda.",
+    "Convés principal é o primeiro pavimento contínuo de proa a popa, contado de baixo para cima.",
+    "Num navio mercante, os porões de carga são numerados de vante para ré.",
+    "Abaixo do convés principal, os conveses são numerados de cima para baixo.",
+    "Convés parcial é o que não é contínuo de proa a popa."
+   ],
+   "correta": 1,
+   "comentario": "O convés principal é contado DE CIMA PARA BAIXO e é descoberto no todo ou em parte (1.56a).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.56a a g, PDF 43"
+  },
+  {
+   "id": "an011-31",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre conveses estanques e protegidos, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Convés estanque é impermeável tanto de cima para baixo como de baixo para cima.",
+    "(   ) Convés estanque ao tempo é impermeável de cima para baixo, em condições normais de tempo e mar.",
+    "(   ) Havendo dois conveses couraçados, o de chapeamento mais grosso, que é o mais elevado, é o convés protegido.",
+    "(   ) Havendo um só convés com chapas de couraça, ele é chamado convés protegido."
+   ],
+   "opcoes": [
+    "V – V – V – F",
+    "V – V – F – V",
+    "V – V – F – F",
+    "F – V – F – F",
+    "F – V – F – V"
+   ],
+   "correta": 1,
+   "comentario": "1ª V: art. 1.56t. 2ª V: art. 1.56u. 3ª F: esse é o convés ENCOURAÇADO; o outro é o protegido (1.56h). 4ª V: art. 1.56i.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.56h, i, t e u, PDF 43–45"
+  },
+  {
+   "id": "an011-32",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Tijupá\n(2) Passadiço\n(3) Talabardão\n(4) Convoo\n\n( ) Nome dado na Marinha brasileira ao convés de pouso e decolagem de aeronaves.\n( ) Convés mais elevado da superestrutura onde ficam os postos de navegação.\n( ) Convés imediatamente abaixo do tijupá, de onde o Comandante dirige a manobra.\n( ) Passagem ligeira entre superestruturas quando situada junto à borda.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 2 – 1",
+    "4 – 2 – 1 – 3",
+    "1 – 2 – 3 – 4",
+    "4 – 1 – 2 – 3",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 3,
+   "comentario": "Tijupá: convés mais elevado da superestrutura onde ficam os postos de navegação. Passadiço: convés imediatamente abaixo do tijupá, de onde o Comandante dirige a manobra. Talabardão: passagem ligeira entre superestruturas quando situada junto à borda. Convoo: nome dado na Marinha brasileira ao convés de pouso e decolagem de aeronaves.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.56l, n e v, PDF 44–45"
+  },
+  {
+   "id": "an011-33",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "O espaço entre o convés mais baixo e o teto do fundo duplo chama-se ________; os espaços entre os conveses abaixo do principal chamam-se ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "porão; cobertas",
+    "porão; plataformas",
+    "bailéu; cobertas",
+    "coferdam; cobertas",
+    "paiol; porões"
+   ],
+   "correta": 0,
+   "comentario": "Art. 1.56g. Bailéu era, nos navios antigos, o primeiro convés parcial a partir do fundo duplo (1.56j).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.56g, PDF 43"
+  },
+  {
+   "id": "an011-34",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre fundo duplo e tanques, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Os compartimentos do fundo duplo podem servir de tanques de lastro, água potável ou óleo combustível.",
+    "O túnel de expansão evita a movimentação de grande superfície líquida livre na parte superior do tanque.",
+    "Tanques fundos permitem lastro líquido adicional sem abaixar muito o centro de gravidade.",
+    "Os suspiros dos tanques de óleo só permitem a saída de gases durante o enchimento."
+   ],
+   "opcoes": [
+    "Apenas II e III são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 1.59. II – verdadeira: art. 1.60. III – verdadeira: art. 1.62. IV – falsa: também permitem a entrada de ar quando o tanque é esvaziado (1.61).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.59 a 1.62, PDF 46–47"
+  },
+  {
+   "id": "an011-35",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada tanque de óleo à sua descrição e assinale a sequência correta.\n(1) Tanques de óleo combustível\n(2) Tanques de reserva\n(3) Tanques de verão\n(4) Tanques de uso diário\n\n( ) Excluídos do cálculo da capacidade do navio cargueiro.\n( ) Permitem óleo adicional nas zonas tropicais; em desuso nos modernos navios-tanques.\n( ) Armazenam óleo já purificado para o consumo dos motores.\n( ) Podem levar combustível ou carga líquida e entram na capacidade cúbica.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 4 – 2",
+    "1 – 3 – 4 – 2",
+    "2 – 4 – 3 – 1",
+    "4 – 1 – 2 – 3",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Tanques de óleo combustível: excluídos do cálculo da capacidade do navio cargueiro. Tanques de reserva: podem levar combustível ou carga líquida e entram na capacidade cúbica. Tanques de verão: permitem óleo adicional nas zonas tropicais; em desuso nos modernos navios-tanques. Tanques de uso diário: armazenam óleo já purificado para o consumo dos motores.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.61, PDF 47"
+  },
+  {
+   "id": "an011-36",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O espaço limitado por anteparas, hastilhas ou longarinas estanques, próximas entre si, que serve de isolante entre tanques e compartimentos, é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "tanque profundo.",
+    "tanque de colisão.",
+    "coferdam.",
+    "túnel de expansão.",
+    "espaço vazio."
+   ],
+   "correta": 2,
+   "comentario": "Art. 1.63. 'Espaço vazio' designa um espaço necessário para completar a forma e o arranjo do casco.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.63, PDF 48"
+  },
+  {
+   "id": "an011-37",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a subdivisão do casco.",
+   "afirmativas": [],
+   "opcoes": [
+    "Um fundo duplo que não ocupa todo o comprimento da carena é um fundo duplo parcial.",
+    "Compartimento estanque tem chapeamento dimensionado para resistir à pressão de carga ou de alagamento.",
+    "O túnel do eixo deve ser estanque.",
+    "O túnel do eixo vai da praça de máquinas à entrada no tubo telescópico.",
+    "Os tanques de colisão AV e AR podem ser usados normalmente para combustível."
+   ],
+   "correta": 4,
+   "comentario": "Art. 1.64: os compartimentos extremos, limitados pelas anteparas de colisão, são estanques e DEVEM PERMANECER VAZIOS.",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.58, 1.59, 1.64 e 1.65, PDF 46–48"
+  },
+  {
+   "id": "an011-38",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre reforços locais, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O cadaste constitui o extremo do navio a ré e também possui alefriz.",
+    "(   ) Os pés-de-carneiro tomam o nome da coberta em que se assentam.",
+    "(   ) Os prumos são reforços horizontais das anteparas e integram a estrutura primária.",
+    "(   ) A gola contorna uma abertura para reforço local e toma o nome do lugar onde é colocada."
+   ],
+   "opcoes": [
+    "V – V – V – F",
+    "V – V – F – V",
+    "F – V – F – F",
+    "F – V – F – V",
+    "V – F – F – V"
+   ],
+   "correta": 1,
+   "comentario": "1ª V: art. 1.54b. 2ª V: art. 1.54c. 3ª F: prumos são VERTICAIS e da estrutura secundária (1.54h). 4ª V: art. 1.54q. Já caiu (2008, q65): golas.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.54, PDF 39–41"
+  },
+  {
+   "id": "an011-39",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre anteparas, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Além de subdividir o casco, as anteparas concorrem para manter sua forma e aumentar sua resistência.",
+    "As anteparas transversais principais vão do fundo até o convés de compartimentagem.",
+    "Antepara longitudinal é a situada no plano diametral do navio.",
+    "A antepara da bucha do eixo é a antepara AR onde fica a bucha externa do eixo do hélice."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I é verdadeira."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: art. 1.55d. II – verdadeira: art. 1.55d(2). III – falsa: essa é a antepara diametral; a longitudinal fica em plano vertical longitudinal que NÃO é o diametral (1.55d(4) e (5)). IV – falsa: é onde fica a bucha INTERNA (1.55d(7)).",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.55d, PDF 41–42"
+  },
+  {
+   "id": "an011-40",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O convés que, por estar suficientemente afastado do eixo neutro do navio, integra a estrutura resistente longitudinal e tem as dimensões de suas peças aumentadas é, usualmente:",
+   "afirmativas": [],
+   "opcoes": [
+    "a coberta mais baixa.",
+    "o convés da superestrutura.",
+    "o convés do tijupá.",
+    "o teto do fundo duplo.",
+    "o convés principal."
+   ],
+   "correta": 4,
+   "comentario": "Art. 1.56q: convés resistente, usualmente o principal.",
+   "fonte": "Arte Naval v.1, Cap. 1, art. 1.56q, PDF 45"
+  },
+  {
+   "id": "an011-41",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio tem o convés principal com muitos ventiladores abertos e escotilhas de carga fechadas por tampas de madeira e lona. Em condições normais de tempo e mar, esse convés deve ser classificado como:",
+   "afirmativas": [],
+   "opcoes": [
+    "estanque ao tempo somente, pois não retém a água que invada o casco de baixo para cima.",
+    "convés corrido, pois tem ventiladores e escotilhas distribuídos de um bordo a outro.",
+    "estanque somente de baixo para cima, pois as aberturas admitem a água vinda do tempo.",
+    "convés protegido, pois suas aberturas dispõem de meios de fechamento contra o tempo.",
+    "estanque, pois impede a passagem de água tanto de cima para baixo como de baixo para cima."
+   ],
+   "correta": 0,
+   "comentario": "Art. 1.56u traz exatamente esse exemplo. Estanque é o impermeável nos dois sentidos (1.56t).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.56t e u, PDF 45"
+  },
+  {
+   "id": "an011-42",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre o túnel de expansão e os tanques, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Um tanque pode ser uma subdivisão da estrutura do casco ou ser independente dela, em suportes especiais.",
+    "O túnel de expansão permite que o líquido se expanda quando a temperatura aumenta.",
+    "Uma grande superfície líquida livre causaria esforços dinâmicos adicionais e perda de estabilidade.",
+    "Os tanques fundos estendem-se do fundo ou do teto do fundo duplo até o tijupá."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas III é verdadeira.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "I, II, III e IV são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 1.60. II – verdadeira: art. 1.60. III – verdadeira: art. 1.60. IV – falsa: vão até o convés mais baixo, ou um pouco acima (1.62).",
+   "fonte": "Arte Naval v.1, Cap. 1, arts. 1.60 e 1.62, PDF 46–47"
+  }
+ ]
+}
