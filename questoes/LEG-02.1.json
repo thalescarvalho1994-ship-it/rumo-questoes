@@ -1,0 +1,710 @@
+{
+ "materia": "LEG",
+ "sessao": "LEG-02.1",
+ "titulo": "LESTA: aplicação, definições, autoridade marítima, Comandante e praticagem",
+ "fonte_geral": "Lei 9.537/1997 (LESTA), texto compilado, arts. 1º a 14 (PDF 1–6), com as alterações da Lei 14.813/2024",
+ "cor": "#FFD23F",
+ "questoes": [
+  {
+   "id": "leg021-01",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio mercante de bandeira brasileira está em águas territoriais estrangeiras. Quanto à aplicação da LESTA ao navio, tripulantes e passageiros, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Continuam sujeitos à Lei somente se o Estado costeiro assim autorizar.",
+    "Continuam sujeitos à Lei, que prevalece sobre a legislação do Estado costeiro.",
+    "Apenas os tripulantes continuam sujeitos à Lei, excluídos os passageiros.",
+    "Continuam sujeitos à Lei, respeitada a soberania do Estado costeiro.",
+    "Deixam de estar sujeitos à Lei enquanto durar a permanência no exterior."
+   ],
+   "correta": 3,
+   "comentario": "Art. 1º, § 1º: embarcações brasileiras (exceto as de guerra), tripulantes, profissionais não-tripulantes e passageiros, ainda que fora das águas jurisdicionais, continuam sujeitos à Lei, respeitada a soberania do Estado costeiro. A Lei não prevalece sobre essa soberania nem depende de autorização.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 1º, § 1º, PDF 1"
+  },
+  {
+   "id": "leg021-02",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre a abrangência da LESTA, coloque V (verdadeiro) ou F (falso) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A segurança da navegação nas águas sob jurisdição nacional rege-se pela LESTA.",
+    "(   ) As embarcações de guerra brasileiras no exterior continuam sujeitas ao § 1º do art. 1º.",
+    "(   ) Embarcações estrangeiras em águas sob jurisdição nacional estão sujeitas à Lei, no que couber.",
+    "(   ) Aeronaves em voo sobre as águas jurisdicionais estão sujeitas à Lei, no que couber."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "V – V – V – F",
+    "V – F – F – V",
+    "F – F – V – V",
+    "F – V – F – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V (art. 1º, caput). 2ª F: as embarcações de guerra brasileiras são a exceção do § 1º. 3ª V (§ 2º: embarcações estrangeiras e aeronaves na superfície das águas, no que couber). 4ª F: o § 2º inclui as aeronaves quando na superfície das águas, não em voo sobre elas.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 1º, PDF 1"
+  },
+  {
+   "id": "leg021-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe os termos às definições do art. 2º da LESTA e assinale a sequência correta.\n(1) Armador\n(2) Proprietário\n(3) Comandante\n(4) Tripulante\n\n( ) Responsável pela operação e manutenção da embarcação em condições de segurança.\n( ) Pessoa física ou jurídica em nome de quem a propriedade da embarcação é inscrita.\n( ) Aquaviário ou amador que exerce funções, embarcado, na operação da embarcação.\n( ) Pessoa física ou jurídica que apresta a embarcação com fins comerciais, em seu nome e sob sua responsabilidade.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 3 – 1",
+    "3 – 1 – 4 – 2",
+    "3 – 2 – 4 – 1",
+    "2 – 3 – 4 – 1",
+    "4 – 1 – 3 – 2"
+   ],
+   "correta": 2,
+   "comentario": "Armador apresta a embarcação, pondo-a ou não a navegar por sua conta (III). Proprietário é quem tem a propriedade inscrita (XVII). Comandante responde por operação e manutenção em segurança (IV). Tripulante é aquaviário ou amador com funções a bordo (XX).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, III, IV, XVII e XX, PDF 1–2"
+  },
+  {
+   "id": "leg021-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Segundo a LESTA, o Prático é:",
+   "afirmativas": [],
+   "opcoes": [
+    "amador especialmente habilitado que presta serviços de praticagem embarcado.",
+    "aquaviário não-tripulante que presta serviços de praticagem embarcado.",
+    "profissional não-tripulante que presta serviços eventuais de assessoria.",
+    "tripulante aquaviário que presta serviços de praticagem embarcado.",
+    "aquaviário não-tripulante que presta serviços de praticagem em terra ou a bordo."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2º, XV: aquaviário NÃO-tripulante que presta serviços de praticagem EMBARCADO. Não é tripulante, nem amador. 'Profissional não-tripulante' é outra definição (XVI), de quem presta serviços eventuais a bordo.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, XV, PDF 2"
+  },
+  {
+   "id": "leg021-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA quanto à definição de embarcação e a conceitos correlatos.",
+   "afirmativas": [],
+   "opcoes": [
+    "A embarcação pode locomover-se por meios próprios ou não, transportando pessoas ou cargas.",
+    "Plataformas flutuantes estão compreendidas na definição de embarcação.",
+    "Plataformas fixas são consideradas embarcação mesmo quando não estão sendo rebocadas.",
+    "Embarcação é construção sujeita a inscrição na autoridade marítima e suscetível de locomover-se na água.",
+    "Plataforma é instalação ou estrutura, fixa ou flutuante, ligada à pesquisa, exploração e explotação."
+   ],
+   "correta": 2,
+   "comentario": "Pelo art. 2º, V, as plataformas fixas só são embarcação QUANDO REBOCADAS. As demais reproduzem o inciso V e o inciso XIV.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, V e XIV, PDF 1–2"
+  },
+  {
+   "id": "leg021-06",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete conforme o art. 2º.\n________ é o cadastramento na autoridade marítima, com atribuição de nome e número; ________ é o registro no ________, com expedição da Provisão de Registro da Propriedade Marítima.",
+   "afirmativas": [],
+   "opcoes": [
+    "Registro de Propriedade; Inscrição da embarcação; Tribunal Marítimo",
+    "Inscrição da embarcação; Registro de Propriedade; órgão da autoridade marítima",
+    "Vistoria da embarcação; Registro de Propriedade; Tribunal Marítimo",
+    "Inscrição da embarcação; Registro de Propriedade; cartório marítimo",
+    "Inscrição da embarcação; Registro de Propriedade; Tribunal Marítimo"
+   ],
+   "correta": 4,
+   "comentario": "Inscrição (VI) é o cadastramento na autoridade marítima; Registro de Propriedade (XVIII) é feito no Tribunal Marítimo, com a Provisão de Registro. Os distratores invertem os conceitos ou trocam o órgão.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, VI e XVIII, PDF 1–2"
+  },
+  {
+   "id": "leg021-07",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Analise as definições abaixo e assinale a opção correta.",
+   "afirmativas": [
+    "Lotação é a quantidade mínima de tripulantes necessária para operar a embarcação com segurança.",
+    "Tripulação de Segurança é a quantidade mínima de tripulantes necessária para operar com segurança.",
+    "A navegação em áreas marítimas abrigadas é classificada como navegação em mar aberto.",
+    "Margens das águas são as bordas dos terrenos tocadas em cheia normal sem transbordar ou em preamar de sizígia."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "II (art. 2º, XIX) e IV (X) são verdadeiras. I é falsa: Lotação é a quantidade MÁXIMA de pessoas autorizadas a embarcar (IX). III é falsa: áreas marítimas consideradas abrigadas fazem parte da navegação interior (XII); mar aberto é a realizada em águas desabrigadas (XI).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, IX a XII e XIX, PDF 1–2"
+  },
+  {
+   "id": "leg021-08",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São consideradas hidrovias interiores, para fins de navegação interior, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "rios, lagos e canais.",
+    "lagoas e baías.",
+    "águas marítimas consideradas desabrigadas.",
+    "áreas marítimas consideradas abrigadas.",
+    "angras e enseadas."
+   ],
+   "correta": 2,
+   "comentario": "Art. 2º, XII: rios, lagos, canais, lagoas, baías, angras, enseadas e áreas marítimas abrigadas. Águas desabrigadas são de mar aberto (XI).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, XI e XII, PDF 2"
+  },
+  {
+   "id": "leg021-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a Inspeção Naval, definida no art. 2º, é correto afirmar que é atividade de cunho:",
+   "afirmativas": [],
+   "opcoes": [
+    "judicial, de apuração de acidentes e fatos da navegação para o Tribunal Marítimo.",
+    "administrativo, de fiscalização sobre vida humana, navegação e poluição.",
+    "técnico, eventual ou periódica, que verifica requisitos de habitabilidade das embarcações.",
+    "administrativo, de fiscalização do cumprimento das normas trabalhistas e aduaneiras a bordo.",
+    "policial, de repressão a ilícitos praticados com emprego de embarcações no mar aberto."
+   ],
+   "correta": 1,
+   "comentario": "Art. 2º, VII: cunho administrativo, fiscalização da Lei, normas e atos internacionais, exclusivamente quanto à salvaguarda da vida humana e segurança da navegação e à prevenção da poluição. A opção 'técnica, eventual ou periódica' descreve a VISTORIA (XXI).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, VII e XXI, PDF 1–2"
+  },
+  {
+   "id": "leg021-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "A área geográfica delimitada em razão de peculiaridades locais que dificultam a livre e segura movimentação de embarcações, exigindo a disponibilidade permanente de serviço de praticagem, é a definição de:",
+   "afirmativas": [],
+   "opcoes": [
+    "Zona de Praticagem.",
+    "Serviço de Praticagem.",
+    "Área de Refúgio.",
+    "Atalaia.",
+    "Ponto de Embarque de Prático."
+   ],
+   "correta": 0,
+   "comentario": "É o inciso XXII do art. 2º, incluído pela Lei 14.813/2024. Serviço de praticagem é o conjunto de atividades de assessoria ao Comandante (art. 12), não a área.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 2º, XXII, PDF 2"
+  },
+  {
+   "id": "leg021-11",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um comandante, em porto estrangeiro, precisa tratar de assunto pertinente à LESTA que exigiria a atuação da autoridade marítima. Quem a representa no exterior?",
+   "afirmativas": [],
+   "opcoes": [
+    "O Comandante da embarcação brasileira.",
+    "O adido naval, em caráter exclusivo.",
+    "A sociedade classificadora do navio.",
+    "A autoridade diplomática brasileira.",
+    "A autoridade marítima do Estado costeiro."
+   ],
+   "correta": 3,
+   "comentario": "Art. 3º, parágrafo único: no exterior, a autoridade diplomática representa a autoridade marítima, no que for pertinente à Lei. A Lei não menciona adido naval, classificadora ou autoridade estrangeira.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 3º, parágrafo único, PDF 2"
+  },
+  {
+   "id": "leg021-12",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "O art. 4º atribui à autoridade marítima as competências abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "definir áreas para refúgios provisórios, onde embarcações possam fundear ou varar.",
+    "fixar anualmente o valor das multas, conforme a gravidade da infração.",
+    "estabelecer os limites da navegação interior.",
+    "determinar a tripulação de segurança, assegurado o recurso aos interessados.",
+    "regulamentar o serviço de praticagem e especificar as embarcações dispensadas."
+   ],
+   "correta": 1,
+   "comentario": "Fixar anualmente o valor das multas cabe ao PODER EXECUTIVO (art. 26). As demais estão no art. 4º, II, III, VI e VIII.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 4º e 26, PDF 2–3 e 9"
+  },
+  {
+   "id": "leg021-13",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Analise os assuntos abaixo e assinale a opção que indica aqueles para os quais o art. 4º manda a autoridade marítima ELABORAR NORMAS.",
+   "afirmativas": [
+    "Cerimonial e uso dos uniformes a bordo das embarcações nacionais.",
+    "Execução de obras, dragagens, pesquisa e lavra de minerais, quanto à segurança da navegação.",
+    "Aplicação de penalidade pelo Comandante.",
+    "Fixação das tarifas portuárias nos portos organizados."
+   ],
+   "opcoes": [
+    "Apenas II e IV.",
+    "I, II, III e IV.",
+    "Apenas I, III e IV.",
+    "Apenas I, II e III.",
+    "Apenas I e II."
+   ],
+   "correta": 3,
+   "comentario": "I (alínea f), II (alínea h) e III (alínea m) constam do art. 4º, I. IV não consta: a LESTA não atribui à autoridade marítima normas sobre tarifas portuárias.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 4º, I, PDF 2–3"
+  },
+  {
+   "id": "leg021-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Uma lancha trafega com o eixo e partes móveis do motor sem proteção, em desacordo com o art. 4º-A. Havendo REINCIDÊNCIA, a Lei prevê:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa multiplicada por cinco, apreensão da embarcação e cancelamento do certificado de habilitação.",
+    "multa multiplicada por três, retirada do tráfego e suspensão do certificado de habilitação.",
+    "multa multiplicada por três, demolição da embarcação e cancelamento do certificado de habilitação.",
+    "multa multiplicada por dois, apreensão da embarcação e suspensão do certificado de habilitação.",
+    "multa multiplicada por três, apreensão da embarcação e cancelamento do certificado de habilitação."
+   ],
+   "correta": 4,
+   "comentario": "Art. 4º-A, § 2º: multa multiplicada por 3, apreensão da embarcação e cancelamento do certificado. Pelo § 3º, isso não exime da responsabilização cível e criminal. Demolição é pena para obras e benfeitorias.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 4º-A, §§ 1º a 3º, PDF 3"
+  },
+  {
+   "id": "leg021-15",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Uma embarcação estrangeira em condições operacionais precárias, que ameace o meio ambiente ou a segurança do tráfego, pode ser ordenada a, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "arribar em porto nacional.",
+    "não sair do porto.",
+    "sair das águas jurisdicionais.",
+    "não entrar no porto.",
+    "ser incorporada aos bens da União."
+   ],
+   "correta": 4,
+   "comentario": "O art. 5º prevê as quatro ordens. A incorporação aos bens da União é consequência de não sanar, em 90 dias, a irregularidade de embarcação apreendida (art. 17, § 2º), e não uma ordem do art. 5º.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 5º, PDF 3–4"
+  },
+  {
+   "id": "leg021-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "A delegação de que trata o art. 6º da LESTA permite à autoridade marítima delegar:",
+   "afirmativas": [],
+   "opcoes": [
+    "às autoridades portuárias a fiscalização do tráfego nas áreas adjacentes aos fundeadouros.",
+    "aos municípios a fiscalização do tráfego que ponha em risco pessoas nas áreas adjacentes às praias.",
+    "aos municípios a habilitação de amadores que operem nas áreas adjacentes às praias.",
+    "aos municípios a inscrição de embarcações de esporte e recreio que operem junto às praias.",
+    "aos estados a fiscalização do tráfego que ponha em risco pessoas nas áreas adjacentes às praias."
+   ],
+   "correta": 1,
+   "comentario": "Art. 6º: aos MUNICÍPIOS, a FISCALIZAÇÃO do tráfego de embarcações que ponham em risco a integridade física nas áreas adjacentes às praias (marítimas, fluviais ou lacustres). Não há delegação de inscrição ou habilitação.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 6º, PDF 4"
+  },
+  {
+   "id": "leg021-17",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Compete ao Comandante proceder, nos termos da legislação específica, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "à realização de casamentos in extremis.",
+    "à instauração de inquérito sobre os acidentes da navegação ocorridos a bordo.",
+    "à lavratura, em viagem, de termos de nascimento e óbito ocorridos a bordo.",
+    "ao inventário e à arrecadação dos bens de quem falecer a bordo.",
+    "à aprovação de testamentos in extremis."
+   ],
+   "correta": 1,
+   "comentario": "O inquérito sobre acidentes e fatos da navegação é instaurado pela autoridade marítima (art. 33); ao Comandante cabe comunicá-los (art. 8º, V, b). As demais estão no art. 8º, IV.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 8º, IV, e 33, PDF 4 e 9"
+  },
+  {
+   "id": "leg021-18",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Compete ao Comandante comunicar à autoridade marítima as ocorrências abaixo. Assinale a opção que indica as afirmativas corretas.",
+   "afirmativas": [
+    "Qualquer alteração dos sinais náuticos e qualquer obstáculo ou estorvo à navegação que encontrar.",
+    "Acidentes e fatos da navegação ocorridos com sua embarcação.",
+    "Infração à Lei ou às normas dela decorrentes cometida por outra embarcação.",
+    "Alterações no contrato de trabalho dos tripulantes durante a viagem."
+   ],
+   "opcoes": [
+    "Apenas I, II e III.",
+    "Apenas II e IV.",
+    "Apenas I e II.",
+    "I, II, III e IV.",
+    "Apenas II e III."
+   ],
+   "correta": 0,
+   "comentario": "I, II e III são as alíneas a, b e c do art. 8º, V. IV não está prevista nesse artigo.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 8º, V, PDF 4"
+  },
+  {
+   "id": "leg021-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um Comandante deixa de comunicar à autoridade marítima um acidente ocorrido com sua embarcação. O descumprimento o sujeita a:",
+   "afirmativas": [],
+   "opcoes": [
+    "apreensão do certificado de habilitação e retirada da embarcação do tráfego.",
+    "suspensão do certificado de habilitação, convertida em multa na primeira vez.",
+    "multa e cancelamento do certificado de habilitação, necessariamente juntos.",
+    "multa ou suspensão do certificado de habilitação, que podem ser cumulativas.",
+    "multa ou cancelamento do certificado de habilitação, vedada a cumulação."
+   ],
+   "correta": 3,
+   "comentario": "Art. 8º, parágrafo único: multa ou suspensão do certificado, que podem ser cumulativas, aplicadas nos termos do art. 22. Cancelamento não é previsto aqui.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 8º, parágrafo único, PDF 4"
+  },
+  {
+   "id": "leg021-20",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Quanto aos poderes do Comandante para garantir a segurança das pessoas, da embarcação e da carga, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Pode determinar o alijamento de carga.",
+    "Pode impor as sanções disciplinares previstas na legislação pertinente.",
+    "Pode ordenar o desembarque de qualquer pessoa.",
+    "Pode deter pessoa em camarote, vedado em qualquer caso o uso de algemas.",
+    "Tem sob sua autoridade todas as pessoas que estão a bordo."
+   ],
+   "correta": 3,
+   "comentario": "Art. 10, III: a detenção em camarote ou alojamento pode ser feita, SE NECESSÁRIO COM ALGEMAS, quando imprescindível. As demais estão nos arts. 9º e 10.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 9º e 10, PDF 4"
+  },
+  {
+   "id": "leg021-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No caso de impedimento, o Comandante é substituído:",
+   "afirmativas": [],
+   "opcoes": [
+    "por quem o proprietário designar, mesmo que não integre a tripulação.",
+    "pelo Prático, enquanto a embarcação estiver em zona de praticagem.",
+    "por outro tripulante, pela precedência fixada pela autoridade marítima.",
+    "pelo aquaviário mais antigo a bordo, independentemente do cargo que exerça.",
+    "por outro tripulante, pela precedência hierárquica fixada pelo armador."
+   ],
+   "correta": 2,
+   "comentario": "Art. 11: outro TRIPULANTE, pela precedência hierárquica de cargos e funções estabelecida pela AUTORIDADE MARÍTIMA. O Prático é não-tripulante e não substitui o Comandante.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 11, PDF 5"
+  },
+  {
+   "id": "leg021-22",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete conforme o art. 12.\nO serviço de praticagem consiste no conjunto de atividades profissionais de ________ ao Comandante requeridas por força de ________ que dificultem a livre e segura movimentação da embarcação.",
+   "afirmativas": [],
+   "opcoes": [
+    "assessoria; peculiaridades locais",
+    "assistência técnica; condições meteorológicas",
+    "supervisão; peculiaridades locais",
+    "assessoria; restrições portuárias",
+    "substituição; peculiaridades locais"
+   ],
+   "correta": 0,
+   "comentario": "É ASSESSORIA (não substituição nem supervisão), requerida por PECULIARIDADES LOCAIS.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 12, caput, PDF 5"
+  },
+  {
+   "id": "leg021-23",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o § 1º do art. 12, o serviço de praticagem é atividade:",
+   "afirmativas": [],
+   "opcoes": [
+    "essencial, de natureza pública, delegada a particulares habilitados.",
+    "essencial, de natureza mista, regulada por concessão federal.",
+    "essencial, de natureza privada, voltada a garantir o interesse público.",
+    "exclusiva do Estado, de natureza pública, prestada por práticos credenciados.",
+    "complementar, de natureza privada, voltada a atender o interesse do armador."
+   ],
+   "correta": 2,
+   "comentario": "É atividade essencial, de natureza PRIVADA, cujo objetivo é garantir o interesse público da segurança da navegação, da salvaguarda da vida humana e da proteção ao meio ambiente. Pegadinha: natureza privada com objetivo de interesse público.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 12, § 1º, PDF 5"
+  },
+  {
+   "id": "leg021-24",
+   "bloco": 2,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São objetivos de interesse público que o serviço de praticagem busca garantir, segundo o § 1º do art. 12, ou deveres a ele ligados no mesmo artigo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a continuidade e a eficiência do tráfego aquaviário.",
+    "a segurança da navegação.",
+    "a proteção ao meio ambiente.",
+    "a salvaguarda da vida humana.",
+    "a redução dos custos do transporte aquaviário."
+   ],
+   "correta": 4,
+   "comentario": "O § 1º cita segurança da navegação, salvaguarda da vida humana e proteção ao meio ambiente; o § 2º exige disponibilidade permanente para prover continuidade e eficiência do tráfego. Redução de custos não consta.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 12, §§ 1º e 2º, PDF 5"
+  },
+  {
+   "id": "leg021-25",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre o serviço de praticagem, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O serviço de praticagem compreende o prático, a lancha de prático e a atalaia.",
+    "A infraestrutura necessária à execução do serviço é implantada e mantida pela autoridade portuária.",
+    "Os práticos respondem pelo treinamento de colaboradores e pela disponibilidade permanente da estrutura.",
+    "É dever dos armadores garantir a adequada e livre prestação do serviço de praticagem."
+   ],
+   "opcoes": [
+    "Apenas I e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I (art. 12-A) e III (art. 12-A, parágrafo único) são verdadeiras. II é falsa: são os PRÁTICOS os responsáveis pela implantação e manutenção da infraestrutura. IV é falsa: o dever de garantir a adequada e livre prestação é do ESTADO (art. 12, § 3º).",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 12, § 3º, e 12-A, PDF 5"
+  },
+  {
+   "id": "leg021-26",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a habilitação e o exercício do prático.",
+   "afirmativas": [],
+   "opcoes": [
+    "O livre exercício do serviço é assegurado, atendida a regulação técnica e econômica.",
+    "A inscrição depende de aprovação em exame e estágio de qualificação.",
+    "O serviço é executado exclusivamente por práticos habilitados pela autoridade marítima.",
+    "Os requisitos de inscrição são estabelecidos pela autoridade marítima.",
+    "A inscrição como prático vale para todas as zonas de praticagem do mesmo Distrito Naval."
+   ],
+   "correta": 4,
+   "comentario": "A inscrição é concedida ESPECIFICAMENTE PARA CADA zona de praticagem (art. 13, § 1º), e não para um Distrito Naval. As demais estão no caput (redação da Lei 14.813/2024, que exige práticos habilitados, com exclusividade) e nos §§ 1º e 3º.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, caput e §§ 1º e 3º, PDF 5"
+  },
+  {
+   "id": "leg021-27",
+   "bloco": 2,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "A manutenção da habilitação do prático depende dos requisitos abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "da aprovação em novo exame de qualificação a cada cinco anos.",
+    "do cumprimento das recomendações de organismos internacionais reconhecidas.",
+    "do cumprimento da frequência mínima de manobras fixada pela autoridade marítima.",
+    "do atendimento à frequência de manobras que mantenha a sua proficiência.",
+    "da realização dos cursos de aperfeiçoamento determinados pela autoridade marítima."
+   ],
+   "correta": 0,
+   "comentario": "O art. 13, § 2º, exige frequência mínima de manobras, cursos de aperfeiçoamento e cumprimento de recomendações e determinações de organismos internacionais competentes, desde que reconhecidas pela autoridade marítima. Não há reexame periódico na Lei.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 2º, PDF 5"
+  },
+  {
+   "id": "leg021-28",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um Comandante pede o Certificado de Isenção de Praticagem. Assinale a situação em que ele atende aos requisitos básicos de nacionalidade, navio e tripulação do § 4º do art. 13.",
+   "afirmativas": [],
+   "opcoes": [
+    "Comandante estrangeiro; navio de bandeira brasileira de 90 m; tripulação com 80% de brasileiros.",
+    "Comandante brasileiro; navio de bandeira brasileira de 95 m; tripulação com 70% de brasileiros.",
+    "Comandante brasileiro; navio de bandeira brasileira de 90 m; tripulação com 60% de brasileiros.",
+    "Comandante brasileiro; navio de bandeira brasileira de 105 m; tripulação com 80% de brasileiros.",
+    "Comandante brasileiro; navio de bandeira estrangeira de 90 m; tripulação com 80% de brasileiros."
+   ],
+   "correta": 1,
+   "comentario": "Exige-se Comandante brasileiro, navio de bandeira brasileira com até 100 m e tripulação de no mínimo 2/3 (cerca de 66,7%) de brasileiros. 70% atende; 60% não; 105 m excede; Comandante ou bandeira estrangeiros não são admitidos.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 4º, PDF 5–6"
+  },
+  {
+   "id": "leg021-29",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Sobre a isenção de praticagem, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Pode ser concedida para o interior de toda a zona de praticagem ou apenas de parte dela.",
+    "É precedida de análise de risco que comprove não haver aumento do risco à navegação.",
+    "Dispensa o tomador de serviço de pagar a remuneração pela disponibilidade da praticagem local.",
+    "Não dispensa a comunicação do trânsito pretendido à atalaia coordenadora, nos casos previstos.",
+    "Leva em conta períodos prévios de descanso do Comandante, monitorados pela autoridade marítima."
+   ],
+   "correta": 2,
+   "comentario": "A isenção NÃO desobriga o tomador do pagamento da remuneração devida pela permanente disponibilidade do serviço (art. 13, § 4º, I). As demais estão no caput e nos incisos I a III do § 4º.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 4º, PDF 6"
+  },
+  {
+   "id": "leg021-30",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Complete conforme o inciso IV do § 4º do art. 13.\nA isenção dependerá, cumulativamente ou não, de ________ de atuação prévia como Comandante do navio na zona e, posteriormente, de ________ de fainas assistidas por prático, em total não inferior a ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "6 meses; 6 meses; 24 fainas",
+    "12 meses; 6 meses; 12 fainas",
+    "12 meses; 12 meses; 12 fainas",
+    "6 meses; 6 meses; 12 fainas",
+    "6 meses; 12 meses; 24 fainas"
+   ],
+   "correta": 3,
+   "comentario": "São 6 meses de atuação prévia, depois 6 meses de fainas assistidas, com no mínimo 12 fainas.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 4º, IV, PDF 6"
+  },
+  {
+   "id": "leg021-31",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto à escala de rodízio, a LESTA determina que, em cada zona de praticagem, o serviço seja prestado de acordo com:",
+   "afirmativas": [],
+   "opcoes": [
+    "escala única, elaborada pela autoridade portuária.",
+    "escala única, homologada pela autoridade marítima.",
+    "escala de cada entidade, homologada pela autoridade marítima.",
+    "escalas alternativas, escolhidas livremente pelo tomador do serviço.",
+    "escala única, homologada pela Antaq."
+   ],
+   "correta": 1,
+   "comentario": "Art. 13, § 5º: escala de rodízio ÚNICA homologada pela autoridade marítima, garantindo frequência de manobras (proficiência), distribuição equânime e disponibilidade permanente.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 5º, PDF 6"
+  },
+  {
+   "id": "leg021-32",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em uma zona de praticagem, chega um navio mercante estrangeiro com arqueação bruta 12.000. Não há hipótese de dispensa em regulamento. Quanto à praticagem, é correto afirmar que:",
+   "afirmativas": [],
+   "opcoes": [
+    "é obrigatória, pois a arqueação bruta supera 500.",
+    "é obrigatória apenas no período noturno ou com visibilidade restrita.",
+    "é facultativa, desde que o Comandante tenha 12 fainas anteriores na zona.",
+    "é facultativa, pois embarcações estrangeiras são regidas pela sua bandeira.",
+    "é obrigatória somente se a arqueação bruta superar 50.000."
+   ],
+   "correta": 0,
+   "comentario": "Art. 13, § 6º: obrigatória em todas as zonas para arqueação bruta superior a 500, salvo as exceções. A bandeira estrangeira não dispensa, e a isenção por fainas só alcança Comandantes brasileiros em navios brasileiros de até 100 m.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, §§ 4º e 6º, PDF 5–6"
+  },
+  {
+   "id": "leg021-33",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Assinale a embarcação que está excetuada da praticagem obrigatória diretamente pelo texto do § 6º, II, do art. 13.",
+   "afirmativas": [],
+   "opcoes": [
+    "Balsa estrangeira classificada exclusivamente para navegação interior, com arqueação bruta 900.",
+    "Navio brasileiro de cabotagem empregado em trecho de navegação interior, com arqueação bruta 900.",
+    "Rebocador brasileiro classificado para apoio marítimo em mar aberto, com arqueação bruta 900.",
+    "Empurrador brasileiro classificado para navegação interior e mar aberto, com arqueação bruta 900.",
+    "Empurrador brasileiro classificado exclusivamente para navegação interior, com arqueação bruta 900."
+   ],
+   "correta": 4,
+   "comentario": "A exceção abrange embarcações regionais, empurradores, balsas e comboio integrado de balsas, classificados para operar EXCLUSIVAMENTE na navegação interior, independentemente da arqueação, e de bandeira BRASILEIRA. Os distratores falham na exclusividade, na bandeira ou no tipo.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 6º, II, PDF 6"
+  },
+  {
+   "id": "leg021-34",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre a obrigatoriedade e as dispensas de praticagem, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A praticagem é obrigatória para embarcações com arqueação bruta superior a 300.",
+    "(   ) A autoridade marítima pode prever, em regulamento específico, outras hipóteses de dispensa.",
+    "(   ) A exceção das embarcações regionais de navegação interior independe da arqueação.",
+    "(   ) As embarcações dispensadas por regulamento ficam também dispensadas de comunicar as manobras."
+   ],
+   "opcoes": [
+    "F – V – V – F",
+    "V – F – F – F",
+    "F – F – V – V",
+    "V – V – V – F",
+    "F – V – F – V"
+   ],
+   "correta": 0,
+   "comentario": "1ª F: o limite é arqueação bruta superior a 500, não 300. 2ª V (§ 6º, I). 3ª V (§ 6º, II). 4ª F: os dispensados por regulamento comunicam as manobras aos agentes da autoridade marítima; a dispensa não elimina a comunicação.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 13, § 6º, PDF 6"
+  },
+  {
+   "id": "leg021-35",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Para assegurar a ininterruptibilidade do serviço, o parágrafo único do art. 14 permite à autoridade marítima, quanto ao valor dos serviços:",
+   "afirmativas": [],
+   "opcoes": [
+    "homologá-lo previamente como condição de validade do contrato.",
+    "fixá-lo em caráter excepcional e temporário em cada zona de praticagem.",
+    "tabelá-lo em âmbito nacional, por faixa de arqueação bruta.",
+    "propor à Antaq a sua fixação em cada zona de praticagem.",
+    "fixá-lo em caráter permanente, com revisão anual, em cada zona de praticagem."
+   ],
+   "correta": 1,
+   "comentario": "A Lei 14.813/2024 trocou a antiga competência de 'fixar o preço do serviço' por fixar, em caráter EXCEPCIONAL E TEMPORÁRIO, o valor referente aos serviços (art. 14, parágrafo único, II).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 14, parágrafo único, II, PDF 6"
+  },
+  {
+   "id": "leg021-36",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Para assegurar a ininterruptibilidade do serviço de praticagem, a autoridade marítima poderá tomar medidas. Analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Estabelecer o número necessário de práticos para cada zona de praticagem.",
+    "Fixar em caráter definitivo esse número, vedada a sua revisão.",
+    "Requisitar o serviço de práticos.",
+    "Habilitar provisoriamente Oficiais de Náutica para substituir os práticos."
+   ],
+   "opcoes": [
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas II e III são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I e III são verdadeiras (art. 14, parágrafo único, I e III). II é falsa: o número de práticos deve ser revisado periodicamente, não é definitivo. IV é falsa: o parágrafo único não prevê a habilitação provisória de não práticos, e o serviço é exclusivo de práticos habilitados (art. 13).",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 13 e 14, parágrafo único, PDF 5–6"
+  },
+  {
+   "id": "leg021-37",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Sobre a atividade do prático a bordo em relação ao Comandante, assinale a opção compatível com a LESTA.",
+   "afirmativas": [],
+   "opcoes": [
+    "O prático se subordina ao armador, e não à autoridade do Comandante, enquanto a bordo.",
+    "O prático assume o comando da embarcação enquanto ela navega na zona de praticagem.",
+    "O prático assessora o Comandante, que segue responsável pela operação.",
+    "O prático integra a tripulação de segurança durante a faina de praticagem.",
+    "O prático responde, no lugar do Comandante, pela manutenção da disciplina a bordo."
+   ],
+   "correta": 2,
+   "comentario": "Praticagem é assessoria ao Comandante (art. 12); o prático é não-tripulante (art. 2º, XV); o Comandante é o responsável pela operação (art. 2º, IV), mantém a disciplina (art. 8º, III) e todas as pessoas a bordo estão sujeitas à sua autoridade (art. 9º).",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 2º, IV e XV; 8º; 9º; 12, PDF 1–5"
+  }
+ ]
+}

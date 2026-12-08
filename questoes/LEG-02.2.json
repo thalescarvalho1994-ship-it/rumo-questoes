@@ -1,0 +1,601 @@
+{
+ "materia": "LEG",
+ "sessao": "LEG-02.2",
+ "titulo": "LESTA: medidas administrativas, penalidades e remuneração da praticagem",
+ "fonte_geral": "Lei 9.537/1997 (LESTA), texto compilado, arts. 15 a 40 (PDF 6–10), com as alterações da Lei 14.813/2024",
+ "cor": "#FFD23F",
+ "questoes": [
+  {
+   "id": "leg022-01",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um prático, escalado para a manobra, recusa-se a prestar o serviço de praticagem pela primeira vez. Segundo a LESTA, ele fica sujeito a:",
+   "afirmativas": [],
+   "opcoes": [
+    "advertência escrita, cabendo a suspensão por doze meses se houver reincidência.",
+    "suspensão do certificado de habilitação, cabendo o cancelamento se houver reincidência.",
+    "apreensão do certificado de habilitação, cabendo a multa em dobro se houver reincidência.",
+    "cancelamento do certificado de habilitação, com reabilitação possível após dois anos.",
+    "multa, cabendo a suspensão do certificado de habilitação se houver reincidência."
+   ],
+   "correta": 1,
+   "comentario": "O art. 15 é direto: o prático não pode recusar-se à prestação do serviço, sob pena de suspensão do certificado de habilitação ou, em caso de reincidência, cancelamento. O art. 15 não prevê multa nem advertência (advertência nem é penalidade da LESTA), e o cancelamento só vem na reincidência.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15, PDF 6–7"
+  },
+  {
+   "id": "leg022-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "De acordo com o art. 15-A da LESTA, a remuneração do serviço de praticagem compreende:",
+   "afirmativas": [],
+   "opcoes": [
+    "o prático, o praticante de prático e a lancha de prático.",
+    "a operação de prático, a atalaia e o serviço de amarração.",
+    "o prático, a atalaia e o Serviço de Tráfego de Embarcações.",
+    "a operação de prático, a lancha de prático e a atalaia.",
+    "a operação de prático, a lancha de prático e o rebocador."
+   ],
+   "correta": 3,
+   "comentario": "São os três elementos: operação de prático, lancha de prático e atalaia (mesma composição do serviço no art. 12-A). Rebocador, amarração, praticante e VTS não constam do artigo.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, caput, PDF 7"
+  },
+  {
+   "id": "leg022-03",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete conforme o § 1º do art. 15-A.\nCaso seja necessário o revezamento de práticos, eles serão alojados com as mesmas condições dos ________, preferencialmente em camarotes individuais, e o ________ ficará responsável por garantir a adequação das instalações.",
+   "afirmativas": [],
+   "opcoes": [
+    "passageiros de bordo; armador do navio",
+    "tripulantes de bordo; Comandante do navio",
+    "oficiais superiores; agente do navio",
+    "oficiais de bordo; armador do navio",
+    "oficiais de bordo; Comandante do navio"
+   ],
+   "correta": 4,
+   "comentario": "O parágrafo fala nas mesmas condições dos oficiais de bordo e atribui a responsabilidade pela adequação das instalações ao Comandante do navio, e não ao armador ou ao agente.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, § 1º, PDF 7"
+  },
+  {
+   "id": "leg022-04",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o preço do serviço de praticagem, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "No rito ordinário, o preço é livremente negociado entre tomadores e prestadores, reprimidas práticas de abuso do poder econômico.",
+    "A autoridade marítima fixa anualmente o preço de referência em cada zona de praticagem.",
+    "A fixação extraordinária do preço depende de provocação fundamentada de quaisquer das partes contratantes.",
+    "O preço fixado em caráter extraordinário vale por até 24 meses, vedada a prorrogação."
+   ],
+   "opcoes": [
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I e III são verdadeiras (art. 15-A, §§ 2º e 3º). II é falsa: a autoridade marítima só fixa o preço mediante provocação fundamentada, em caráter extraordinário, excepcional e temporário; a regra é a livre negociação. IV é falsa: o prazo não é superior a 12 meses, prorrogável por igual período (e não por 24 meses).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, §§ 2º e 3º, PDF 7"
+  },
+  {
+   "id": "leg022-05",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São hipóteses em que a autoridade marítima, mediante provocação fundamentada, poderá fixar o preço do serviço de praticagem, ou elementos que nelas se enquadram, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "divergência entre as partes quanto ao calendário de pagamento do serviço.",
+    "necessidade de assegurar a ininterruptibilidade do serviço, com fixação do valor.",
+    "defasagem verificada nos valores, alegada em provocação fundamentada.",
+    "comprovação de abuso do poder econômico por uma das partes contratantes.",
+    "comprovação de defasagem dos valores do serviço de praticagem."
+   ],
+   "correta": 0,
+   "comentario": "O § 3º admite apenas: (I) o cumprimento do art. 14, parágrafo único, II (fixar o valor para assegurar a ininterruptibilidade do serviço); ou (II) abuso do poder econômico ou defasagem comprovados. Divergência sobre calendário de pagamento não é hipótese legal.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, § 3º, c/c art. 14, parágrafo único, II, PDF 6–7"
+  },
+  {
+   "id": "leg022-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um armador apresenta à autoridade marítima provocação fundamentada alegando abuso do poder econômico no preço da praticagem de certa zona. Conhecida a provocação, assinale o procedimento previsto na Lei.",
+   "afirmativas": [],
+   "opcoes": [
+    "A autoridade marítima forma e preside comissão permanente, paritária e deliberativa, que tem até 45 dias para decidir.",
+    "A Antaq forma e preside comissão temporária, paritária e consultiva, que tem até 45 dias para emitir parecer.",
+    "A autoridade marítima forma e preside comissão temporária, paritária e consultiva, que tem até 45 dias para emitir parecer.",
+    "O Tribunal Marítimo forma e preside comissão temporária, paritária e vinculante, que tem até 90 dias para decidir.",
+    "A autoridade marítima forma e preside comissão temporária, paritária e consultiva, que tem até 30 dias para emitir parecer."
+   ],
+   "correta": 2,
+   "comentario": "O § 5º do art. 15-A atribui à autoridade marítima formar e presidir a comissão, que é temporária, paritária e de natureza consultiva, com até 45 dias para o parecer. A Antaq apenas integra a comissão; ela não é permanente nem deliberativa, e o Tribunal Marítimo não participa. O juízo de admissibilidade prévio é do § 4º.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, §§ 4º e 5º, PDF 7"
+  },
+  {
+   "id": "leg022-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A comissão consultiva sobre o preço da praticagem é composta de representantes:",
+   "afirmativas": [],
+   "opcoes": [
+    "da entidade prestadora do serviço, do operador portuário e do Ministério de Portos.",
+    "da entidade prestadora do serviço, do armador tomador do serviço na respectiva zona e da Antaq.",
+    "da autoridade portuária, do armador tomador do serviço na respectiva zona e da Antaq.",
+    "da entidade prestadora do serviço, do armador tomador do serviço na respectiva zona e do Cade.",
+    "da entidade prestadora do serviço, do agente marítimo da respectiva zona e da Antaq."
+   ],
+   "correta": 1,
+   "comentario": "Composição do § 5º: entidade prestadora de serviço de praticagem, armador tomador dos serviços na respectiva zona e Antaq. Cade, autoridade portuária, agente, operador portuário e Ministério não integram. A Lei 14.813/2024 também alterou a Lei 10.233 (art. 27, XXXI) para dar à Antaq a atribuição de participar dessa comissão.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, § 5º, PDF 7; Lei 14.813/2024, art. 3º, PDF 3"
+  },
+  {
+   "id": "leg022-08",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Na regulação econômica do serviço de praticagem, a autoridade marítima respeitará a livre negociação e poderá observar os fatores abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a atualização monetária anual.",
+    "os contratos vigentes.",
+    "os preços costumeiramente praticados em cada zona de praticagem.",
+    "a capacidade de pagamento do armador.",
+    "o tempo e a qualidade do serviço."
+   ],
+   "correta": 3,
+   "comentario": "O § 6º lista: atualização monetária anual, preços costumeiramente praticados em cada zona, contratos vigentes e tempo e qualidade do serviço. A capacidade de pagamento do armador não consta.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-A, § 6º, PDF 7"
+  },
+  {
+   "id": "leg022-09",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em zona de praticagem, o operador de um terminal passa a transmitir diretamente ao Comandante, por VHF, orientações de rumo e velocidade para a atracação. À luz do art. 15-B, essa prática é:",
+   "afirmativas": [],
+   "opcoes": [
+    "regular, desde que o operador do terminal conheça as peculiaridades locais.",
+    "regular, desde que as orientações sejam confirmadas pela atalaia antes de executadas.",
+    "irregular, pois essas orientações são transmitidas exclusivamente por práticos.",
+    "regular apenas para embarcações com arqueação bruta igual ou inferior a 3.000.",
+    "irregular, pois essas orientações cabem exclusivamente ao agente da autoridade marítima."
+   ],
+   "correta": 2,
+   "comentario": "O art. 15-B determina que orientações sobre rumos e velocidades, em assessoria ao Comandante, nas zonas de praticagem, sejam transmitidas exclusivamente por práticos. Não há exceção por confirmação da atalaia, conhecimento local ou arqueação.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-B, PDF 7"
+  },
+  {
+   "id": "leg022-10",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Sobre a fixação da lotação de práticos de cada zona de praticagem pela autoridade marítima, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Considera as alterações significativas e efetivas que afetem o movimento de embarcações.",
+    "Considera a frequência de manobras adequada à proficiência uniforme dos práticos.",
+    "É feita conforme a periodicidade estabelecida em norma específica da própria autoridade.",
+    "Considera o número e a duração média das manobras com praticagem nos 12 meses anteriores.",
+    "Considera a necessidade de executar manobras sem sobrecarga permanente de trabalho."
+   ],
+   "correta": 3,
+   "comentario": "O inciso I do art. 15-C manda considerar os 24 meses anteriores, não 12. Os demais itens reproduzem os incisos II a IV e o caput (periodicidade em norma específica).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 15-C, PDF 7"
+  },
+  {
+   "id": "leg022-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção que apresenta apenas MEDIDAS ADMINISTRATIVAS previstas na LESTA (e não penalidades).",
+   "afirmativas": [],
+   "opcoes": [
+    "Apreensão do certificado de habilitação e embargo da obra.",
+    "Apreensão do certificado de habilitação e demolição de obras.",
+    "Suspensão do certificado de habilitação e embargo da obra.",
+    "Multa e impedimento da saída de embarcação.",
+    "Cancelamento do certificado e retirada da embarcação do tráfego."
+   ],
+   "correta": 0,
+   "comentario": "Medidas administrativas (art. 16): apreensão do certificado; apreensão, retirada do tráfego ou impedimento de saída; embargos. Penalidades (art. 25): multa, suspensão, cancelamento e demolição. Cada distrator mistura uma penalidade. Pegadinha clássica: APREENSÃO do certificado é medida; SUSPENSÃO e CANCELAMENTO são penalidades.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 16 e 25, PDF 7–9"
+  },
+  {
+   "id": "leg022-12",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre as medidas administrativas, coloque V (verdadeiro) ou F (falso) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) As medidas administrativas são suspensas tão logo sanados os motivos que as ensejaram.",
+    "(   ) A imposição de medida administrativa afasta a penalidade relativa ao mesmo fato.",
+    "(   ) Para a segurança da navegação, as medidas administrativas podem ser aplicadas liminarmente.",
+    "(   ) O procedimento das medidas administrativas é regido por decreto próprio, distinto do das penalidades."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "F – F – V – V",
+    "V – F – F – V",
+    "F – V – F – V",
+    "V – V – F – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V (art. 16, § 2º). 2ª F: as medidas não elidem as penalidades; têm caráter complementar (§ 1º). 3ª V: podem ser aplicadas liminarmente para salvaguarda da vida humana e segurança da navegação (art. 21, parágrafo único). 4ª F: o procedimento obedece ao Capítulo V, o mesmo das penalidades (art. 21).",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 16 e 21, PDF 8"
+  },
+  {
+   "id": "leg022-13",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Uma embarcação foi apreendida e recolhida a local determinado pela autoridade marítima. Quanto ao prazo para sanar a irregularidade e à consequência do descumprimento, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "120 dias, sob pena de ter a inscrição cancelada no Tribunal Marítimo.",
+    "60 dias, sob pena de ser leiloada ou incorporada aos bens da União.",
+    "90 dias, sob pena de ser leiloada ou incorporada aos bens da União.",
+    "90 dias, sob pena de ser demolida às expensas do proprietário.",
+    "180 dias, sob pena de ser leiloada, revertendo o saldo ao município."
+   ],
+   "correta": 2,
+   "comentario": "Art. 17, § 2º: noventa dias, sob pena de leilão ou incorporação aos bens da União. Demolição é penalidade para obras e benfeitorias, não para embarcação.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 17, § 2º, PDF 8"
+  },
+  {
+   "id": "leg022-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto à guarda e às despesas da embarcação apreendida, é correto afirmar que:",
+   "afirmativas": [],
+   "opcoes": [
+    "proprietário, armador ou preposto respondem, nesta ordem, pelas despesas de recolhimento e guarda.",
+    "o Comandante responde pelas despesas, cabendo-lhe ação regressiva contra o armador.",
+    "armador, proprietário ou preposto respondem, nesta ordem, pelas despesas de recolhimento e guarda.",
+    "a guarda cabe sempre à Capitania dos Portos, correndo as despesas por conta da União.",
+    "o responsável pela guarda só pode ser o proprietário, vedada a designação de preposto."
+   ],
+   "correta": 0,
+   "comentario": "Art. 18: proprietário, armador ou preposto, NESTA ordem. Pelo art. 17, § 1º, a autoridade marítima designa o responsável pela guarda, que pode ser o proprietário, o armador ou o preposto.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 17, § 1º, e 18, PDF 8"
+  },
+  {
+   "id": "leg022-15",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Analise as afirmativas sobre os arts. 19 e 20 da LESTA e assinale a opção correta.",
+   "afirmativas": [
+    "Quem causa dano a sinal náutico deve repará-lo ou indenizar quem o reparar, independentemente da penalidade.",
+    "A autoridade marítima susta o andamento de documentos e atos de interesse de quem tem débito por infração à Lei.",
+    "A sustação de documentos do devedor não pode ultrapassar doze meses."
+   ],
+   "opcoes": [
+    "I, II e III são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I é verdadeira (art. 19: reparar ou indenizar, independentemente da penalidade). II é verdadeira (art. 20). III é falsa: a sustação vai até a quitação do débito, sem prazo máximo.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 19 e 20, PDF 8"
+  },
+  {
+   "id": "leg022-16",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Complete conforme o art. 23 e o art. 24.\nO infrator dispõe de ________ para apresentar defesa; a autoridade tem ________ para decidir; e da decisão cabe recurso no prazo de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "5 dias úteis; 30 dias; 15 dias úteis",
+    "15 dias úteis; 30 dias; 5 dias úteis",
+    "30 dias úteis; 15 dias; 5 dias corridos",
+    "15 dias corridos; 30 dias; 5 dias úteis",
+    "15 dias úteis; 45 dias; 10 dias úteis"
+   ],
+   "correta": 1,
+   "comentario": "Defesa: 15 dias ÚTEIS do recebimento do Auto (art. 23, § 1º). Decisão: 30 dias (art. 24). Recurso: 5 dias úteis da notificação (art. 24, § 1º). Cuidado: os 15 dias CORRIDOS são para pagar a multa (art. 32).",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 23 e 24, PDF 8"
+  },
+  {
+   "id": "leg022-17",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Sobre o procedimento administrativo para aplicação de penalidades, assinale a afirmativa INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "O procedimento se inicia com o auto de infração, assegurados o contraditório e a ampla defesa.",
+    "O recurso contra a decisão não tem efeito suspensivo.",
+    "Considera-se revel o infrator que não apresenta sua defesa.",
+    "O recurso é dirigido à autoridade superior designada pela autoridade marítima.",
+    "No recurso contra multa, o infrator deve juntar o comprovante do depósito prévio do valor."
+   ],
+   "correta": 4,
+   "comentario": "O depósito prévio para recorrer de multa estava no § 2º do art. 24, REVOGADO pela Lei 14.813/2024 (art. 4º). O texto compilado ainda o mostra, com a anotação de revogado. As demais afirmativas estão nos arts. 22, 23, § 2º, e 24, § 1º.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 22 a 24, PDF 8; Lei 14.813/2024, art. 4º, PDF 3"
+  },
+  {
+   "id": "leg022-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "São penalidades previstas na LESTA:",
+   "afirmativas": [],
+   "opcoes": [
+    "repreensão, multa, cancelamento do certificado e interdição do exercício da profissão.",
+    "multa, suspensão do certificado, cancelamento do certificado e demolição de obras e benfeitorias.",
+    "multa, apreensão do certificado, cancelamento do certificado e embargo da obra.",
+    "advertência, multa, suspensão do certificado e cancelamento do certificado.",
+    "multa, suspensão do certificado, retirada do tráfego e demolição de obras e benfeitorias."
+   ],
+   "correta": 1,
+   "comentario": "Art. 25: multa; suspensão do certificado de habilitação; cancelamento do certificado; demolição de obras e benfeitorias. Não há advertência nem repreensão; apreensão, retirada do tráfego e embargo são medidas administrativas (art. 16).",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 25, PDF 9"
+  },
+  {
+   "id": "leg022-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Quanto à cumulação de penalidades prevista no art. 25, assinale a combinação NÃO autorizada pelo parágrafo único.",
+   "afirmativas": [],
+   "opcoes": [
+    "Demolição de obra com suspensão do certificado.",
+    "Multa com cancelamento do certificado.",
+    "Multa com suspensão do certificado.",
+    "Multa com demolição de obra.",
+    "Suspensão com cancelamento do certificado."
+   ],
+   "correta": 4,
+   "comentario": "Só a multa (I) e a demolição (IV) podem ser cumuladas com qualquer das outras. Suspensão (II) com cancelamento (III) não envolve nenhuma delas, logo não está autorizada.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 25, parágrafo único, PDF 9"
+  },
+  {
+   "id": "leg022-20",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Analise as afirmativas sobre multa, suspensão e cancelamento e assinale a opção correta.",
+   "afirmativas": [
+    "O valor das multas é arbitrado pela autoridade marítima em cada auto de infração.",
+    "A pena de suspensão não pode ser superior a doze meses.",
+    "Decorridos dois anos da imposição do cancelamento, o infrator pode requerer a reabilitação.",
+    "A reabilitação dispensa o infrator de cumprir novamente os requisitos de certificação."
+   ],
+   "opcoes": [
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "II (art. 27) e III (art. 28) são verdadeiras. I é falsa: o valor das multas é fixado anualmente pelo Poder Executivo (art. 26), não pela autoridade marítima a cada auto. IV é falsa: a reabilitação exige submeter-se a todos os requisitos da certificação.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 26 a 28, PDF 9"
+  },
+  {
+   "id": "leg022-21",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Sobre a penalidade de demolição de obras e benfeitorias, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "A recomposição do local corre por conta da União, restaurando as condições de navegação.",
+    "A demolição pode ser cumulada com a pena de multa.",
+    "A demolição ordenada pela autoridade marítima é realizada pelo infrator.",
+    "A autoridade marítima pode providenciar diretamente a demolição e a recomposição do local.",
+    "A autoridade marítima pode contratar terceiros para demolir, às expensas do infrator."
+   ],
+   "correta": 0,
+   "comentario": "Pelo art. 29, o infrator arca também com as despesas de recomposição do local. As demais constam do art. 29, caput e parágrafo único, e do art. 25, parágrafo único.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 25 e 29, PDF 9"
+  },
+  {
+   "id": "leg022-22",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São circunstâncias agravantes previstas na LESTA, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "embriaguez ou uso de outra substância entorpecente ou tóxica.",
+    "emprego de embarcação na prática de ato ilícito.",
+    "prática da infração durante o período noturno.",
+    "reincidência.",
+    "grave ameaça à integridade física de pessoas."
+   ],
+   "correta": 2,
+   "comentario": "O art. 30 traz quatro agravantes; o período noturno não está entre elas.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 30, PDF 9"
+  },
+  {
+   "id": "leg022-23",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Em área adjacente a uma praia, uma embarcação infringe norma de tráfego baixada pela autoridade marítima. A fiscalização havia sido delegada ao município. Assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "A multa municipal exclui a aplicação das penalidades previstas nas leis e posturas do município.",
+    "A multa é aplicada pelo órgão municipal competente, sem prejuízo das penalidades das leis e posturas municipais.",
+    "Todas as penalidades, inclusive a suspensão do certificado, são aplicadas pelo órgão municipal competente.",
+    "A multa é aplicada pela autoridade designada pela autoridade marítima, cabendo ao município apenas autuar.",
+    "A multa é aplicada pelo município e recolhida pela autoridade marítima para custear a fiscalização da Lei."
+   ],
+   "correta": 1,
+   "comentario": "Art. 31: na hipótese de delegação (art. 6º), a MULTA é aplicada pelos órgãos municipais, sem prejuízo das leis e posturas municipais; os demais casos (como suspensão) são da autoridade designada pela autoridade marítima. E, pelo art. 35, as multas do art. 31, I, são a exceção à arrecadação pela autoridade marítima.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 31 e 35, PDF 9–10"
+  },
+  {
+   "id": "leg022-24",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "facil",
+   "enunciado": "Intimado a pagar uma multa por infração à LESTA, o infrator dispõe do prazo de:",
+   "afirmativas": [],
+   "opcoes": [
+    "quinze dias corridos, a contar da intimação.",
+    "quinze dias úteis, a contar da intimação.",
+    "cinco dias corridos, a contar da intimação.",
+    "cinco dias úteis, a contar da intimação.",
+    "trinta dias corridos, a contar da intimação."
+   ],
+   "correta": 0,
+   "comentario": "Art. 32: quinze dias CORRIDOS da intimação. Quinze dias úteis é o prazo de defesa (art. 23); cinco dias úteis é o de recurso (art. 24); trinta dias é o da decisão.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 32, PDF 9"
+  },
+  {
+   "id": "leg022-25",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No curso de inquérito administrativo sobre um abalroamento, constata-se infração à LESTA sem relação com poluição das águas. Quanto à sanção, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Não pode ser aplicada em nenhuma hipótese, por competir só ao Tribunal Marítimo punir.",
+    "Pode ser aplicada liminarmente, desde que haja depósito do valor da multa.",
+    "Não pode ser aplicada antes da decisão final do Tribunal Marítimo.",
+    "Pode ser aplicada de imediato, pois o inquérito é administrativo e independente.",
+    "Pode ser aplicada após o relatório do inquérito, antes do julgamento no Tribunal Marítimo."
+   ],
+   "correta": 2,
+   "comentario": "Art. 33, parágrafo único: é vedada a aplicação das sanções antes da decisão final do Tribunal Marítimo quando a infração for constatada no inquérito sobre fato ou acidente da navegação, EXCETO no caso de poluição das águas. A vedação é temporária, não definitiva.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 33, PDF 9"
+  },
+  {
+   "id": "leg022-26",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre acidentes e fatos da navegação na LESTA, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) São apurados por inquérito administrativo, para posterior julgamento no Tribunal Marítimo.",
+    "(   ) Incluem-se na apuração os acidentes e fatos ocorridos nas plataformas.",
+    "(   ) O inquérito administrativo é instaurado pelo próprio Tribunal Marítimo.",
+    "(   ) A própria LESTA enumera e define quais são os acidentes e fatos da navegação."
+   ],
+   "opcoes": [
+    "V – V – F – F",
+    "F – V – F – V",
+    "V – F – F – V",
+    "F – F – V – V",
+    "V – F – V – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V (art. 33). 2ª V: o caput inclui expressamente os ocorridos nas plataformas. 3ª F: o inquérito é instaurado pela autoridade marítima; o Tribunal Marítimo julga depois. 4ª F: acidentes e fatos são definidos em lei específica, não pela própria LESTA.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 33, PDF 9"
+  },
+  {
+   "id": "leg022-27",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Respondem solidária e isoladamente pelas infrações à LESTA, conforme o art. 34, as pessoas abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a pessoa física ou jurídica proprietária de jazida.",
+    "o proprietário, o armador ou preposto, no caso de embarcação.",
+    "o autor material.",
+    "o proprietário ou construtor da obra.",
+    "o agente marítimo, no caso de embarcação estrangeira."
+   ],
+   "correta": 4,
+   "comentario": "O art. 34 não menciona o agente marítimo. Constam: proprietário, armador ou preposto (embarcação); proprietário ou construtor da obra; proprietário de jazida ou quem realiza pesquisa ou lavra; e o autor material.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 34, PDF 9–10"
+  },
+  {
+   "id": "leg022-28",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Analise as afirmativas sobre as disposições finais da LESTA e assinale a opção correta.",
+   "afirmativas": [
+    "As normas decorrentes da Lei obedecem, no que couber, aos atos e resoluções internacionais ratificados pelo Brasil.",
+    "Os emolumentos por vistorias e certificados têm valores fixados anualmente pelo Poder Executivo.",
+    "Os emolumentos por serviços da autoridade marítima são pagos após a execução do serviço.",
+    "A arguição contra normas baseadas na Lei vai à autoridade que as aprovou e, em recurso, à sua superior."
+   ],
+   "opcoes": [
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I (art. 36) e IV (art. 37) são verdadeiras. II é falsa: os emolumentos têm valor estipulado pela autoridade marítima (não pelo Poder Executivo anualmente, que é a regra das multas). III é falsa: são pagos no ato da solicitação do serviço, e não após a execução.",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 36 a 38, PDF 10"
+  },
+  {
+   "id": "leg022-29",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto à arrecadação das multas aplicadas com base na LESTA, é correto afirmar que, ressalvadas as multas municipais, são arrecadadas:",
+   "afirmativas": [],
+   "opcoes": [
+    "pela autoridade marítima e rateadas com os municípios litorâneos.",
+    "pela autoridade marítima e destinadas ao Fundo do Ensino Profissional Marítimo.",
+    "pelo Tribunal Marítimo e empregadas no julgamento de acidentes da navegação.",
+    "pela autoridade marítima e empregadas na fiscalização da Lei e das normas decorrentes.",
+    "pelo Tesouro Nacional e empregadas na manutenção dos sinais náuticos."
+   ],
+   "correta": 3,
+   "comentario": "Art. 35: salvo as do art. 31, I (municipais), as multas são arrecadadas pela autoridade marítima e o montante é empregado nas atividades de fiscalização da Lei e das normas decorrentes.",
+   "fonte": "Lei 9.537/1997 (LESTA), art. 35, PDF 10"
+  },
+  {
+   "id": "leg022-30",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada prazo à situação correspondente na LESTA e assinale a sequência correta.\n(1) 45 dias\n(2) 90 dias\n(3) 12 meses\n(4) 24 meses\n\n( ) Parecer da comissão sobre o preço da praticagem.\n( ) Limite máximo da pena de suspensão.\n( ) Período de manobras considerado para fixar a lotação de práticos.\n( ) Regularização de embarcação apreendida.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 4 – 1",
+    "1 – 2 – 4 – 3",
+    "1 – 4 – 3 – 2",
+    "3 – 4 – 1 – 2",
+    "1 – 3 – 4 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Comissão: até 45 dias (art. 15-A, § 5º). Embarcação apreendida: 90 dias (art. 17, § 2º). Suspensão: máximo 12 meses (art. 27). Lotação: manobras dos 24 meses anteriores (art. 15-C, I).",
+   "fonte": "Lei 9.537/1997 (LESTA), arts. 15-A, § 5º; 15-C, I; 17, § 2º; 27, PDF 7–9"
+  },
+  {
+   "id": "leg022-31",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Considerando as mudanças feitas pela Lei 14.813/2024, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Incluiu na LESTA os arts. 15-A, 15-B e 15-C.",
+    "Revogou o dispositivo que exigia depósito prévio para o recurso contra multa.",
+    "Alterou a Lei 10.233/2001, atribuindo à Antaq participar da comissão sobre o preço da praticagem.",
+    "Substituiu, para o prático que recusa o serviço, a suspensão do certificado por multa."
+   ],
+   "opcoes": [
+    "Apenas I e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I, II e III são verdadeiras (art. 2º, que incluiu os arts. 15-A a 15-C; art. 4º; art. 3º). IV é falsa: a Lei 14.813 não alterou o art. 15; a sanção ao prático que recusa o serviço (suspensão ou, na reincidência, cancelamento) continua a mesma.",
+   "fonte": "Lei 14.813/2024, arts. 2º a 4º, PDF 1–3; Lei 9.537/1997 (LESTA), art. 15, PDF 6–7"
+  }
+ ]
+}
