@@ -1,0 +1,487 @@
+{
+ "materia": "CG",
+ "sessao": "CG-01.2",
+ "titulo": "Acessos náuticos (2): fundeadouros, berços, docas, rebocadores, calado aéreo e Projeto Detalhado",
+ "fonte_geral": "CONAPRA, Planejamento Portuário, Cap. 2 (p. 22–34 e exercícios p. 35–38; reprodução em apostila do projeto, PDF 18–34)",
+ "cor": "#A26BFF",
+ "questoes": [
+  {
+   "id": "cg012-01",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Fundeadouro com 20 m de profundidade, para navios de LOA 200 m, com filame de cinco vezes a profundidade e 30 m de garrada. O raio mínimo é:",
+   "afirmativas": [],
+   "opcoes": [
+    "430 m.",
+    "230 m.",
+    "330 m.",
+    "310 m.",
+    "300 m."
+   ],
+   "correta": 2,
+   "comentario": "RA = LOA + 5h + 30 = 200 + 100 + 30.",
+   "fonte": "CONAPRA (apostila), item 2.3.5.2, PDF 19"
+  },
+  {
+   "id": "cg012-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Pela regra geral, o filame mínimo no fundeadouro, para garantir esforço horizontal sobre o ferro, é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "cinco vezes a profundidade local.",
+    "duas vezes a profundidade local.",
+    "cinco vezes o calado do navio.",
+    "dez vezes a profundidade local.",
+    "uma vez o comprimento do navio."
+   ],
+   "correta": 0,
+   "comentario": "Item 2.3.5.2.",
+   "fonte": "CONAPRA (apostila), item 2.3.5.2, PDF 19"
+  },
+  {
+   "id": "cg012-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Quanto à folga abaixo da quilha, a profundidade de um fundeadouro não precisa superar a de um canal para qualquer tempo e maré, ou:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,0 T.",
+    "1,5 T.",
+    "1,3 T.",
+    "1,05 T.",
+    "1,1 T."
+   ],
+   "correta": 4,
+   "comentario": "O navio fundeado não sofre squat, salvo com forte corrente.",
+   "fonte": "CONAPRA (apostila), item 2.3.5.3, PDF 19"
+  },
+  {
+   "id": "cg012-04",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Devem ser somados no raio de giro de um navio fundeado com ferro de proa, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a distância para imprecisões de fundeio.",
+    "a margem para o caso de o ferro garrar.",
+    "o comprimento de amarra a usar.",
+    "o comprimento total do navio.",
+    "o calado aéreo do navio de projeto."
+   ],
+   "correta": 4,
+   "comentario": "É prudente considerar toda a amarra disponível.",
+   "fonte": "CONAPRA (apostila), item 2.3.5.8, PDF 19"
+  },
+  {
+   "id": "cg012-05",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe a velocidade ou situação à distância mínima (B = boca) e assinale a sequência correta.\n(1) Navio passando a 4 nós ou menos por outro atracado\n(2) Navio passando a 6 nós por outro atracado\n(3) Embarcação parada junto à margem do canal\n\n( ) 2,5 B de reserva.\n( ) 4 B, costado a costado.\n( ) 2 B, costado a costado.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "3 – 1 – 2",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 1 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Navio passando a 4 nós ou menos por outro atracado: 2 B, costado a costado. Navio passando a 6 nós por outro atracado: 4 B, costado a costado. Embarcação parada junto à margem do canal: 2,5 B de reserva.",
+   "fonte": "CONAPRA (apostila), itens 2.3.6.1 e 2.3.6.2, PDF 20"
+  },
+  {
+   "id": "cg012-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em docas, o projeto pode prever atracação sem assistência de rebocadores para navios com comprimento:",
+   "afirmativas": [],
+   "opcoes": [
+    "de até 50 m apenas.",
+    "inferior a 100 m.",
+    "inferior a 200 m.",
+    "inferior a 150 m.",
+    "de até 250 m."
+   ],
+   "correta": 1,
+   "comentario": "Acima disso, prevê-se assistência de rebocadores.",
+   "fonte": "CONAPRA (apostila), itens 2.3.6.4 e 2.3.6.4.1, PDF 21"
+  },
+  {
+   "id": "cg012-07",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "A distância longitudinal entre navios atracados no mesmo cais, sendo o maior navio de projeto de 250 m de LOA, deve ser superior a:",
+   "afirmativas": [],
+   "opcoes": [
+    "25 m.",
+    "12,5 m.",
+    "50 m.",
+    "37,5 m.",
+    "62,5 m."
+   ],
+   "correta": 0,
+   "comentario": "Superior a 0,1 LOA.",
+   "fonte": "CONAPRA (apostila), item 2.3.6.4, PDF 21"
+  },
+  {
+   "id": "cg012-08",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para entrada em uma doca com rebocadores, o diâmetro da semiárea de giro, para navio de LOA 160 m, deve ser no mínimo:",
+   "afirmativas": [],
+   "opcoes": [
+    "480 m.",
+    "240 m.",
+    "192 m.",
+    "320 m.",
+    "160 m."
+   ],
+   "correta": 1,
+   "comentario": "Maior ou igual a 1,5 LOA.",
+   "fonte": "CONAPRA (apostila), item 2.3.6.5, PDF 22"
+  },
+  {
+   "id": "cg012-09",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "O ângulo preferencial do píer em relação ao vento dominante é de ________; a corrente longitudinal ao píer deve ser inferior a ________ e a transversal a ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "15º; 2 nós; 0,5 nó",
+    "30º; 3 nós; 0,75 nó",
+    "30º; 4 nós; 1,5 nó",
+    "30º; 0,75 nó; 3 nós",
+    "45º; 3 nós; 0,75 nó"
+   ],
+   "correta": 1,
+   "comentario": "Item 2.3.6.6.",
+   "fonte": "CONAPRA (apostila), item 2.3.6.6, PDF 23"
+  },
+  {
+   "id": "cg012-10",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Berço em local abrigado e sem corrente, para navio com L = 220 m e B = 32 m. As dimensões da área são, em metros:",
+   "afirmativas": [],
+   "opcoes": [
+    "242 × 35,2.",
+    "440 × 38,4.",
+    "264 × 64,0.",
+    "264 × 38,4.",
+    "330 × 48,0."
+   ],
+   "correta": 3,
+   "comentario": "Comprimento 1,2 L; largura 1,2 B.",
+   "fonte": "CONAPRA (apostila), item 2.3.6.7.1, PDF 23"
+  },
+  {
+   "id": "cg012-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o texto, a força total fornecida pelos rebocadores soma o bollard pull e a força de puxar-empurrar; esta última serve para vencer:",
+   "afirmativas": [],
+   "opcoes": [
+    "a resistência longitudinal de ondas durante o trânsito.",
+    "o efeito de margem nas curvas do canal de acesso.",
+    "as forças ambientais transversais no equilíbrio estático.",
+    "o empuxo do propulsor do navio dando atrás.",
+    "a resistência transversal do casco à aceleração."
+   ],
+   "correta": 4,
+   "comentario": "A estática equilibra as forças ambientais; puxar-empurrar vence a resistência hidrodinâmica.",
+   "fonte": "CONAPRA (apostila), item 2.3.7, PDF 23"
+  },
+  {
+   "id": "cg012-12",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre a força devida à massa adicional na atracação.",
+   "afirmativas": [],
+   "opcoes": [
+    "É maior em píeres sólidos que em píeres vazados.",
+    "Deve ser acrescida ao bollard pull calculado.",
+    "Não é propriamente uma força de tração estática.",
+    "Resiste à aceleração ou desaceleração lateral do navio.",
+    "Depende da velocidade lateral de aproximação."
+   ],
+   "correta": 0,
+   "comentario": "O texto afirma que o efeito é maior em píeres vazados.",
+   "fonte": "CONAPRA (apostila), item 2.3.7.2, PDF 24"
+  },
+  {
+   "id": "cg012-13",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um navio tem altura da quilha ao tope de 52 m e calado máximo de 14 m. Em lastro, com fator J = 0,5, o calado aéreo é:",
+   "afirmativas": [],
+   "opcoes": [
+    "26 m.",
+    "38 m.",
+    "45 m.",
+    "31 m.",
+    "59 m."
+   ],
+   "correta": 2,
+   "comentario": "Hst = Hkt − J·Tmax = 52 − 7 = 45 m.",
+   "fonte": "CONAPRA (apostila), item 2.3.8.1, PDF 24–25"
+  },
+  {
+   "id": "cg012-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um graneleiro passará sob uma ponte em lastro em vez de plena carga. Em relação à segurança vertical:",
+   "afirmativas": [],
+   "opcoes": [
+    "o calado aéreo não muda, pois a quilha-tope é fixa.",
+    "o calado aéreo aumenta e a folga sob a ponte aumenta.",
+    "o calado aéreo aumenta e a folga sob a ponte diminui.",
+    "o calado aéreo diminui e a folga sob a ponte diminui.",
+    "o calado aéreo diminui e a folga sob a ponte aumenta."
+   ],
+   "correta": 2,
+   "comentario": "Com menor J, Hst cresce.",
+   "fonte": "CONAPRA (apostila), item 2.3.8.1, PDF 25"
+  },
+  {
+   "id": "cg012-15",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Na estimativa do Projeto Conceitual, para calado aéreo de 30 m em canal abrigado, a folga sobre o calado aéreo (FCA) é:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,0 m.",
+    "1,5 m.",
+    "3,0 m.",
+    "5,0 m.",
+    "0,5 m."
+   ],
+   "correta": 0,
+   "comentario": "FCA = 0,05 Hst = 1,5 m, mas não menor que 2 m.",
+   "fonte": "CONAPRA (apostila), item 2.3.8.2, PDF 25"
+  },
+  {
+   "id": "cg012-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Em canais externos com ondas significativas, à folga sobre o calado aéreo deve ser somado um adicional de:",
+   "afirmativas": [],
+   "opcoes": [
+    "40% do calado aéreo.",
+    "5% do calado estático.",
+    "10% do calado estático.",
+    "40% do calado estático.",
+    "20% do calado aéreo."
+   ],
+   "correta": 3,
+   "comentario": "Compensação de 0,4 T.",
+   "fonte": "CONAPRA (apostila), item 2.3.8.2, PDF 25"
+  },
+  {
+   "id": "cg012-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre o Projeto Detalhado, o texto compara cada instalação portuária a uma \"impressão digital\" porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "cada navio de projeto exige um porto exclusivo para si.",
+    "as dimensões nunca podem ser revistas após validadas.",
+    "todos os portos devem adotar a mesma geometria básica.",
+    "os critérios gerais do conceitual são inúteis na prática.",
+    "dimensões validadas para um porto não valem para outro."
+   ],
+   "correta": 4,
+   "comentario": "Nem mesmo para portos vizinhos.",
+   "fonte": "CONAPRA (apostila), item 2.4, PDF 25"
+  },
+  {
+   "id": "cg012-18",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre as simulações, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Os modelos de manobrabilidade podem ser físicos, em escala reduzida, ou matemáticos.",
+    "(   ) Modelos numéricos podem ser conduzidos em tempo real ou em tempo rápido.",
+    "(   ) A simulação de manobra independe do modelo do meio ambiente local.",
+    "(   ) O aprofundamento por dragagem altera a maré e aumenta o assoreamento."
+   ],
+   "opcoes": [
+    "V – V – F – V",
+    "V – V – V – V",
+    "V – F – F – V",
+    "V – V – V – F",
+    "V – V – F – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V: item 2.4.1.2. 2ª V: item 2.4.1.2. 3ª F: deve usar os resultados do modelo ambiental. 4ª V: item 2.4.1.1.",
+   "fonte": "CONAPRA (apostila), item 2.4.1, PDF 25–26"
+  },
+  {
+   "id": "cg012-19",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o efeito squat no Projeto Detalhado, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Curvas e proximidade das margens tendem a aumentá-lo.",
+    "Fundos lamosos tendem a aumentá-lo.",
+    "Navios sofrem maior squat ao cruzar ou ultrapassar outro.",
+    "O cálculo conceitual supõe velocidade constante e canal retilíneo."
+   ],
+   "opcoes": [
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas III é verdadeira."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: item 2.4.2.1.2.3.1. II – falsa: tendem a diminuí-lo. III – verdadeira: item 2.4.2.1.2.3.1. IV – verdadeira: item 2.4.2.1.2.3.1.",
+   "fonte": "CONAPRA (apostila), item 2.4.2.1.2.3.1, PDF 27"
+  },
+  {
+   "id": "cg012-20",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São navios particularmente sujeitos a inclinação transversal dinâmica por vento de través, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "navios com baixa altura metacêntrica.",
+    "petroleiros carregados com grande GM.",
+    "transportadores de carros (Ro-Ro).",
+    "navios de grande área vélica lateral.",
+    "porta-contêineres de grande porte."
+   ],
+   "correta": 1,
+   "comentario": "Grande área vélica e baixo GM são os fatores críticos.",
+   "fonte": "CONAPRA (apostila), item 2.4.2.1.2.4, PDF 27"
+  },
+  {
+   "id": "cg012-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A razão entre a amplitude de resposta do navio e a amplitude da onda monocromática que o excita é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "VSZZ (very small zig zag).",
+    "FAQ (folga abaixo da quilha) líquida.",
+    "RAO (response amplitude operator).",
+    "FCA (folga sobre o calado aéreo).",
+    "MM (margem de manobrabilidade)."
+   ],
+   "correta": 2,
+   "comentario": "Função de transferência obtida em tanque ou modelo numérico.",
+   "fonte": "CONAPRA (apostila), item 2.4.2.1.2.5, PDF 27"
+  },
+  {
+   "id": "cg012-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na avaliação detalhada da largura do canal por simulação, a ordem recomendada é:",
+   "afirmativas": [],
+   "opcoes": [
+    "primeiro tempo real manual, depois tempo rápido com piloto automático.",
+    "apenas tempo real, com um único prático escolhido pelo projetista.",
+    "primeiro tempo rápido com piloto automático, depois tempo real manual.",
+    "primeiro modelo físico sem controle, dispensando o tempo real posterior.",
+    "apenas tempo rápido, dispensando a participação da praticagem local."
+   ],
+   "correta": 2,
+   "comentario": "Em ZP compulsória, as rotinas são feitas pela praticagem local.",
+   "fonte": "CONAPRA (apostila), item 2.4.2.2, PDF 28"
+  },
+  {
+   "id": "cg012-23",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Pelo Projeto Detalhado, com rebocadores e corrente de 0,6 m/s, o diâmetro da bacia de evolução para navio de LOA 200 m pode ser de pelo menos:",
+   "afirmativas": [],
+   "opcoes": [
+    "400 m.",
+    "600 m.",
+    "200 m.",
+    "300 m.",
+    "240 m."
+   ],
+   "correta": 3,
+   "comentario": "Até 0,3 m/s: 1,2 LOA; até 0,8 m/s: 1,5 LOA.",
+   "fonte": "CONAPRA (apostila), item 2.4.3.1, PDF 29"
+  },
+  {
+   "id": "cg012-24",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a interação entre navio em trânsito e navio atracado.",
+   "afirmativas": [],
+   "opcoes": [
+    "Aumenta com navios de maior calado e coeficiente de bloco.",
+    "Aumenta com pequenas folgas abaixo da quilha.",
+    "É acentuada em canais estreitos e vias confinadas.",
+    "Aumenta com a diminuição da distância entre os navios.",
+    "É proporcional à velocidade na água, sem relação quadrática."
+   ],
+   "correta": 4,
+   "comentario": "Os efeitos são proporcionais ao QUADRADO da velocidade na água.",
+   "fonte": "CONAPRA (apostila), item 2.4.3.2, PDF 29–30"
+  },
+  {
+   "id": "cg012-25",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Durante a atracação em um terminal flutuante, pretende-se trazer o navio ao costado tracionando os cabos de amarração. Segundo o texto, isso:",
+   "afirmativas": [],
+   "opcoes": [
+    "é obrigatório quando o terminal usa um só ferro.",
+    "é aceitável, desde que a corrente seja inferior a 3 nós.",
+    "é o método preferencial, pois dispensa os rebocadores.",
+    "não é possível, pois pode tirar o terminal de sua posição.",
+    "só é admitido para navios com menos de 100 m."
+   ],
+   "correta": 3,
+   "comentario": "Item 2.4.4.",
+   "fonte": "CONAPRA (apostila), item 2.4.4, PDF 30"
+  },
+  {
+   "id": "cg012-26",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada margem à sua expressão ou valor.\n(1) Margem de segurança para imprecisões de fundeio\n(2) Distância mínima entre navio atracado e outro no mesmo cais\n(3) Raio mínimo de fundeadouro com giro total\n\n( ) Superior a 0,1 LOA\n( ) Entre 25% e 50% do LOA\n( ) LOA + 5h + 30 m",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "2 – 1 – 3",
+    "3 – 2 – 1",
+    "2 – 3 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 1,
+   "comentario": "RA no item 2.3.5.2; imprecisões no 2.3.5.8; docas no 2.3.6.4.",
+   "fonte": "CONAPRA (apostila), itens 2.3.5 e 2.3.6, PDF 19 e 21"
+  }
+ ]
+}

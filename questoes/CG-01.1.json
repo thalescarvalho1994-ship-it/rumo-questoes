@@ -1,0 +1,523 @@
+{
+ "materia": "CG",
+ "sessao": "CG-01.1",
+ "titulo": "Acessos náuticos (1): projeto conceitual e detalhado, profundidade e largura do canal, curvas, parada e bacia de evolução",
+ "fonte_geral": "CONAPRA, Planejamento Portuário: Recomendações para Acessos Náuticos, Cap. 2 (p. 8–22; reprodução em apostila do projeto, PDF 4–18)",
+ "cor": "#A26BFF",
+ "questoes": [
+  {
+   "id": "cg011-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "No planejamento de acessos náuticos, o Projeto Conceitual tem por objetivo principal:",
+   "afirmativas": [],
+   "opcoes": [
+    "validar com dados realísticos o canal já dimensionado.",
+    "definir os custos finais de dragagem de manutenção.",
+    "fixar as regras de escala e de repouso da praticagem.",
+    "reduzir alternativas e apontar as viáveis.",
+    "substituir os estudos de manobrabilidade do navio."
+   ],
+   "correta": 3,
+   "comentario": "Validar, desenvolver e aperfeiçoar é papel do Projeto Detalhado.",
+   "fonte": "CONAPRA (apostila), item 2.2, PDF 4"
+  },
+  {
+   "id": "cg011-02",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre os projetos conceitual e detalhado.",
+   "afirmativas": [],
+   "opcoes": [
+    "No conceitual, largura, profundidade e alinhamento são obtidos só por simulação em tempo real.",
+    "O detalhado valida, desenvolve e aperfeiçoa o conceitual.",
+    "O conceitual começa por um projeto preliminar com dados e fórmulas simplificadas.",
+    "O detalhado pode usar modelos numéricos ou modelos físicos.",
+    "No detalhado, as dimensões são consideradas junto com a manobrabilidade do navio de projeto."
+   ],
+   "correta": 0,
+   "comentario": "O preliminar usa dados e fórmulas simplificadas.",
+   "fonte": "CONAPRA (apostila), item 2.2, PDF 4"
+  },
+  {
+   "id": "cg011-03",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Canal desabrigado é o exposto a ondas com período significativo ________ de 6 s; quanto à geometria, o canal dragado, com margens imersas, é simbolizado pela letra ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "abaixo; C",
+    "acima; C",
+    "acima; U",
+    "abaixo; R",
+    "acima; R"
+   ],
+   "correta": 4,
+   "comentario": "U = sem restrição lateral; R = restrição com margens imersas; C = confinado.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.1, PDF 5"
+  },
+  {
+   "id": "cg011-04",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Uma seção de rio tem largura superior a oito vezes a boca do navio, com razão profundidade/calado de 1,2. Para o projeto, ela pode ser classificada como canal:",
+   "afirmativas": [],
+   "opcoes": [
+    "interno abrigado, de seção mista.",
+    "confinado com taludes emersos (C).",
+    "com restrição lateral e margens imersas (R).",
+    "sem restrição lateral (U).",
+    "dragado com paredes laterais verticais."
+   ],
+   "correta": 3,
+   "comentario": "Exemplo dado para seções de rios largas o suficiente.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.1, PDF 5"
+  },
+  {
+   "id": "cg011-05",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São fatores associados ao navio no cálculo da folga abaixo da quilha (FAQ), EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a tolerância para alteração do fundo entre dragagens.",
+    "as alterações na massa específica da água.",
+    "o squat, incluindo o trim dinâmico.",
+    "a inclinação dinâmica devida a vento e guinadas.",
+    "a tolerância para a resposta às ondas."
+   ],
+   "correta": 0,
+   "comentario": "A alteração entre dragagens é fator relacionado ao fundo.",
+   "fonte": "CONAPRA (apostila), itens 2.3.1.2.3 e 2.3.1.2.5, PDF 8 e 10"
+  },
+  {
+   "id": "cg011-06",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio de calado 12,0 m em água salgada entra em água doce. Pela estimativa do texto, o aumento do calado fica entre cerca de:",
+   "afirmativas": [],
+   "opcoes": [
+    "0,12 e 0,18 m.",
+    "0,02 e 0,03 m.",
+    "0,24 e 0,36 m.",
+    "0,72 e 0,96 m.",
+    "0,48 e 0,60 m."
+   ],
+   "correta": 2,
+   "comentario": "O calado aumenta de 2% a 3%.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.2.3.2, PDF 8"
+  },
+  {
+   "id": "cg011-07",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a resposta do navio de projeto às ondas, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A resposta máxima ocorre quando o comprimento da onda é próximo ao do navio.",
+    "Ondas com período inferior a 6 s produzem pequenas respostas em navios grandes.",
+    "Para um dado período, a celeridade da onda é maior em águas rasas que em profundas.",
+    "Em geral, a resposta do navio em ondas é menor em águas rasas que em profundas."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: item 2.3.1.2.3.5. II – verdadeira: item 2.3.1.2.3.5. III – falsa: é menor em águas rasas. IV – verdadeira: efeito combinado descrito no item.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.2.3.5, PDF 9"
+  },
+  {
+   "id": "cg011-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a situação à folga líquida (FAQ líquida) recomendada e assinale a sequência correta.\n(1) Canal abrigado, fundo de areia\n(2) Canal desabrigado, fundo de coral ou pedra\n(3) Fundo de lama\n\n( ) Pode ser desprezada.\n( ) 0,4 m.\n( ) 1,0 m.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "2 – 1 – 3",
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 2 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Canal abrigado, fundo de areia: 0,4 m. Canal desabrigado, fundo de coral ou pedra: 1,0 m. Fundo de lama: pode ser desprezada. Considere calculados os demais fatores do navio.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.2.3.6, PDF 9"
+  },
+  {
+   "id": "cg011-09",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Há um casco soçobrado dentro de um canal de acesso abrigado, cujo fundo é de areia. Para a margem de segurança, o ponto deve ser tratado como fundo:",
+   "afirmativas": [],
+   "opcoes": [
+    "de areia, com 0,4 m.",
+    "de areia, com 0,5 m.",
+    "de pedra, com 0,5 m.",
+    "de pedra, com 1,0 m.",
+    "de lama, sem margem."
+   ],
+   "correta": 2,
+   "comentario": "Casco soçobrado conta como pedra; em canal abrigado, 0,5 m.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.2.3.6, PDF 9"
+  },
+  {
+   "id": "cg011-10",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para um navio de calado 14 m, em canal onde se aplica a margem de manobrabilidade (MM) usual, o valor mínimo é:",
+   "afirmativas": [],
+   "opcoes": [
+    "1,40 m.",
+    "0,70 m.",
+    "0,50 m.",
+    "0,56 m.",
+    "0,60 m."
+   ],
+   "correta": 1,
+   "comentario": "Maior entre 5% do calado (0,70 m) e 0,6 m.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.2.4, PDF 10"
+  },
+  {
+   "id": "cg011-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em zonas portuárias interiores, com ação de ondas muito limitada e manobra assistida por rebocadores, a margem de manobrabilidade recomendada é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "10% do calado do navio.",
+    "1,0 m, apenas para fundo de pedra.",
+    "0,5 m, qualquer que seja o calado.",
+    "0,6 m ou 5% do calado, o maior.",
+    "0,4 m, qualquer que seja o calado."
+   ],
+   "correta": 2,
+   "comentario": "Valor reduzido para operações com rebocadores.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.2.4, PDF 10"
+  },
+  {
+   "id": "cg011-12",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Canal reto de faixa única, com talude inclinado, para navio com boca de 40 m. A largura preliminar deve ser maior que:",
+   "afirmativas": [],
+   "opcoes": [
+    "144 m.",
+    "272 m.",
+    "296 m.",
+    "168 m.",
+    "120 m."
+   ],
+   "correta": 0,
+   "comentario": "3,6 B = 144 m (vertical 4,2 B; duas faixas 6,8 B e 7,4 B).",
+   "fonte": "CONAPRA (apostila), item 2.3.1.3.1, PDF 10"
+  },
+  {
+   "id": "cg011-13",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Canal extenso com fortes correntes transversais, com duas faixas, para navios de LOA 250 m. A largura deve ser maior que:",
+   "afirmativas": [],
+   "opcoes": [
+    "250 m.",
+    "375 m.",
+    "750 m.",
+    "300 m.",
+    "500 m."
+   ],
+   "correta": 1,
+   "comentario": "Duas faixas: W > 1,5 L; uma faixa: W > 1,0 L.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.3.1, PDF 10"
+  },
+  {
+   "id": "cg011-14",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a manobrabilidade do navio à margem básica de largura (B = boca) e assinale a sequência correta.\n(1) Boa (mantém o rumo com até 5º de leme)\n(2) Moderada (até 25º de leme)\n(3) Baixa (até todo o leme)\n\n( ) 1,8 B.\n( ) 1,5 B.\n( ) 1,3 B.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "1 – 2 – 3",
+    "2 – 3 – 1",
+    "3 – 2 – 1",
+    "2 – 1 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Boa (mantém o rumo com até 5º de leme): 1,3 B. Moderada (até 25º de leme): 1,5 B. Baixa (até todo o leme): 1,8 B.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.3.2.1, PDF 11"
+  },
+  {
+   "id": "cg011-15",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre os fatores de largura do canal, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A velocidade considerada no fator de velocidade é a do navio em relação à água.",
+    "(   ) Ventos pelo través têm maior efeito em altas velocidades do navio.",
+    "(   ) Correntes longitudinais afetam a capacidade de parar do navio.",
+    "(   ) O efeito da superfície de fundo pode ser desprezado com profundidade superior a 1,5 vez o calado."
+   ],
+   "opcoes": [
+    "V – F – F – F",
+    "F – F – F – V",
+    "F – F – V – F",
+    "V – V – V – V",
+    "V – F – V – V"
+   ],
+   "correta": 4,
+   "comentario": "1ª V: item 2.3.1.3.2.2. 2ª F: o maior efeito é em baixas velocidades. 3ª V: item 2.3.1.3.2.5. 4ª V: item 2.3.1.3.2.8.",
+   "fonte": "CONAPRA (apostila), itens 2.3.1.3.2.2 a 2.3.1.3.2.8, PDF 11–12"
+  },
+  {
+   "id": "cg011-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um canal tem pares de boias luminosas com refletor radar e alinhamentos luminosos, usa práticos e GNSS diferencial, mas não tem VTS nem ECDIS. Os auxílios à navegação são classificados como:",
+   "afirmativas": [],
+   "opcoes": [
+    "excelentes.",
+    "bons.",
+    "deficientes.",
+    "insuficientes.",
+    "moderados."
+   ],
+   "correta": 1,
+   "comentario": "Excelentes exigem ainda VTS e ECDIS; faltando item dos bons, seriam moderados.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.3.2.7, PDF 12"
+  },
+  {
+   "id": "cg011-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Nos canais de duas vias, a boca usada para a largura de passagem (Wp) é a do:",
+   "afirmativas": [],
+   "opcoes": [
+    "menor navio que passará no canal em sentido contrário.",
+    "maior rebocador que opera no porto.",
+    "navio médio da frota que frequenta o porto.",
+    "maior navio que passará no canal, seja ou não o de projeto.",
+    "navio de projeto, qualquer que seja o tráfego restante."
+   ],
+   "correta": 3,
+   "comentario": "Wp é a distância entre as faixas, não de casco a casco.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.3.2.13, PDF 14"
+  },
+  {
+   "id": "cg011-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Com amplitude de maré superior a 4 m, correntes fortes e altos fundos íngremes nos dois lados, havendo risco de bloqueio, a largura do canal deve ser maior que:",
+   "afirmativas": [],
+   "opcoes": [
+    "três vezes a boca do navio de projeto.",
+    "metade do comprimento total do navio.",
+    "quatro vezes a boca do maior navio.",
+    "o comprimento total do navio de projeto.",
+    "o dobro do comprimento entre perpendiculares."
+   ],
+   "correta": 3,
+   "comentario": "Evita que o navio encalhado seja atravessado pela maré.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.3.3, PDF 14"
+  },
+  {
+   "id": "cg011-19",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "A distância entre curvas sucessivas deve ser superior a ________ comprimentos de navio; se as duas curvas virarem na mesma direção, superior a ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "seis; quatro",
+    "três; cinco",
+    "cinco; três",
+    "dez; cinco",
+    "quatro; dois"
+   ],
+   "correta": 2,
+   "comentario": "Sempre referido ao maior navio de projeto.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.4.1, PDF 15"
+  },
+  {
+   "id": "cg011-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A largura adicional nas curvas de um canal é dada em função:",
+   "afirmativas": [],
+   "opcoes": [
+    "da amplitude da maré e do tipo de fundo.",
+    "do ângulo de deriva e do tempo de resposta do navio.",
+    "do calado aéreo e da altura das ondas.",
+    "da força de tração e do número de rebocadores.",
+    "da tonelagem de porte bruto e da carga perigosa."
+   ],
+   "correta": 1,
+   "comentario": "Item 2.3.1.4.2.",
+   "fonte": "CONAPRA (apostila), item 2.3.1.4.2, PDF 15"
+  },
+  {
+   "id": "cg011-21",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Para navios de projeto acima de 50.000 DWT, podem ser necessários espaços de manobra nos locais abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "no berço de um navio atracado a contrabordo de outro.",
+    "na entrada da bacia de evolução.",
+    "na seção final do canal externo, antes das instalações.",
+    "na área de embarque de práticos.",
+    "na seção inicial do canal interno."
+   ],
+   "correta": 0,
+   "comentario": "A lista inclui ainda o acesso às instalações portuárias.",
+   "fonte": "CONAPRA (apostila), item 2.3.2, PDF 15"
+  },
+  {
+   "id": "cg011-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em média, o tempo para amarrar os rebocadores e manobrá-los para a posição é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "45 a 90 minutos.",
+    "30 a 60 minutos.",
+    "20 a 40 minutos.",
+    "1 a 3 minutos.",
+    "5 a 20 minutos."
+   ],
+   "correta": 4,
+   "comentario": "Depende da tripulação e das condições ambientais.",
+   "fonte": "CONAPRA (apostila), item 2.3.2.2, PDF 16"
+  },
+  {
+   "id": "cg011-23",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Navio de LOA 200 m entra a 6 nós: percorre 1 LOA até os rebocadores se aproximarem, 2.300 m reduzindo para 4 nós e mais 2 LOA até parar. A distância total é:",
+   "afirmativas": [],
+   "opcoes": [
+    "3,2 km.",
+    "3,5 km.",
+    "2,9 km.",
+    "2,5 km.",
+    "2,7 km."
+   ],
+   "correta": 2,
+   "comentario": "200 + 2.300 + 400 = 2.900 m.",
+   "fonte": "CONAPRA (apostila), item 2.3.2.3, PDF 16"
+  },
+  {
+   "id": "cg011-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Aguardando o embarque do prático, o navio pode estar com velocidade relativa de até ________ e ter de manter rumo e velocidade por até ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "6 nós; 20 minutos",
+    "12 nós; 10 minutos",
+    "15 nós; 15 minutos",
+    "8 nós; 30 minutos",
+    "12 nós; 20 minutos"
+   ],
+   "correta": 4,
+   "comentario": "A área deve ainda permitir fazer sotavento (sombra) para o transbordo.",
+   "fonte": "CONAPRA (apostila), item 2.3.2.5, PDF 16"
+  },
+  {
+   "id": "cg011-25",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Canal interno com rebocadores, método europeu: Wci é o maior entre 2Bmax + Lr + 20 m e 3Bmax + Lr. Para Bmax = 32 m e Lr = 60 m, vale:",
+   "afirmativas": [],
+   "opcoes": [
+    "144 m.",
+    "156 m.",
+    "124 m.",
+    "176 m.",
+    "188 m."
+   ],
+   "correta": 1,
+   "comentario": "2×32+60+20 = 144; 3×32+60 = 156. Adota-se o maior.",
+   "fonte": "CONAPRA (apostila), item 2.3.3.2.2, PDF 17"
+  },
+  {
+   "id": "cg011-26",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sem rebocadores, a largura do canal interno (acesso à instalação) deve ser igual ou maior que:",
+   "afirmativas": [],
+   "opcoes": [
+    "o LOA do navio de projeto.",
+    "metade do LOA do navio.",
+    "3,6 vezes a boca do navio.",
+    "duas vezes a boca do navio.",
+    "1,2 vez a boca do navio."
+   ],
+   "correta": 0,
+   "comentario": "Para não haver encalhe atravessado no acesso.",
+   "fonte": "CONAPRA (apostila), item 2.3.3.2.1, PDF 17"
+  },
+  {
+   "id": "cg011-27",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "facil",
+   "enunciado": "Uma bacia de evolução será usada por navio de LOA 180 m manobrando com recursos próprios. O diâmetro nominal mínimo é:",
+   "afirmativas": [],
+   "opcoes": [
+    "360 m.",
+    "720 m.",
+    "540 m.",
+    "216 m.",
+    "270 m."
+   ],
+   "correta": 2,
+   "comentario": "3 LOA sem rebocadores; 2 LOA com rebocadores.",
+   "fonte": "CONAPRA (apostila), item 2.3.4.1, PDF 18"
+  },
+  {
+   "id": "cg011-28",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre a profundidade na bacia de evolução.",
+   "afirmativas": [],
+   "opcoes": [
+    "A ação das ondas pode ser nula.",
+    "A variação da massa específica da água deve ser considerada.",
+    "Sem dragagem de manutenção, considera-se o assoreamento.",
+    "Pode-se trabalhar com janela de maré.",
+    "O squat é o principal componente a considerar."
+   ],
+   "correta": 4,
+   "comentario": "Na bacia de evolução, a ação do squat é nula.",
+   "fonte": "CONAPRA (apostila), item 2.3.4.2, PDF 18"
+  }
+ ]
+}

@@ -1,0 +1,351 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-04.3",
+ "titulo": "Bateria de cálculos de conversão de rumos e marcações",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 3, item 3.2.5 e item 3.3.6 (exercícios novos, criados pelas regras do livro)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar043-01",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "facil",
+   "enunciado": "Rag 042º, desvio 3º E, declinação 22º W. Qual é o rumo verdadeiro?",
+   "afirmativas": [],
+   "opcoes": [
+    "067º",
+    "017º",
+    "045º",
+    "023º",
+    "061º"
+   ],
+   "correta": 3,
+   "comentario": "Rmg = 042º + 3 = 045º; Rv = Rmg − 22 = 023º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 86–91"
+  },
+  {
+   "id": "nar043-02",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "facil",
+   "enunciado": "Para navegar no Rv 210º, com declinação 20º W e desvio 2º W nessa proa, o Rag a governar é:",
+   "afirmativas": [],
+   "opcoes": [
+    "228º",
+    "232º",
+    "192º",
+    "188º",
+    "230º"
+   ],
+   "correta": 1,
+   "comentario": "Rmg = 230º (do verdadeiro para o magnético, W soma e E subtrai); Rag = 232º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 86–91"
+  },
+  {
+   "id": "nar043-03",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Rag 356º, desvio 2º E, declinação 18º E. Qual é o rumo verdadeiro?",
+   "afirmativas": [],
+   "opcoes": [
+    "340º",
+    "012º",
+    "016º",
+    "358º",
+    "336º"
+   ],
+   "correta": 2,
+   "comentario": "Rmg = 356º + 2 = 358º; Rv = Rmg + 18 = 016º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 86–91"
+  },
+  {
+   "id": "nar043-04",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para navegar no Rv 005º, com declinação 23º W e desvio 1,5º E nessa proa, o Rag a governar é:",
+   "afirmativas": [],
+   "opcoes": [
+    "343,5º",
+    "340,5º",
+    "029,5º",
+    "026,5º",
+    "028º"
+   ],
+   "correta": 3,
+   "comentario": "Rmg = 028º (do verdadeiro para o magnético, W soma e E subtrai); Rag = 026,5º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 86–91"
+  },
+  {
+   "id": "nar043-05",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Em 2025, deseja-se o Rv 098º. A carta informa declinação 19º 40' W (2020), variação anual 10' W. Desvio 1º W. O Rag é:",
+   "afirmativas": [],
+   "opcoes": [
+    "118,5º",
+    "120,5º",
+    "117,5º",
+    "078,5º",
+    "119,5º"
+   ],
+   "correta": 4,
+   "comentario": "Declinação em 2025: 19º40' + 50' = 20º30' W. Rmg = 118,5º; Rag = 119,5º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 87–88"
+  },
+  {
+   "id": "nar043-06",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Em 2027, deseja-se o Rv 273º. A carta informa declinação 22º 15' W (2018), variação anual 5' E. Desvio 2,5º E. O Rag é:",
+   "afirmativas": [],
+   "opcoes": [
+    "292º",
+    "294,5º",
+    "293,5º",
+    "249º",
+    "292,5º"
+   ],
+   "correta": 0,
+   "comentario": "Declinação em 2027: 22º15' − 45' = 21º30' W. Rmg = 294,5º; Rag = 292º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 87–88"
+  },
+  {
+   "id": "nar043-07",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Em 1995, deseja-se o Rv 134º. A carta informa declinação 20º 10' W (1990), variação anual 4' W. Desvio 3º W. O Rag é:",
+   "afirmativas": [],
+   "opcoes": [
+    "156,5º",
+    "154,5º",
+    "157,5º",
+    "158,5º",
+    "116,5º"
+   ],
+   "correta": 2,
+   "comentario": "Declinação em 1995: 20º10' + 20' = 20º30' W. Rmg = 154,5º; Rag = 157,5º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 87–88"
+  },
+  {
+   "id": "nar043-08",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Por comparação: Rgi 070º, giro sem desvio, declinação 20º W, Rag 087º. O desvio da agulha magnética nessa proa é:",
+   "afirmativas": [],
+   "opcoes": [
+    "1º E",
+    "3º E",
+    "3º W",
+    "5º E",
+    "4º E"
+   ],
+   "correta": 1,
+   "comentario": "Sem desvio da giro: Rv = Rgi. Rmg = 070º + 20 = 090º. Dag = Rmg − Rag = 3º E (positivo é E).",
+   "fonte": "Miguens v.1, item 3.2.4g, PDF 83–84"
+  },
+  {
+   "id": "nar043-09",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Por comparação: Rgi 205º, desvio da giro 1º E, declinação 21º W, Rag 229º. O desvio da agulha magnética nessa proa é:",
+   "afirmativas": [],
+   "opcoes": [
+    "4º W",
+    "2º W",
+    "2º E",
+    "1º E",
+    "1º W"
+   ],
+   "correta": 1,
+   "comentario": "Rv = Rgi + Dgi = 206º. Rmg = 206º + 21 = 227º. Dag = Rmg − Rag = 2º W (positivo é E).",
+   "fonte": "Miguens v.1, item 3.2.4g, PDF 83–84"
+  },
+  {
+   "id": "nar043-10",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Por comparação: Rgi 318º, desvio da giro 1,5º W, declinação 22º W, Rag 341º. O desvio da agulha magnética nessa proa é:",
+   "afirmativas": [],
+   "opcoes": [
+    "1,5º W",
+    "2,5º E",
+    "4,5º W",
+    "0,5º E",
+    "2,5º W"
+   ],
+   "correta": 4,
+   "comentario": "Rv = Rgi − Dgi = 316,5º. Rmg = 316,5º + 22 = 338,5º. Dag = Rmg − Rag = 2,5º W (positivo é E).",
+   "fonte": "Miguens v.1, item 3.2.4g, PDF 83–84"
+  },
+  {
+   "id": "nar043-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "No Rag 180º (desvio 3º W), com declinação 21º W, marca-se um farol em Mag 012º. A marcação verdadeira é:",
+   "afirmativas": [],
+   "opcoes": [
+    "030º",
+    "009º",
+    "348º",
+    "036º",
+    "354º"
+   ],
+   "correta": 2,
+   "comentario": "O desvio é o da proa (Rag 180º). Mmg = 009º; Mv = 348º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 89–91"
+  },
+  {
+   "id": "nar043-12",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "No Rag 110º (desvio 2º E), com declinação 16º E, marca-se um farol em Mag 351º. A marcação verdadeira é:",
+   "afirmativas": [],
+   "opcoes": [
+    "009º",
+    "337º",
+    "333º",
+    "353º",
+    "005º"
+   ],
+   "correta": 0,
+   "comentario": "O desvio é o da proa (Rag 110º). Mmg = 353º; Mv = 009º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 89–91"
+  },
+  {
+   "id": "nar043-13",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "A marcação verdadeira de um farol é 075º. Declinação 20,5º W; no rumo atual o desvio é 3º W. A marcação que se espera na agulha magnética é:",
+   "afirmativas": [],
+   "opcoes": [
+    "098,5º",
+    "051,5º",
+    "057,5º",
+    "095,5º",
+    "092,5º"
+   ],
+   "correta": 0,
+   "comentario": "Mmg = 075 + 20,5 = 095,5º; Mag = 095,5 + 3 = 098,5º.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 90–91"
+  },
+  {
+   "id": "nar043-14",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Navio no Rag 315º (desvio 1º E), declinação 20,5º W, marca um farol na marcação polar 060º BB. A marcação verdadeira do farol é:",
+   "afirmativas": [],
+   "opcoes": [
+    "205,5º",
+    "255º",
+    "235,5º",
+    "276,5º",
+    "355,5º"
+   ],
+   "correta": 2,
+   "comentario": "Rv = 315 + 1 − 20,5 = 295,5º. Polar a BB subtrai: Mv = 295,5º − 060 = 235,5º.",
+   "fonte": "Miguens v.1, itens 1.7 e 3.2.5, PDF 13–15 e 88"
+  },
+  {
+   "id": "nar043-15",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Navio no Rag 212º (desvio 2º W), declinação 23º W. Um objeto está na marcação verdadeira 300º. A marcação relativa é:",
+   "afirmativas": [],
+   "opcoes": [
+    "187º",
+    "088º",
+    "247º",
+    "113º",
+    "067º"
+   ],
+   "correta": 3,
+   "comentario": "Rv = 212 − 2 − 23 = 187º. Mr = Mv − Rv = 300 − 187º = 113º.",
+   "fonte": "Miguens v.1, itens 1.7 e 3.2.5, PDF 15 e 86"
+  },
+  {
+   "id": "nar043-16",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "A repetidora indica marcação 143,5º e o desvio da giro é 1,5º W. A marcação a traçar na carta é:",
+   "afirmativas": [],
+   "opcoes": [
+    "146,5º",
+    "140,5º",
+    "145º",
+    "142º",
+    "143,5º"
+   ],
+   "correta": 3,
+   "comentario": "W subtrai: 143,5 − 1,5 = 142º.",
+   "fonte": "Miguens v.1, item 3.3.6, PDF 108–109"
+  },
+  {
+   "id": "nar043-17",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um alinhamento de marcação verdadeira 248,5º é observado na giro em 251º. O desvio da giro é:",
+   "afirmativas": [],
+   "opcoes": [
+    "3,5º E.",
+    "1,5º W.",
+    "2,5º E.",
+    "0,5º W.",
+    "2,5º W."
+   ],
+   "correta": 4,
+   "comentario": "Dgi = Mv − Mgi = 248,5 − 251 = −2,5º: oeste.",
+   "fonte": "Miguens v.1, item 3.3.6d, PDF 109–110"
+  },
+  {
+   "id": "nar043-18",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Navio governando no Rgi 088º, com desvio da giro 2º E, perde a giro. Declinação 22º W e desvio magnético 2º W para essa proa. Para manter a derrota, o Rag é:",
+   "afirmativas": [],
+   "opcoes": [
+    "114º",
+    "066º",
+    "112º",
+    "110º",
+    "070º"
+   ],
+   "correta": 0,
+   "comentario": "Rv = 088 + 2 = 090º; Rmg = 090º + 22 = 112º; Rag = 112º + 2 = 114º.",
+   "fonte": "Miguens v.1, itens 3.2.5 e 3.3.6, PDF 86–87 e 108"
+  },
+  {
+   "id": "nar043-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a conversão de rumos e marcações, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "O desvio é obtido na tabela entrando-se com a marcação do objeto.",
+    "Do rumo da agulha para o magnético, desvio E soma e desvio W subtrai.",
+    "Do rumo verdadeiro para o magnético, declinação E soma e declinação W subtrai.",
+    "Traçam-se na carta os rumos magnéticos, e na agulha os verdadeiros.",
+    "A declinação é obtida na tabela de desvios da agulha do navio."
+   ],
+   "correta": 1,
+   "comentario": "Rmg = Rag + Dag(E); Rv = Rmg + Dec(E). No sentido inverso, os sinais trocam. Só se traçam rumos e marcações verdadeiros.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 86–89"
+  }
+ ]
+}

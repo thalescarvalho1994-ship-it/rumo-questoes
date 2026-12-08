@@ -1,0 +1,554 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-02.2",
+ "titulo": "Nayak, Cap. 6, Safe Positioning: margens azul e branca, rumo a governar, posicionamento, erro da giro, set tolerável",
+ "fonte_geral": "Nayak, Theory and Practices of Marine Pilotage, 2ª ed., Cap. 6 (PDF 81–96)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar022-01",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O ECDIS mostra a posição GPS dentro dos limites do canal. Isso:",
+   "afirmativas": [],
+   "opcoes": [
+    "dispensa qualquer outra fonte de posição.",
+    "garante que todo o casco está dentro do canal.",
+    "não garante que proa e popa estejam em águas seguras.",
+    "garante a proa dentro, mas nada diz sobre a antena.",
+    "indica que o set é nulo naquele trecho."
+   ],
+   "correta": 2,
+   "comentario": "A tela mostra a posição do passadiço (antena), não a da proa e popa.",
+   "fonte": "Nayak, Marine Pilotage, introdução, PDF 81"
+  },
+  {
+   "id": "nar022-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A blue margin (margem azul) é a faixa junto a cada borda do canal onde:",
+   "afirmativas": [],
+   "opcoes": [
+    "a profundidade é a maior de toda a seção do canal.",
+    "as profundidades não são mantidas regularmente por dragagem.",
+    "as boias são fundeadas fora do trecho dragado.",
+    "a corrente longitudinal é sempre nula.",
+    "o navio pode posicionar proa e popa com total segurança."
+   ],
+   "correta": 1,
+   "comentario": "Sofre assoreamento; pode ter 20 a 30 m de cada lado.",
+   "fonte": "Nayak, Marine Pilotage, item a, PDF 81"
+  },
+  {
+   "id": "nar022-03",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Canal de 220 m, margens azuis de 25 m cada e navio com boca de 40 m. A white margin (margem branca) de cada lado é:",
+   "afirmativas": [],
+   "opcoes": [
+    "45 m.",
+    "90 m.",
+    "85 m.",
+    "65 m.",
+    "130 m."
+   ],
+   "correta": 3,
+   "comentario": "½ × (220 − 50 − 40) = 65 m.",
+   "fonte": "Nayak, Marine Pilotage, item b, PDF 82"
+  },
+  {
+   "id": "nar022-04",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Margem branca de 30 m e LOA de 200 m. O set tolerável, com o passadiço no eixo, é aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "30º.",
+    "17º.",
+    "4,3º.",
+    "6,7º.",
+    "8,5º."
+   ],
+   "correta": 4,
+   "comentario": "arctan(30/200) ≈ 8,5º.",
+   "fonte": "Nayak, Marine Pilotage, Tolerable set, PDF 93"
+  },
+  {
+   "id": "nar022-05",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Margem branca de 25 m e LOA de 250 m. O set tolerável máximo, usando W = 2 × margem branca, é aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,9º.",
+    "22,6º.",
+    "11,3º.",
+    "14,0º.",
+    "5,7º."
+   ],
+   "correta": 2,
+   "comentario": "arctan(50/250) ≈ 11,3º.",
+   "fonte": "Nayak, Marine Pilotage, Tolerable set, PDF 93"
+  },
+  {
+   "id": "nar022-06",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre proa ou popa na margem azul.",
+   "afirmativas": [],
+   "opcoes": [
+    "É provável o fenômeno de smelling ground (sentir o fundo).",
+    "O prático deve estar pronto para ordens rápidas de leme e máquina.",
+    "O bank cushion pode repelir a proa para o bordo oposto.",
+    "Podem ocorrer guinadas bruscas e erráticas.",
+    "A velocidade do navio tende a aumentar ao raspar o fundo."
+   ],
+   "correta": 4,
+   "comentario": "Ao raspar, a velocidade cai de forma súbita e apreciável.",
+   "fonte": "Nayak, Marine Pilotage, itens a e b, PDF 81–83"
+  },
+  {
+   "id": "nar022-07",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Navio de grande calado toca a proa num raso na margem azul; o navegante aumenta a máquina e carrega o leme todo para o bordo oposto. O risco descrito é:",
+   "afirmativas": [],
+   "opcoes": [
+    "a popa ir à margem e todo o bordo encalhar.",
+    "o navio guinar para o centro e parar no eixo.",
+    "o navio ganhar seguimento a ré no canal.",
+    "a proa mergulhar e a popa sair da água.",
+    "a popa ser repelida, sem outra consequência."
+   ],
+   "correta": 0,
+   "comentario": "Com a proa já no fundo, a popa é levada contra a parede do canal.",
+   "fonte": "Nayak, Marine Pilotage, item b, PDF 83"
+  },
+  {
+   "id": "nar022-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a condição de tempo ao procedimento, para COG paralelo ao eixo, e assinale a sequência correta.\n(1) Efeito desprezível\n(2) Tempo por bombordo\n(3) Tempo por boreste\n\n( ) Passadiço a boreste do eixo; proa menor que a direção do canal.\n( ) Passadiço a bombordo do eixo; proa maior que a direção do canal.\n( ) Passadiço no eixo; proa igual à direção do canal.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "2 – 3 – 1",
+    "2 – 1 – 3",
+    "3 – 1 – 2",
+    "1 – 2 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Efeito desprezível: passadiço no eixo; proa igual à direção do canal. Tempo por bombordo: passadiço a boreste do eixo; proa menor que a direção do canal. Tempo por boreste: passadiço a bombordo do eixo; proa maior que a direção do canal.",
+   "fonte": "Nayak, Marine Pilotage, Position w.r.t. centreline, PDF 83–84"
+  },
+  {
+   "id": "nar022-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O Dash (correção efetiva em graus) é, segundo o autor:",
+   "afirmativas": [],
+   "opcoes": [
+    "a diferença entre a proa estabilizada e o COG correspondente.",
+    "o ângulo de leme necessário para manter o rumo.",
+    "a razão entre a velocidade do vento e a do navio.",
+    "o ângulo entre o eixo do canal e o alinhamento luminoso.",
+    "o erro de posição do GPS em relação ao ponto visual."
+   ],
+   "correta": 0,
+   "comentario": "Engloba set, abatimento e erro da giro.",
+   "fonte": "Nayak, Marine Pilotage, Course to steer, PDF 83"
+  },
+  {
+   "id": "nar022-10",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São fatores que o navegador precisa conhecer para decidir o rumo a governar no canal, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "o set efetivo (Dash) no momento.",
+    "o erro da giro contido no Dash.",
+    "o set tolerável máximo do navio.",
+    "a posição exata em relação ao eixo.",
+    "o calado aéreo do navio de projeto."
+   ],
+   "correta": 4,
+   "comentario": "São três: posição, Dash e set tolerável.",
+   "fonte": "Nayak, Marine Pilotage, Course to steer, PDF 83"
+  },
+  {
+   "id": "nar022-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "O navio estabilizou com proa de giro 266º e COG 270º. Mantidas as condições, para obter COG 300º no trecho seguinte, a proa a governar é aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "292º.",
+    "308º.",
+    "300º.",
+    "304º.",
+    "296º."
+   ],
+   "correta": 4,
+   "comentario": "Dash = proa − COG = −4º; 300º − 4º = 296º.",
+   "fonte": "Nayak, Marine Pilotage, Course to steer, PDF 83"
+  },
+  {
+   "id": "nar022-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o autor, o valor que o prático efetivamente usa no canal é o Dash, e não o erro da giro ou o set isolados, porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "o ECDIS já aplica as duas correções ao timoneiro.",
+    "ao embarcar, não conhece com segurança nenhum dos dois.",
+    "o comandante calcula o set exato a cada instante.",
+    "o set não varia com a velocidade nem com o rumo.",
+    "o erro da giro é sempre nulo em navios modernos."
+   ],
+   "correta": 1,
+   "comentario": "A informação de erro da giro muitas vezes vem errada.",
+   "fonte": "Nayak, Marine Pilotage, Effective set, PDF 90"
+  },
+  {
+   "id": "nar022-13",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Constam das fontes de estimativa de posição no canal, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "o radar com indexação paralela.",
+    "as linhas de boias laterais.",
+    "as luzes de setores (sector lights).",
+    "a observação de astros com sextante.",
+    "as luzes de alinhamento (leading lights)."
+   ],
+   "correta": 3,
+   "comentario": "A lista inclui ainda ECDIS/GPS, boias virtuais e rebocadores como último recurso.",
+   "fonte": "Nayak, Marine Pilotage, Sources of position, PDF 84"
+  },
+  {
+   "id": "nar022-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Olhando o alinhamento do canal, o prático vê a luz inferior à direita da superior. Isso indica que o navio está:",
+   "afirmativas": [],
+   "opcoes": [
+    "a boreste do eixo do canal.",
+    "no eixo, mas com erro da giro.",
+    "exatamente no eixo do canal.",
+    "com a proa a boreste, só isso.",
+    "a bombordo do eixo do canal."
+   ],
+   "correta": 4,
+   "comentario": "A posição não se confunde com a proa do navio.",
+   "fonte": "Nayak, Marine Pilotage, Leading light, PDF 85"
+  },
+  {
+   "id": "nar022-15",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre as luzes de alinhamento.",
+   "afirmativas": [],
+   "opcoes": [
+    "O ângulo entre as luzes é medido com exatidão pelo navegador.",
+    "Para um mesmo afastamento, o ângulo cresce ao chegar ao fim interno.",
+    "Quando alinhadas, fornecem uma linha de posição precisa.",
+    "A proa do navio não indica de que lado do eixo ele está.",
+    "Ficam inutilizáveis em visibilidade restrita."
+   ],
+   "correta": 0,
+   "comentario": "O ângulo é apenas estimado, melhorando com a experiência.",
+   "fonte": "Nayak, Marine Pilotage, Leading light, PDF 85–87"
+  },
+  {
+   "id": "nar022-16",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Pela relação X = (distância às luzes) × A / 57,3, um desvio angular de 1º a 3.000 m das luzes corresponde a um afastamento do eixo de cerca de:",
+   "afirmativas": [],
+   "opcoes": [
+    "17 m.",
+    "52 m.",
+    "30 m.",
+    "105 m.",
+    "171 m."
+   ],
+   "correta": 1,
+   "comentario": "3.000 × 1 / 57,3 ≈ 52 m.",
+   "fonte": "Nayak, Marine Pilotage, Leading light, PDF 86–87"
+  },
+  {
+   "id": "nar022-17",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Em bom tempo, a linha de boias encarnadas parece mais oblíqua e a verde menos oblíqua que o normal. O navio está:",
+   "afirmativas": [],
+   "opcoes": [
+    "aproado às boias verdes, no eixo.",
+    "no eixo do canal.",
+    "a boreste do eixo.",
+    "a bombordo do eixo.",
+    "sobre a margem das encarnadas."
+   ],
+   "correta": 2,
+   "comentario": "Cenário 1: navio a boreste, série encarnada mais oblíqua.",
+   "fonte": "Nayak, Marine Pilotage, Hand marks line, PDF 87"
+  },
+  {
+   "id": "nar022-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Para indexação paralela no canal, o autor considera boas as escalas radar de:",
+   "afirmativas": [],
+   "opcoes": [
+    "6 ou 12 milhas.",
+    "3 ou 6 milhas.",
+    "12 ou 24 milhas.",
+    "24 milhas, sempre.",
+    "0,75 ou 1,5 milha."
+   ],
+   "correta": 4,
+   "comentario": "Deve ser possível discernir mudanças da ordem de 10 m.",
+   "fonte": "Nayak, Marine Pilotage, RADAR & PI, PDF 89"
+  },
+  {
+   "id": "nar022-19",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Ao fazer parallel indexing com boias, deve-se lembrar que a posição delas pode ter erro de ________, conforme o tempo; por isso, são preferíveis objetos ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 a 4 m; fixos",
+    "100 a 200 m; fixos",
+    "30 a 40 m; flutuantes",
+    "30 a 40 m; fixos",
+    "10 m; virtuais"
+   ],
+   "correta": 3,
+   "comentario": "Quebra-mares e plataformas fixas.",
+   "fonte": "Nayak, Marine Pilotage, RADAR & PI, PDF 89"
+  },
+  {
+   "id": "nar022-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em uma luz de setores, a linha de posição é fornecida:",
+   "afirmativas": [],
+   "opcoes": [
+    "no ponto em que a luz muda de cor.",
+    "pela altura da luz acima do horizonte.",
+    "pelo alcance geográfico do farol.",
+    "pela intensidade luminosa observada.",
+    "pelo ritmo de lampejos da luz."
+   ],
+   "correta": 0,
+   "comentario": "Também inutilizável em visibilidade restrita.",
+   "fonte": "Nayak, Marine Pilotage, Sector light, PDF 89"
+  },
+  {
+   "id": "nar022-21",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre ECDIS e GPS no canal, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Há um erro de localização, de poucos metros, que varia com o lugar e o tempo.",
+    "Esse erro deve ser determinado em bom tempo por posições visuais.",
+    "O autor os recomenda como método principal, dispensando os visuais.",
+    "São úteis nos \"dual extremes\": tempo extremo e baixa visibilidade."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I é verdadeira."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: location error. II – verdadeira: pelas autoridades e práticos. III – falsa: são método de reserva. IV – verdadeira: única fonte disponível nesses casos.",
+   "fonte": "Nayak, Marine Pilotage, ECDIS & GPS, PDF 89–90"
+  },
+  {
+   "id": "nar022-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Para determinar o erro da giro pelo alinhamento do canal (método 1), compara-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "a marcação radar de uma boia com a proa magnética.",
+    "a proa magnética com a proa de giro no cais.",
+    "a proa de giro com a marcação do alinhamento.",
+    "a marcação do alinhamento com o rumo da corrente.",
+    "o COG do GPS com a proa de giro em qualquer posição."
+   ],
+   "correta": 2,
+   "comentario": "Erro = diferença entre a proa de giro e a marcação do alinhamento.",
+   "fonte": "Nayak, Marine Pilotage, Gyro error, Method 1, PDF 91"
+  },
+  {
+   "id": "nar022-23",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "No eixo do canal e aproado nas luzes de alinhamento, cuja marcação verdadeira é 042º, a giro indica 044º. O erro da giro é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "0º.",
+    "86º.",
+    "4º.",
+    "2º.",
+    "1º."
+   ],
+   "correta": 3,
+   "comentario": "Diferença entre 044º e 042º.",
+   "fonte": "Nayak, Marine Pilotage, Method 1, PDF 91"
+  },
+  {
+   "id": "nar022-24",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Sem objeto fixo notável à vista, o método 3 para o erro da giro usa:",
+   "afirmativas": [],
+   "opcoes": [
+    "a diferença entre o odômetro Doppler e o GPS.",
+    "a declinação magnética impressa na carta náutica.",
+    "o azimute do Sol, calculado com o almanaque náutico.",
+    "a lancha da praticagem, com marcações radar e de giro.",
+    "o ângulo horizontal entre duas boias do canal."
+   ],
+   "correta": 3,
+   "comentario": "A lancha faz momentaneamente o papel do objeto em terra, quase pela proa.",
+   "fonte": "Nayak, Marine Pilotage, Method 3, PDF 92"
+  },
+  {
+   "id": "nar022-25",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Ao medir marcações radar e de giro de um objeto para achar o erro, convém escolhê-lo:",
+   "afirmativas": [],
+   "opcoes": [
+    "quase pela proa, para a marcação variar pouco.",
+    "o mais próximo possível do través de boreste.",
+    "pela popa, longe do alcance do radar.",
+    "pelo través, para a marcação variar rapidamente.",
+    "em movimento, cruzando a proa em ângulo reto."
+   ],
+   "correta": 0,
+   "comentario": "Mudança apreciável de marcação durante a medição prejudica o resultado.",
+   "fonte": "Nayak, Marine Pilotage, Method 2, PDF 92"
+  },
+  {
+   "id": "nar022-26",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "No fenômeno \"bow kissing the buoys\", a proa passa muito perto das boias:",
+   "afirmativas": [],
+   "opcoes": [
+    "de sotavento, pelo canal aparente deslocado e pela proa aberta.",
+    "de ambos os bordos, porque o canal aparente se estreita.",
+    "de barlavento, pelo canal aparente deslocado e pela proa aberta.",
+    "de barlavento, apenas porque as âncoras das boias se arrastam.",
+    "de sotavento, porque o navio governa proa a sotavento."
+   ],
+   "correta": 2,
+   "comentario": "As boias de barlavento deslocam-se para dentro do canal e o navio aproa para barlavento.",
+   "fonte": "Nayak, Marine Pilotage, Bow kissing the buoys, PDF 94–95"
+  },
+  {
+   "id": "nar022-27",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Assustado ao ver a proa quase tocar as boias de barlavento, o navegante guina para sotavento. A consequência provável é:",
+   "afirmativas": [],
+   "opcoes": [
+    "mais deriva e popa junto à margem de sotavento.",
+    "nenhuma, pois as boias indicam o canal dragado real.",
+    "retorno imediato do navio ao eixo, com margens iguais.",
+    "redução da deriva, com a popa afastada das margens.",
+    "proa tocando a margem de barlavento logo em seguida."
+   ],
+   "correta": 0,
+   "comentario": "O canal dragado não se moveu; só as boias.",
+   "fonte": "Nayak, Marine Pilotage, Bow kissing the buoys, PDF 95"
+  },
+  {
+   "id": "nar022-28",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Sobre o \"bow kissing the buoys\", são fatores que o acentuam ou explicam, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "o porte grande do navio em condição leve.",
+    "o navio estar carregado e com pequena área vélica.",
+    "a zona cega à vante, que torna a cena mais assustadora.",
+    "o deslocamento das boias em 20 a 30 m pelo tempo.",
+    "o canal estreito, da ordem de 100 m de largura."
+   ],
+   "correta": 1,
+   "comentario": "É mais pronunciado em navios grandes em condição leve.",
+   "fonte": "Nayak, Marine Pilotage, Bow kissing the buoys, PDF 94–95"
+  },
+  {
+   "id": "nar022-29",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O set se aproxima do máximo tolerável do canal. O navegante deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "parar a máquina e deixar o navio derivar até o eixo.",
+    "reduzir o set com mais velocidade ou auxílio externo.",
+    "reduzir a velocidade ao mínimo de governo.",
+    "manter tudo e confiar apenas no ECDIS.",
+    "posicionar a proa sobre a margem azul de sotavento."
+   ],
+   "correta": 1,
+   "comentario": "Evita efeitos de águas rasas e encalhe dentro do canal.",
+   "fonte": "Nayak, Marine Pilotage, Tolerable set, PDF 94"
+  },
+  {
+   "id": "nar022-30",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre os procedimentos de passadiço recomendados.",
+   "afirmativas": [],
+   "opcoes": [
+    "Havendo deriva excessiva, chamam-se rebocadores com antecedência.",
+    "As ordens exigem comunicação em circuito fechado.",
+    "O método eletrônico é o principal, e o visual apenas o confirma.",
+    "O prático deve verificar cedo o erro da agulha de governo.",
+    "A posição deve ser confirmada por pelo menos dois meios, se possível."
+   ],
+   "correta": 2,
+   "comentario": "Os meios eletrônicos são reserva das verificações visuais.",
+   "fonte": "Nayak, Marine Pilotage, Bridge procedures, PDF 95–96"
+  }
+ ]
+}

@@ -1,0 +1,428 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-01.1",
+ "titulo": "SOLAS Cap. V, Regras 1 a 18: aplicação, avisos, meteorologia, gelo, SAR, hidrografia, roteamento, VTS, tripulação e passadiço",
+ "fonte_geral": "SOLAS Consolidada 2020, Cap. V, Regras 1–18 (PDF 213–223)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar011-01",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "O Capítulo V da SOLAS aplica-se a todos os navios em todas as viagens, salvo disposição expressa. Ficam fora dessa regra geral os abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "navios de guerra de um Governo Contratante.",
+    "navios de Governo em serviço não comercial.",
+    "auxiliares navais de um Governo Contratante.",
+    "navios de carga abaixo de 500 AB em viagem internacional.",
+    "navios que navegam só nos Grandes Lagos da América do Norte."
+   ],
+   "correta": 3,
+   "comentario": "As exceções são navios de guerra/governo não comerciais e os dos Grandes Lagos.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 1.1, PDF 213"
+  },
+  {
+   "id": "nar011-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto aos navios que operam exclusivamente em águas para dentro das linhas de base, a aplicação do Capítulo V:",
+   "afirmativas": [],
+   "opcoes": [
+    "é automaticamente afastada por completo.",
+    "é definida pela Organização a cada ano.",
+    "é decidida, em sua extensão, pela Administração.",
+    "é integralmente obrigatória, sem exceções.",
+    "depende de decisão do comandante."
+   ],
+   "correta": 2,
+   "comentario": "Regra 1.2.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 1.2, PDF 213"
+  },
+  {
+   "id": "nar011-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Pela Regra 1.4, a Administração determina até que ponto as Regras 15 a 28 não se aplicam. Associe.\n(1) Navios abaixo de 150 AB\n(2) Navios abaixo de 500 AB\n(3) Embarcações de pesca\n\n( ) Empregados em qualquer viagem.\n( ) Independentemente de arqueação, como categoria própria.\n( ) Quando não empregados em viagens internacionais.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "2 – 3 – 1"
+   ],
+   "correta": 1,
+   "comentario": "Três categorias da Regra 1.4.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 1.4, PDF 213"
+  },
+  {
+   "id": "nar011-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Para o Capítulo V, \"length of a ship\" (comprimento do navio) significa:",
+   "afirmativas": [],
+   "opcoes": [
+    "o comprimento na linha d'água.",
+    "o comprimento de roda a roda.",
+    "o comprimento total.",
+    "o comprimento de arqueação.",
+    "o comprimento entre perpendiculares."
+   ],
+   "correta": 2,
+   "comentario": "Regra 2.4: length overall.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 2, PDF 214"
+  },
+  {
+   "id": "nar011-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo a Regra 3.1, podem receber isenções gerais de várias exigências os navios:",
+   "afirmativas": [],
+   "opcoes": [
+    "com mais de um eixo propulsor.",
+    "de passageiros em viagem curta.",
+    "construídos antes de 2002.",
+    "petroleiros em lastro.",
+    "sem meios mecânicos de propulsão."
+   ],
+   "correta": 4,
+   "comentario": "Isenções parciais individuais seguem a Regra 3.2.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 3, PDF 214"
+  },
+  {
+   "id": "nar011-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Pela Regra 4, ao receber informação de qualquer fonte confiável sobre perigos, cada Governo Contratante deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "publicá-la no próximo folheto mensal de avisos aos navegantes.",
+    "encaminhá-la apenas à Organização para análise prévia.",
+    "divulgá-la somente aos navios de sua própria bandeira.",
+    "confirmá-la por levantamento hidrográfico antes de divulgar.",
+    "dá-la prontamente a conhecer aos interessados e a outros Governos."
+   ],
+   "correta": 4,
+   "comentario": "Navigational warnings.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 4, PDF 215"
+  },
+  {
+   "id": "nar011-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "As informações meteorológicas para a navegação devem ser emitidas pelo menos ________ por dia; os comandantes são encorajados a informar ventos de ________ ou mais.",
+   "afirmativas": [],
+   "opcoes": [
+    "uma vez; 64 nós",
+    "duas vezes; 50 nós",
+    "quatro vezes; 50 nós",
+    "duas vezes; 34 nós",
+    "três vezes; 40 nós"
+   ],
+   "correta": 1,
+   "comentario": "50 nós corresponde à força 10 Beaufort.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 5.2, PDF 215"
+  },
+  {
+   "id": "nar011-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Os navios selecionados para observações meteorológicas devem fazê-las nos horários sinóticos principais, isto é, quando possível, pelo menos:",
+   "afirmativas": [],
+   "opcoes": [
+    "quatro vezes ao dia.",
+    "de hora em hora.",
+    "uma vez ao dia.",
+    "duas vezes ao dia.",
+    "a cada quarto de serviço."
+   ],
+   "correta": 0,
+   "comentario": "A transmissão é gratuita para o navio.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 5.2.4, PDF 215"
+  },
+  {
+   "id": "nar011-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A estação de gelo (ice season) em que a Patrulha do Gelo vigia a região dos icebergs vai de:",
+   "afirmativas": [],
+   "opcoes": [
+    "1º de dezembro a 15 de abril.",
+    "15 de fevereiro a 1º de setembro.",
+    "15 de março a 1º de agosto.",
+    "15 de fevereiro a 1º de julho.",
+    "1º de janeiro a 30 de junho."
+   ],
+   "correta": 3,
+   "comentario": "Navios que cruzam a região na estação devem usar os serviços.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 6, PDF 216"
+  },
+  {
+   "id": "nar011-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "A administração geral do serviço de Patrulha do Gelo do Atlântico Norte cabe ao Governo:",
+   "afirmativas": [],
+   "opcoes": [
+    "da Dinamarca.",
+    "da Noruega.",
+    "do Canadá.",
+    "do Reino Unido.",
+    "dos Estados Unidos."
+   ],
+   "correta": 4,
+   "comentario": "Regra 6.4.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 6.4, PDF 216"
+  },
+  {
+   "id": "nar011-11",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Pela Regra 7, o plano de cooperação com os serviços de busca e salvamento em emergências é exigido a bordo de:",
+   "afirmativas": [],
+   "opcoes": [
+    "navios de passageiros sujeitos ao Capítulo I.",
+    "navios de carga de 500 AB ou mais.",
+    "embarcações de pesca oceânica.",
+    "todos os petroleiros em viagem internacional.",
+    "todos os navios, sem exceção."
+   ],
+   "correta": 0,
+   "comentario": "Elaborado entre navio, companhia e serviços SAR, com exercícios periódicos.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 7.3, PDF 216"
+  },
+  {
+   "id": "nar011-12",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São serviços hidrográficos que os Governos se comprometem a realizar pela Regra 9, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "publicar cartas, roteiros e listas de faróis.",
+    "realizar levantamentos hidrográficos.",
+    "promulgar avisos aos navegantes.",
+    "prover escolta de rebocadores nos canais.",
+    "manter arranjos de gestão de dados."
+   ],
+   "correta": 3,
+   "comentario": "Rebocadores não são serviço hidrográfico.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 9, PDF 217"
+  },
+  {
+   "id": "nar011-13",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre os sistemas de roteamento de navios (Regra 10), analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A IMO é o único organismo internacional reconhecido para estabelecer diretrizes.",
+    "A iniciativa para estabelecer um sistema é da Organização.",
+    "Navio que não usar sistema obrigatório, por razões imperiosas, deve registrá-las no diário.",
+    "Os sistemas podem ser obrigatórios para certas categorias de navios ou cargas."
+   ],
+   "opcoes": [
+    "Apenas I e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas IV é verdadeira."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: Regra 10.2. II – falsa: é do Governo ou Governos interessados. III – verdadeira: Regra 10.7. IV – verdadeira: Regra 10.1.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 10, PDF 217"
+  },
+  {
+   "id": "nar011-14",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre os sistemas de informação de navios (ship reporting, Regra 11).",
+   "afirmativas": [],
+   "opcoes": [
+    "A participação é cobrada dos navios por transmissão.",
+    "A iniciativa de criação é do Governo interessado.",
+    "Os sistemas adotados devem poder interagir e assistir os navios.",
+    "O comandante deve cumprir os requisitos do sistema adotado.",
+    "A regra não trata dos sistemas criados para busca e salvamento."
+   ],
+   "correta": 0,
+   "comentario": "A participação é gratuita (Regra 11.10).",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 11, PDF 218"
+  },
+  {
+   "id": "nar011-15",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Pela Regra 12, o uso de um VTS só pode ser tornado obrigatório em áreas marítimas situadas:",
+   "afirmativas": [],
+   "opcoes": [
+    "nos estreitos usados para navegação internacional.",
+    "sobre a plataforma continental do Estado.",
+    "na zona contígua ao mar territorial.",
+    "no mar territorial de um Estado costeiro.",
+    "na zona econômica exclusiva do Estado costeiro."
+   ],
+   "correta": 3,
+   "comentario": "Os Governos instalam VTS onde o tráfego ou o risco justificarem.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 12.3, PDF 220"
+  },
+  {
+   "id": "nar011-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Os auxílios à navegação (Regra 13) devem ser providos conforme:",
+   "afirmativas": [],
+   "opcoes": [
+    "o volume de tráfego e o grau de risco.",
+    "a arqueação dos navios que usam a área.",
+    "o número de práticos da zona de praticagem.",
+    "a profundidade mínima de cada canal.",
+    "a receita portuária arrecadada na região."
+   ],
+   "correta": 0,
+   "comentario": "Levando em conta recomendações internacionais (IALA).",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 13, PDF 221"
+  },
+  {
+   "id": "nar011-17",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre lotação e idioma de trabalho (Regra 14).",
+   "afirmativas": [],
+   "opcoes": [
+    "O inglês é usado no passadiço nas comunicações de segurança navio-terra.",
+    "O idioma de trabalho é registrado no diário de bordo.",
+    "O idioma de trabalho deve ser sempre o inglês, em todos os navios.",
+    "A companhia ou o comandante, conforme o caso, o determina.",
+    "A Administração emite o documento de lotação mínima de segurança."
+   ],
+   "correta": 2,
+   "comentario": "O idioma de trabalho é o escolhido para o navio; o inglês é exigido nas comunicações de segurança citadas na regra 14.4.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 14, PDF 221"
+  },
+  {
+   "id": "nar011-18",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um prático e a equipe de passadiço de um navio sujeito ao Capítulo I falam todos a mesma língua, que não é o inglês. Nas comunicações a bordo entre eles:",
+   "afirmativas": [],
+   "opcoes": [
+    "só podem usar frases do SMCP.",
+    "são obrigados a usar o inglês.",
+    "devem usar o idioma da bandeira.",
+    "devem usar intérprete registrado.",
+    "podem usar essa língua comum."
+   ],
+   "correta": 4,
+   "comentario": "Exceção expressa da Regra 14.4.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 14.4, PDF 221"
+  },
+  {
+   "id": "nar011-19",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "São objetivos da Regra 15 (projeto do passadiço e procedimentos), EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "evitar distrações que causem fadiga à equipe e ao prático.",
+    "promover o gerenciamento eficaz de recursos do passadiço.",
+    "reduzir a lotação mínima do quarto de navegação.",
+    "minimizar o risco de erro humano e detectá-lo a tempo.",
+    "indicar o estado operacional das funções automatizadas."
+   ],
+   "correta": 2,
+   "comentario": "Reduzir lotação não é objetivo da regra.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 15, PDF 221–222"
+  },
+  {
+   "id": "nar011-20",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um equipamento exigido pelo Capítulo V falha em porto sem facilidades de reparo. O defeito:",
+   "afirmativas": [],
+   "opcoes": [
+    "autoriza a viagem sem qualquer providência do comandante.",
+    "só é tolerado em navios de menos de 500 AB.",
+    "não torna o navio inavegável, havendo arranjos até o reparo.",
+    "torna o navio inavegável até a substituição do equipamento.",
+    "exige retenção do navio pela autoridade do porto."
+   ],
+   "correta": 2,
+   "comentario": "O comandante deve considerar a falha no planejamento da viagem.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 16.2, PDF 222"
+  },
+  {
+   "id": "nar011-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Pela Regra 17, equipamentos elétricos portáteis no passadiço:",
+   "afirmativas": [],
+   "opcoes": [
+    "são liberados desde que tenham bateria própria.",
+    "não se operam se puderem afetar a navegação.",
+    "dispensam qualquer cuidado se forem certificados.",
+    "só podem ser usados fora de áreas de praticagem.",
+    "são proibidos no passadiço em qualquer situação."
+   ],
+   "correta": 1,
+   "comentario": "Compatibilidade eletromagnética.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 17.3, PDF 222"
+  },
+  {
+   "id": "nar011-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O teste de desempenho do VDR, incluindo todos os sensores, e o teste do AIS são:",
+   "afirmativas": [],
+   "opcoes": [
+    "anuais.",
+    "quinquenais.",
+    "trimestrais.",
+    "bienais.",
+    "semestrais."
+   ],
+   "correta": 0,
+   "comentario": "Regra 18.8 e 18.9; cópia do certificado/relatório fica a bordo.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 18, PDF 224"
+  },
+  {
+   "id": "nar011-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Para um ECDIS atender à exigência de dotação de cartas, ele deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "ser acompanhado de cartas de papel de todo o mundo.",
+    "atender aos padrões vigentes quando instalado.",
+    "dispensar qualquer arranjo de reserva a bordo.",
+    "ser aprovado pelo prático na primeira escala.",
+    "ter sido instalado depois de 1º de julho de 2012."
+   ],
+   "correta": 1,
+   "comentario": "Para instalados antes de 1999, os padrões adotados em novembro de 1995.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 18.4, PDF 224"
+  }
+ ]
+}

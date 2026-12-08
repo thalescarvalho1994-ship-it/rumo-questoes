@@ -1,0 +1,425 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-04.1",
+ "titulo": "Agulha magnética: componentes, declinação, desvio e compensação",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 3 (itens 3.1 e 3.2) e Apêndice",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar041-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada componente ou agulha à descrição e assinale a sequência correta.\n(1) Agulha de Governo\n(2) Agulha Padrão\n(3) Bitácula\n(4) Linha de fé\n\n( ) Instalada no Tijupá, mais livre de influências magnéticas.\n( ) Pedestal onde a cuba é montada em suspensão cardan.\n( ) Instalada no Passadiço.\n( ) Referência para rumos, alinhada com o eixo proa–popa.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 4 – 1 – 2",
+    "2 – 3 – 1 – 4",
+    "3 – 1 – 2 – 4",
+    "2 – 1 – 3 – 4",
+    "2 – 1 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Agulha de Governo: instalada no Passadiço. Agulha Padrão: instalada no Tijupá, mais livre de influências magnéticas. Bitácula: pedestal onde a cuba é montada em suspensão cardan. Linha de fé: referência para rumos, alinhada com o eixo proa–popa.",
+   "fonte": "Miguens v.1, item 3.2.1, PDF 74–75"
+  },
+  {
+   "id": "nar041-02",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "facil",
+   "enunciado": "São vantagens da agulha magnética em relação à giroscópica, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "operar independentemente de fonte de energia elétrica.",
+    "ser robusta, não sofrendo avarias com facilidade.",
+    "exigir pouca ou quase nenhuma manutenção.",
+    "transmitir facilmente os sinais a outros sistemas.",
+    "ter custo relativamente baixo."
+   ],
+   "correta": 3,
+   "comentario": "A dificuldade de transmitir os sinais é LIMITAÇÃO da agulha magnética convencional (superada pelas bússolas de fluxo).",
+   "fonte": "Miguens v.1, item 3.2.2, PDF 76"
+  },
+  {
+   "id": "nar041-03",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o magnetismo terrestre, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A componente horizontal (H) é nula nos polos magnéticos e máxima no equador magnético.",
+    "A componente vertical (Z) é nula no equador magnético e máxima nos polos magnéticos.",
+    "É a componente vertical (Z) a responsável pela orientação da agulha magnética.",
+    "O desempenho da agulha magnética fica prejudicado em latitudes maiores que 60º."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: item 3.2.3a. II – verdadeira: item 3.2.3a. III – falsa: é a componente horizontal (H). IV – verdadeira: item 3.2.3a.",
+   "fonte": "Miguens v.1, item 3.2.3a, PDF 77"
+  },
+  {
+   "id": "nar041-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Declinação magnética de um lugar é o ângulo entre:",
+   "afirmativas": [],
+   "opcoes": [
+    "o norte magnético e o norte da agulha.",
+    "o norte da agulha e a proa do navio.",
+    "o norte verdadeiro e o norte da agulha giroscópica.",
+    "o norte magnético e a proa do navio.",
+    "o norte verdadeiro e o norte magnético."
+   ],
+   "correta": 4,
+   "comentario": "Norte magnético x norte da agulha = desvio da agulha.",
+   "fonte": "Miguens v.1, item 3.2.3b, PDF 78"
+  },
+  {
+   "id": "nar041-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a declinação magnética.",
+   "afirmativas": [],
+   "opcoes": [
+    "Varia com o tempo, porque os polos magnéticos mudam de posição.",
+    "Varia com a proa do navio e é obtida na tabela de desvios.",
+    "É informada na carta náutica juntamente com sua variação anual.",
+    "Recebe a designação E ou W conforme o lado do meridiano verdadeiro.",
+    "Varia de local para local pelas irregularidades do campo magnético terrestre."
+   ],
+   "correta": 1,
+   "comentario": "Quem varia com a proa e vem da tabela é o DESVIO.",
+   "fonte": "Miguens v.1, item 3.2.3b, PDF 78 e 81"
+  },
+  {
+   "id": "nar041-06",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Nas cartas especiais, as linhas ________ unem pontos de mesma declinação magnética e as ________ unem pontos de declinação nula.",
+   "afirmativas": [],
+   "opcoes": [
+    "isogônicas; isoclínicas",
+    "isogônicas; agônicas",
+    "isoclínicas; agônicas",
+    "agônicas; isogônicas",
+    "isogônicas; isóbatas"
+   ],
+   "correta": 1,
+   "comentario": "Item 3.2.3b.",
+   "fonte": "Miguens v.1, item 3.2.3b, PDF 79"
+  },
+  {
+   "id": "nar041-07",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Magnetismo permanente\n(2) Magnetismo induzido\n(3) Compensação\n(4) Desvio da agulha\n\n( ) Adquirido nos ferros duros durante a construção e de evolução muito lenta.\n( ) Ângulo entre o norte magnético e o norte da agulha.\n( ) Colocação de corretores que criam campos opostos aos dos ferros do navio.\n( ) Dos ferros doces; temporário, varia com o rumo e o lugar.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 2 – 1",
+    "3 – 1 – 2 – 4",
+    "1 – 4 – 3 – 2",
+    "2 – 4 – 1 – 3",
+    "4 – 2 – 1 – 3"
+   ],
+   "correta": 2,
+   "comentario": "Magnetismo permanente: adquirido nos ferros duros durante a construção e de evolução muito lenta. Magnetismo induzido: dos ferros doces; temporário, varia com o rumo e o lugar. Compensação: colocação de corretores que criam campos opostos aos dos ferros do navio. Desvio da agulha: ângulo entre o norte magnético e o norte da agulha.",
+   "fonte": "Miguens v.1, item 3.2.4b, PDF 80"
+  },
+  {
+   "id": "nar041-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As duas condições que uma boa agulha magnética deve satisfazer, e o tipo que melhor as consegue, são:",
+   "afirmativas": [],
+   "opcoes": [
+    "sensibilidade e estabilidade; as agulhas líquidas.",
+    "sensibilidade e estabilidade; as agulhas secas.",
+    "estabilidade e robustez; as agulhas esféricas secas.",
+    "precisão e rapidez; as agulhas secas.",
+    "rigidez e precessão; as agulhas líquidas."
+   ],
+   "correta": 0,
+   "comentario": "As secas são muito sensíveis, mas pouco estáveis.",
+   "fonte": "Miguens v.1, item 3.2.4a, PDF 79"
+  },
+  {
+   "id": "nar041-09",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre o desvio da agulha magnética, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O desvio varia com a proa do navio.",
+    "(   ) Após a compensação, os desvios remanescentes são chamados desvios residuais.",
+    "(   ) Por norma, a agulha deve ser compensada sempre que os desvios excederem 5º.",
+    "(   ) O Certificado de Compensação (DHN-0108) é documento obrigatório a bordo."
+   ],
+   "opcoes": [
+    "F – V – F – V",
+    "F – F – F – V",
+    "V – V – F – F",
+    "V – V – F – V",
+    "V – F – V – V"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: item 3.2.4b. 2ª V: item 3.2.4d. 3ª F: o limite é 3º. 4ª V: item 3.2.4e.",
+   "fonte": "Miguens v.1, item 3.2.4, PDF 81–82"
+  },
+  {
+   "id": "nar041-10",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Podem alterar os desvios da agulha magnética, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a mudança da declinação magnética indicada na carta.",
+    "choques violentos, como abalroamento ou encalhe.",
+    "a proximidade de outros navios.",
+    "trovoadas e queda de faísca.",
+    "o aumento de temperatura dos ferros, especialmente da chaminé."
+   ],
+   "correta": 0,
+   "comentario": "A declinação é propriedade do lugar; não altera o desvio causado pelo navio.",
+   "fonte": "Miguens v.1, item 3.2.4c, PDF 82"
+  },
+  {
+   "id": "nar041-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A operação de determinação dos desvios da agulha magnética denomina-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "aferição da bitácula.",
+    "compensação da agulha.",
+    "redução do triângulo.",
+    "regulamento da agulha.",
+    "calibragem da agulha."
+   ],
+   "correta": 3,
+   "comentario": "Compensar é reduzir os desvios; regular é conhecê-los.",
+   "fonte": "Miguens v.1, item 3.2.4f, PDF 83"
+  },
+  {
+   "id": "nar041-12",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre os cuidados na determinação dos desvios, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O navio deve permanecer 3 a 4 minutos em cada proa antes da observação.",
+    "As guinadas devem ser feitas vagarosamente, com pouco ângulo de leme.",
+    "Havendo degaussing, devem ser preparadas duas tabelas: com o circuito ligado e desligado.",
+    "Nas tabelas de desvios, os valores são registrados com precisão de décimo de grau."
+   ],
+   "opcoes": [
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas III é verdadeira."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: item 3.2.4f. II – verdadeira: item 3.2.4f. III – verdadeira: item 3.2.4f. IV – falsa: determinam-se com 0,5º e registram-se em grau inteiro.",
+   "fonte": "Miguens v.1, item 3.2.4f, PDF 83"
+  },
+  {
+   "id": "nar041-13",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Para determinar desvios pela marcação de um ponto distante, com o navio girando sobre o ferro, a distância mínima navio–objeto recomendada é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "6 milhas.",
+    "500 metros.",
+    "3 milhas.",
+    "10 milhas.",
+    "1 milha."
+   ],
+   "correta": 0,
+   "comentario": "Com 6 M, um giro de cerca de 100 m de raio faz a marcação variar menos de 0,5º. (500 m é a distância mínima de outros navios na compensação.)",
+   "fonte": "Miguens v.1, item 3.2.4i, PDF 85 e 115"
+  },
+  {
+   "id": "nar041-14",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São métodos citados para determinação dos desvios da agulha magnética, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "comparação com a agulha giroscópica.",
+    "marcação de um ponto distante.",
+    "alinhamentos representados na carta.",
+    "redução do triângulo de três marcações.",
+    "azimutes de astros."
+   ],
+   "correta": 3,
+   "comentario": "A redução do triângulo é método para o desvio da GIRO.",
+   "fonte": "Miguens v.1, itens 3.2.4f e 3.3.6d, PDF 83 e 110–111"
+  },
+  {
+   "id": "nar041-15",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio vai determinar, por comparação com a giro, os desvios de sua agulha de governo. Antes de iniciar, é indispensável:",
+   "afirmativas": [],
+   "opcoes": [
+    "desligar todos os circuitos elétricos do passadiço durante o giro.",
+    "verificar o desvio da giro e voltar a verificá-lo ao final.",
+    "retirar os corretores da bitácula para medir o magnetismo permanente.",
+    "fundear e aguardar 24 horas na mesma proa antes das observações.",
+    "zerar a declinação magnética no corretor de latitude da giroscópica."
+   ],
+   "correta": 1,
+   "comentario": "Item 3.2.4g. Os equipamentos devem estar nas condições normais de operação, e ficar muito tempo na mesma proa é desaconselhado.",
+   "fonte": "Miguens v.1, item 3.2.4g, PDF 83"
+  },
+  {
+   "id": "nar041-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "No passadiço, o oficial marca um farol com a agulha de governo. Para obter o desvio a aplicar nessa marcação, deve entrar na curva de desvios com:",
+   "afirmativas": [],
+   "opcoes": [
+    "a marcação verdadeira do farol.",
+    "o rumo do navio.",
+    "a declinação magnética do local.",
+    "a marcação relativa do farol.",
+    "a marcação observada."
+   ],
+   "correta": 1,
+   "comentario": "O desvio depende da proa, nunca da marcação; vale para todas as marcações enquanto o rumo não mudar.",
+   "fonte": "Miguens v.1, item 3.2.5b, PDF 89–90"
+  },
+  {
+   "id": "nar041-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo Miguens, em viagem os desvios das agulhas magnéticas são normalmente determinados:",
+   "afirmativas": [],
+   "opcoes": [
+    "apenas após reparos estruturais, e registrados na tabela fixada na bitácula.",
+    "uma vez por dia, ao meio-dia, e lançados na própria carta náutica em uso.",
+    "a cada quarto de serviço, por azimutes, e lançados no Certificado de Compensação.",
+    "a cada mudança de declinação superior a 1º, e lançados no Diário de Navegação.",
+    "de hora em hora, por comparação com a giro, e lançados no Livro das Agulhas Magnéticas."
+   ],
+   "correta": 4,
+   "comentario": "Item 3.2.6.",
+   "fonte": "Miguens v.1, item 3.2.6, PDF 92"
+  },
+  {
+   "id": "nar041-18",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre as bússolas de fluxo magnético (fluxgate), analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Usam sensor eletrônico estacionário em vez de rosa girante.",
+    "Têm precisão da ordem de 0,5º.",
+    "Seu sinal digital pode ser transmitido a outros equipamentos.",
+    "Apresentam o rumo verdadeiro, por buscarem o norte geográfico."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: item 3.2.8. II – verdadeira: item 3.2.8. III – verdadeira: item 3.2.8. IV – falsa: fornecem o rumo MAGNÉTICO.",
+   "fonte": "Miguens v.1, item 3.2.8, PDF 96–97"
+  },
+  {
+   "id": "nar041-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Com o taxímetro travado com a graduação 000º na linha de fé, estando o navio no Rag 250º, observa-se um objeto em 140º. A marcação da agulha é:",
+   "afirmativas": [],
+   "opcoes": [
+    "250º.",
+    "110º.",
+    "030º.",
+    "140º.",
+    "390º, que se mantém."
+   ],
+   "correta": 2,
+   "comentario": "Com 000º na linha de fé lê-se marcação relativa: Mag = Mr + Rag = 140 + 250 = 390 − 360 = 030º.",
+   "fonte": "Miguens v.1, item 3.2.9, PDF 98"
+  },
+  {
+   "id": "nar041-20",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Na compensação, associe cada corretor ao desvio que ele corrige e assinale a sequência correta.\n(1) Esferas de Barlow\n(2) Ímãs transversais e longitudinais\n(3) Ímãs verticais no balde\n\n( ) Desvio de banda.\n( ) Desvio quadrantal.\n( ) Desvio semicircular.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 1 – 3",
+    "3 – 1 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Apêndice, itens 5.1 a 5.3. A barra de Flinders é de ferro doce, fixada verticalmente.",
+   "fonte": "Miguens v.1, Apêndice, item 5, PDF 116–117"
+  },
+  {
+   "id": "nar041-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na compensação por comparação com a giro, ao aproar o navio ao Sul magnético (4ª proa), o desvio encontrado deve ser:",
+   "afirmativas": [],
+   "opcoes": [
+    "reduzido à metade, com os ímãs transversais.",
+    "anulado totalmente, com as esferas de Barlow.",
+    "reduzido à metade, com os ímãs longitudinais.",
+    "anulado totalmente, com os ímãs transversais.",
+    "reduzido à metade, com os ímãs verticais."
+   ],
+   "correta": 0,
+   "comentario": "Nas proas N e E anula-se; nas opostas (S e W) tira-se a metade. S usa transversais; W, longitudinais.",
+   "fonte": "Miguens v.1, Apêndice, item 5.2, PDF 116–117"
+  },
+  {
+   "id": "nar041-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Ao iniciar as rotações para compensar a agulha, o navio deve içar do Código Internacional de Sinais o sinal:",
+   "afirmativas": [],
+   "opcoes": [
+    "QO.",
+    "DV.",
+    "OQ.",
+    "UW.",
+    "OK."
+   ],
+   "correta": 2,
+   "comentario": "OQ: estou compensando as agulhas ou calibrando o radiogoniômetro; exibe também os sinais de manobra restrita.",
+   "fonte": "Miguens v.1, Apêndice, item 4.2d, PDF 115"
+  }
+ ]
+}

@@ -1,0 +1,527 @@
+{
+ "materia": "LEG",
+ "sessao": "LEG-03.2",
+ "titulo": "RLESTA (2ª metade): arts. 20 a 33, medidas administrativas e quadro de multas",
+ "fonte_geral": "Decreto 2.596/1998 (RLESTA), arts. 20 a 33 e Anexo II (PDF 5–7 e 10)",
+ "cor": "#FFD23F",
+ "questoes": [
+  {
+   "id": "leg032-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Sobre luzes e equipamentos de navegação, associe a infração à penalidade e assinale a sequência correta.\n(1) Sem as luzes de navegação\n(2) Operar luzes em desacordo com as normas\n(3) Falta de equipamento de navegação exigido\n(4) Equipamento de navegação defeituoso\n\n( ) Multa do grupo B ou suspensão até trinta dias.\n( ) Multa do grupo C ou suspensão até sessenta dias.\n( ) Multa do grupo B ou suspensão até sessenta dias.\n( ) Multa do grupo C, sem alternativa de suspensão.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 2 – 3",
+    "1 – 3 – 4 – 2",
+    "4 – 1 – 2 – 3",
+    "4 – 3 – 2 – 1",
+    "2 – 3 – 1 – 4"
+   ],
+   "correta": 3,
+   "comentario": "Sem as luzes de navegação: multa do grupo C, sem alternativa de suspensão. Operar luzes em desacordo com as normas: multa do grupo B ou suspensão até sessenta dias. Falta de equipamento de navegação exigido: multa do grupo C ou suspensão até sessenta dias. Equipamento de navegação defeituoso: multa do grupo B ou suspensão até trinta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 20, PDF 5"
+  },
+  {
+   "id": "leg032-02",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No embarque, o prático constata que o dispositivo para embarque de prático funciona precariamente. A infração é punida com:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo G e suspensão até doze meses.",
+    "multa do grupo C ou suspensão até sessenta dias.",
+    "multa do grupo B ou suspensão até trinta dias.",
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo C ou suspensão até trinta dias."
+   ],
+   "correta": 2,
+   "comentario": "Art. 21, III.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 21, III, PDF 5"
+  },
+  {
+   "id": "leg032-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Entre as infrações do art. 21, a que admite suspensão do Certificado de Habilitação até sessenta dias é a relativa a equipamentos:",
+   "afirmativas": [],
+   "opcoes": [
+    "para embarque de prático inoperantes.",
+    "de embarque de prático em condição precária.",
+    "de comunicações inoperantes.",
+    "de combate a incêndio inoperantes.",
+    "de comunicações funcionando precariamente."
+   ],
+   "correta": 3,
+   "comentario": "Incêndio: grupo C ou até sessenta dias. Comunicações: grupo C ou até trinta. Embarque de prático: grupo B ou até trinta.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 21, PDF 5"
+  },
+  {
+   "id": "leg032-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Transportar excesso de passageiros ou exceder a lotação autorizada sujeita o infrator a:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo G ou suspensão até sessenta dias.",
+    "multa do grupo F ou suspensão até trinta dias.",
+    "multa do grupo G e suspensão até doze meses.",
+    "multa do grupo E ou suspensão até trinta dias."
+   ],
+   "correta": 1,
+   "comentario": "Art. 22, II. A mesma pena vale para excesso de carga ou marcas de borda livre submersas.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 22, II, PDF 6"
+  },
+  {
+   "id": "leg032-05",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Sobre as normas de transporte, associe a infração ao grupo de multa e assinale a sequência correta.\n(1) Marcas de borda livre submersas\n(2) Carga perigosa em desacordo com as normas\n(3) Outra regra de transporte descumprida\n\n( ) Grupo E.\n( ) Grupo G.\n( ) Grupo F.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "2 – 3 – 1",
+    "1 – 3 – 2",
+    "3 – 2 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Marcas de borda livre submersas: grupo G. Carga perigosa em desacordo com as normas: grupo F. Outra regra de transporte descumprida: grupo E. Carga no convés em desacordo com as normas também é grupo F.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 22, PDF 5–6"
+  },
+  {
+   "id": "leg032-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um condutor é flagrado, pela primeira vez, conduzindo embarcação em estado de embriaguez, sem que o fato constitua crime. A penalidade é:",
+   "afirmativas": [],
+   "opcoes": [
+    "suspensão do Certificado de Habilitação até cento e vinte dias.",
+    "multa do grupo G e suspensão até doze meses.",
+    "suspensão do Certificado de Habilitação até doze meses, apenas.",
+    "cancelamento do Certificado de Habilitação.",
+    "multa do grupo E ou suspensão até sessenta dias."
+   ],
+   "correta": 0,
+   "comentario": "Art. 23, I: só suspensão, até cento e vinte dias. O cancelamento vem apenas na reincidência.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 23, I, PDF 6"
+  },
+  {
+   "id": "leg032-07",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São punidas com multa do grupo D ou suspensão até sessenta dias as infrações abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "trafegar em área reservada a banhistas.",
+    "deixar de contratar prático quando obrigatório.",
+    "causar danos a sinais náuticos.",
+    "navegar com velocidade superior à permitida.",
+    "descumprir regra do RIPEAM."
+   ],
+   "correta": 3,
+   "comentario": "Velocidade superior à permitida é grupo C ou suspensão até trinta dias (art. 23, VII).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 23, PDF 6"
+  },
+  {
+   "id": "leg032-08",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O Comandante de um navio deixou de contratar prático em zona onde o serviço era obrigatório. A penalidade específica é:",
+   "afirmativas": [],
+   "opcoes": [
+    "suspensão do certificado até cento e vinte dias.",
+    "multa do grupo C ou suspensão até trinta dias.",
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo E ou suspensão até doze meses.",
+    "multa do grupo G ou suspensão até sessenta dias."
+   ],
+   "correta": 2,
+   "comentario": "Art. 23, III.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 23, III, PDF 6"
+  },
+  {
+   "id": "leg032-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Descumprir regras regionais sobre tráfego, estabelecidas pelo representante local da autoridade marítima, sujeita a multa do grupo:",
+   "afirmativas": [],
+   "opcoes": [
+    "D ou suspensão até cento e vinte dias.",
+    "B ou suspensão até trinta dias.",
+    "D ou suspensão até sessenta dias.",
+    "C ou suspensão até trinta dias.",
+    "E ou suspensão até sessenta dias."
+   ],
+   "correta": 2,
+   "comentario": "Art. 23, VI. A regra residual de tráfego (inciso VIII) é que fica no grupo C com até trinta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 23, VI, PDF 6"
+  },
+  {
+   "id": "leg032-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Pelo descumprimento das competências do art. 8º da LESTA, são aplicáveis ao Comandante:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo G e cancelamento do certificado.",
+    "multa do grupo G e suspensão até doze meses.",
+    "multa do grupo F e suspensão até cento e vinte dias.",
+    "multa do grupo E ou suspensão até doze meses.",
+    "multa do grupo G ou suspensão até doze meses."
+   ],
+   "correta": 1,
+   "comentario": "O art. 24 é cumulativo: multa G E suspensão. A troca de 'e' por 'ou' é a pegadinha.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 24, PDF 6"
+  },
+  {
+   "id": "leg032-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o RLESTA, o prático que se recusar à prestação do serviço de praticagem fica sujeito a:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo G e suspensão até doze meses.",
+    "suspensão até cento e vinte dias ou, na reincidência, cancelamento.",
+    "cancelamento do certificado já na primeira recusa.",
+    "suspensão até doze meses ou, na reincidência, cancelamento."
+   ],
+   "correta": 4,
+   "comentario": "Art. 25, I. Cento e vinte dias é o limite do inciso II (descumprir normas sobre o Serviço de Praticagem).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 25, I, PDF 6"
+  },
+  {
+   "id": "leg032-12",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um prático deixa de cumprir uma norma da autoridade marítima sobre o Serviço de Praticagem, sem recusar o serviço. A penalidade é:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "cancelamento do Certificado de Habilitação.",
+    "suspensão do certificado até doze meses.",
+    "multa do grupo C ou suspensão até trinta dias.",
+    "suspensão do certificado até cento e vinte dias."
+   ],
+   "correta": 4,
+   "comentario": "Art. 25, II: apenas suspensão, sem multa.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 25, II, PDF 6–7"
+  },
+  {
+   "id": "leg032-13",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre as penalidades imputáveis ao prático, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A pena de multa é a sanção prevista para a recusa do prático.",
+    "A suspensão do Certificado de Habilitação pode ser aplicada ao prático.",
+    "O descumprimento de normas sobre praticagem admite suspensão de até cento e vinte dias.",
+    "A reincidência na recusa leva à multiplicação do período de suspensão por dois."
+   ],
+   "opcoes": [
+    "Apenas III é verdadeira.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I – falsa: a recusa é punida com suspensão ou cancelamento. II – verdadeira: art. 8º. III – verdadeira: art. 25, II. IV – falsa: o próprio artigo prevê outro procedimento: o cancelamento.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 8º, 10 e 25, PDF 3 e 6–7"
+  },
+  {
+   "id": "leg032-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um trapiche construído sem observar as normas passou a afetar a segurança da navegação no local. O RLESTA prevê:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo E ou demolição da obra.",
+    "multa do grupo D e embargo definitivo.",
+    "multa do grupo G e demolição da obra.",
+    "multa do grupo E e perda da obra para a União.",
+    "multa do grupo E e demolição da obra."
+   ],
+   "correta": 4,
+   "comentario": "Art. 26: as duas sanções se somam quando a obra impede, venha a impedir ou afete a segurança da navegação.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 26, PDF 7"
+  },
+  {
+   "id": "leg032-15",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Na infração às normas de dragagem ou lavra de jazida mineral que afete a segurança da navegação, aplica-se multa do grupo ____ e a retirada da embarcação ou a ________ da benfeitoria.",
+   "afirmativas": [],
+   "opcoes": [
+    "E; demolição",
+    "D; apreensão",
+    "G; remoção",
+    "F; demolição",
+    "E; interdição"
+   ],
+   "correta": 0,
+   "comentario": "Art. 27.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 27, PDF 7"
+  },
+  {
+   "id": "leg032-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Nas infrações a normas e atos não previstos no Regulamento sobre tripulantes e tripulação de segurança, a penalidade é multa do grupo E ou suspensão até:",
+   "afirmativas": [],
+   "opcoes": [
+    "cento e vinte dias.",
+    "trinta dias.",
+    "sessenta dias.",
+    "doze meses.",
+    "noventa dias."
+   ],
+   "correta": 3,
+   "comentario": "Art. 28, I: até doze meses. Para casco, instalações e equipamentos (inciso II) o limite é de sessenta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 28, PDF 7"
+  },
+  {
+   "id": "leg032-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As medidas administrativas serão aplicadas pelo representante da autoridade marítima ao autor material por meio de:",
+   "afirmativas": [],
+   "opcoes": [
+    "auto de infração judicial.",
+    "comunicação formal.",
+    "acórdão do Tribunal Marítimo.",
+    "aviso aos navegantes.",
+    "edital no Diário Oficial."
+   ],
+   "correta": 1,
+   "comentario": "Art. 29, caput.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 29, PDF 7"
+  },
+  {
+   "id": "leg032-18",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em situação de emergência que ameaça a vida humana, o representante da autoridade marítima precisa agir de imediato. Segundo o art. 29, a medida administrativa:",
+   "afirmativas": [],
+   "opcoes": [
+    "será liminar, com comunicação formal depois.",
+    "dependerá de autorização do Comandante do Distrito Naval.",
+    "aguardará o prazo de defesa do autor material.",
+    "exigirá comunicação formal prévia ao autor material.",
+    "será dispensada de qualquer comunicação ao autor."
+   ],
+   "correta": 0,
+   "comentario": "A liminar não dispensa a comunicação formal: apenas a adia.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 29, parágrafo único, PDF 7"
+  },
+  {
+   "id": "leg032-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A autoridade marítima ouvirá o Ministério dos Transportes quando estabelecer normas de segurança que possam repercutir:",
+   "afirmativas": [],
+   "opcoes": [
+    "na jurisdição do Tribunal Marítimo.",
+    "nos aspectos ambientais e sanitários das instalações portuárias.",
+    "na defesa nacional e na Marinha de Guerra.",
+    "na formação profissional dos aquaviários.",
+    "nos aspectos econômicos e operacionais do transporte marítimo."
+   ],
+   "correta": 4,
+   "comentario": "Art. 30.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 30, PDF 7"
+  },
+  {
+   "id": "leg032-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Os casos omissos ou não previstos no RLESTA serão resolvidos:",
+   "afirmativas": [],
+   "opcoes": [
+    "pelo Ministério dos Transportes.",
+    "pelo Tribunal Marítimo.",
+    "pela autoridade marítima.",
+    "pela autoridade portuária.",
+    "pelo Presidente da República."
+   ],
+   "correta": 2,
+   "comentario": "Art. 31.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 31, PDF 7"
+  },
+  {
+   "id": "leg032-21",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "O antigo Grupo de Regionais passou aos Marítimos. Associe a categoria antiga à nova e assinale a sequência correta.\n(1) Arrais\n(2) Mestre Regional\n(3) Marinheiro Regional de Convés\n(4) Marinheiro Regional de Máquinas\n\n( ) Moço de Convés.\n( ) Marinheiro Auxiliar de Máquinas.\n( ) Marinheiro de Convés.\n( ) Marinheiro Auxiliar de Convés.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 4 – 3",
+    "4 – 3 – 2 – 1",
+    "2 – 4 – 1 – 3",
+    "4 – 1 – 2 – 3",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Arrais: marinheiro de Convés. Mestre Regional: moço de Convés. Marinheiro Regional de Convés: marinheiro Auxiliar de Convés. Marinheiro Regional de Máquinas: marinheiro Auxiliar de Máquinas.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 32, PDF 7"
+  },
+  {
+   "id": "leg032-22",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o grupo ao valor MÁXIMO da multa e assinale a sequência correta.\n(1) Grupo A\n(2) Grupo B\n(3) Grupo C\n(4) Grupo D\n\n( ) R$ 400,00.\n( ) R$ 800,00.\n( ) R$ 1.600,00.\n( ) R$ 200,00.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 2 – 1",
+    "2 – 3 – 4 – 1",
+    "3 – 1 – 2 – 4",
+    "4 – 3 – 1 – 2",
+    "4 – 2 – 1 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Grupo A: r$ 200,00. Grupo B: r$ 400,00. Grupo C: r$ 800,00. Grupo D: r$ 1.600,00.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), Anexo II, PDF 10"
+  },
+  {
+   "id": "leg032-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os valores máximos das multas dos grupos E, F e G são, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "R$ 2.000,00; R$ 2.800,00; R$ 3.600,00.",
+    "R$ 2.200,00; R$ 2.800,00; R$ 3.200,00.",
+    "R$ 2.200,00; R$ 2.600,00; R$ 3.000,00.",
+    "R$ 3.200,00; R$ 4.800,00; R$ 6.400,00.",
+    "R$ 2.400,00; R$ 2.800,00; R$ 3.200,00."
+   ],
+   "correta": 1,
+   "comentario": "Anexo II. De A a D o teto dobra a cada grupo; a partir de E essa progressão não vale.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), Anexo II, PDF 10"
+  },
+  {
+   "id": "leg032-24",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre o quadro de multas do Anexo II.",
+   "afirmativas": [],
+   "opcoes": [
+    "O mínimo do grupo E é de R$ 80,00.",
+    "O mínimo do grupo F é de R$ 80,00.",
+    "O mínimo do grupo A é de R$ 40,00.",
+    "O mínimo do grupo D é de R$ 40,00.",
+    "O mínimo do grupo G é de R$ 80,00."
+   ],
+   "correta": 0,
+   "comentario": "De A a E o mínimo é R$ 40,00; somente F e G começam em R$ 80,00.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), Anexo II, PDF 10"
+  },
+  {
+   "id": "leg032-25",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um navio transporta excesso de carga pela terceira vez em dez meses (duas repetições). Optando-se pela multa, seu valor máximo será de:",
+   "afirmativas": [],
+   "opcoes": [
+    "R$ 9.600,00.",
+    "R$ 3.200,00.",
+    "R$ 8.400,00.",
+    "R$ 12.800,00.",
+    "R$ 6.400,00."
+   ],
+   "correta": 0,
+   "comentario": "Excesso de carga é grupo G (até R$ 3.200,00). Pelo art. 10, a penalidade é multiplicada por dois na primeira repetição e por três na segunda: 3 × 3.200 = R$ 9.600,00.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 10 e 22, I, e Anexo II, PDF 3, 5 e 10"
+  },
+  {
+   "id": "leg032-26",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Um navio é abordado sem as luzes de navegação, com velocidade acima da permitida e com carga perigosa estivada em desacordo com as normas. Analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A falta das luzes é punida com multa do grupo C, sem previsão de suspensão.",
+    "A velocidade excessiva é punida com multa do grupo D ou suspensão até sessenta dias.",
+    "A carga perigosa em desacordo é punida com multa do grupo F ou suspensão até trinta dias."
+   ],
+   "opcoes": [
+    "Apenas III é verdadeira.",
+    "Apenas II é verdadeira.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "I, II e III são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: art. 20, I. II – falsa: é grupo C ou suspensão até trinta dias. III – verdadeira: art. 22, III.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 20, 22 e 23, PDF 5–6"
+  },
+  {
+   "id": "leg032-27",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Classifique cada afirmativa sobre cumulação e alternatividade de sanções como verdadeira (V) ou falsa (F) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Na infração do Comandante ao art. 8º da LESTA, a multa e a suspensão são cumuladas.",
+    "(   ) No excesso de lotação, multa e suspensão são sempre cumuladas.",
+    "(   ) Na obra irregular que impede a navegação, há multa e também demolição.",
+    "(   ) Na embriaguez ao timão, a primeira infração admite multa ou suspensão."
+   ],
+   "opcoes": [
+    "V – F – F – V",
+    "F – F – V – F",
+    "F – F – F – F",
+    "V – F – V – V",
+    "V – F – V – F"
+   ],
+   "correta": 4,
+   "comentario": "1ª V: art. 24. 2ª F: o art. 22, II, usa 'ou'. 3ª V: art. 26. 4ª F: só há previsão de suspensão.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 22 a 26, PDF 5–7"
+  },
+  {
+   "id": "leg032-28",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Admitem suspensão do Certificado de Habilitação de até doze meses as infrações abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "infringir norma não prevista sobre tripulação de segurança.",
+    "conduzir embarcação em estado de embriaguez.",
+    "faltar tripulante exigido no Cartão de Tripulação.",
+    "descumprir o Comandante o art. 8º da LESTA.",
+    "recusar-se o prático à prestação do serviço."
+   ],
+   "correta": 1,
+   "comentario": "A embriaguez admite suspensão até cento e vinte dias (art. 23, I). As demais chegam a doze meses (arts. 25, I; 24; 13, III; 28, I).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 13, 23, 24, 25 e 28, PDF 4 e 6–7"
+  }
+ ]
+}

@@ -1,0 +1,289 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-02.3",
+ "titulo": "Arrasto, sustentação, escoamento cruzado, adimensionalização e equações lineares",
+ "fonte_geral": "Santos, A manobrabilidade do navio no século 21, Cap. 3 (itens 3.6 a 3.10)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man023-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na expressão D = ½ρV²S·CD, as letras ρ, V e S representam, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "viscosidade da água, velocidade incidente e calado médio.",
+    "densidade do navio, velocidade de guinada e área do leme.",
+    "densidade da água, velocidade incidente e área característica.",
+    "densidade do ar, velocidade do vento e superfície molhada total.",
+    "densidade da água, velocidade no fundo e comprimento do casco."
+   ],
+   "correta": 2,
+   "comentario": "Item 3.6.1.",
+   "fonte": "Santos, item 3.6.1, PDF 42"
+  },
+  {
+   "id": "man023-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "O coeficiente de arrasto de cada seção tem três dependências. Associe cada parcela e assinale a sequência correta.\n(1) CD0\n(2) CDββ · sen²β\n(3) CDv · V\n\n( ) Dependência linear com a velocidade (Reynolds, baixa velocidade).\n( ) Dependência quadrática no ângulo de deriva (arrasto induzido).\n( ) Arrasto com ângulo de deriva zero.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1",
+    "2 – 1 – 3",
+    "1 – 3 – 2",
+    "1 – 2 – 3",
+    "2 – 3 – 1"
+   ],
+   "correta": 0,
+   "comentario": "CD0: arrasto com ângulo de deriva zero. CDββ · sen²β: dependência quadrática no ângulo de deriva (arrasto induzido). CDv · V: dependência linear com a velocidade (Reynolds, baixa velocidade).",
+   "fonte": "Santos, item 3.6.1, PDF 42–43"
+  },
+  {
+   "id": "man023-03",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Mantidos os coeficientes, a área e a água, dobrar a velocidade incidente multiplica a sustentação L = ½ρV²S·CL por:",
+   "afirmativas": [],
+   "opcoes": [
+    "4.",
+    "1,41.",
+    "16.",
+    "2.",
+    "8."
+   ],
+   "correta": 0,
+   "comentario": "L varia com o quadrado da velocidade.",
+   "fonte": "Santos, item 3.6.2, PDF 44"
+  },
+  {
+   "id": "man023-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Santos assume, para a sustentação de cada seção do casco, que o coeficiente CL é:",
+   "afirmativas": [],
+   "opcoes": [
+    "constante e independente do ângulo de deriva.",
+    "linear em relação ao seno do ângulo de deriva.",
+    "quadrático em relação ao ângulo de deriva.",
+    "proporcional ao cosseno do ângulo do leme.",
+    "linear em relação ao número de Reynolds."
+   ],
+   "correta": 1,
+   "comentario": "CL = CLβ · sen β.",
+   "fonte": "Santos, item 3.6.2, PDF 44"
+  },
+  {
+   "id": "man023-05",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o escoamento cruzado (cross flow), analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Aplica-se quando a velocidade lateral é próxima da longitudinal.",
+    "Aplica-se a ângulos de deriva altos, geralmente maiores que 25º.",
+    "CD(x) é o coeficiente de arrasto de um cilindro infinitamente longo (2D) que define a seção.",
+    "É o princípio usado para o navio na velocidade de cruzeiro com pequenos ângulos de ataque."
+   ],
+   "opcoes": [
+    "Apenas II e III são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I e III são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: item 3.8. II – verdadeira: item 3.8. III – verdadeira: item 3.8.1. IV – falsa: é o contrário: velocidades muito baixas e grandes ângulos.",
+   "fonte": "Santos, item 3.8, PDF 46"
+  },
+  {
+   "id": "man023-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A teoria do \"quadrado absoluto\", que escreve os termos quadráticos como v|v| para manter a função ímpar, foi apresentada em 1970 por:",
+   "afirmativas": [],
+   "opcoes": [
+    "George Weinblum.",
+    "Nils Norrbin.",
+    "Martin Abkowitz.",
+    "Max Munk.",
+    "Kensaku Nomoto."
+   ],
+   "correta": 1,
+   "comentario": "Item 3.8.1.",
+   "fonte": "Santos, item 3.8.1, PDF 46"
+  },
+  {
+   "id": "man023-07",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Navio em escoamento cruzado desloca-se lateralmente com v negativo. O uso de v|v| em lugar de v² serve para que a força:",
+   "afirmativas": [],
+   "opcoes": [
+    "passe a crescer linearmente com v.",
+    "fique independente da velocidade lateral.",
+    "permaneça positiva nos dois sentidos de v.",
+    "mude de sinal quando mudar o sentido de v.",
+    "se anule para ângulos de deriva acima de 25º."
+   ],
+   "correta": 3,
+   "comentario": "v² é sempre positivo; v|v| preserva o sinal (função ímpar).",
+   "fonte": "Santos, item 3.8.1, PDF 46"
+  },
+  {
+   "id": "man023-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O momento de yaw no escoamento cruzado é dado pela soma:",
+   "afirmativas": [],
+   "opcoes": [
+    "do momento da massa adicional com o momento restaurador de roll.",
+    "dos momentos de Munk e de onda, sendo ambos de origem viscosa.",
+    "do momento do hélice com o momento das forças de atrito no leme.",
+    "dos momentos friccionais com o momento de Munk, que é potencial.",
+    "do momento do leme com o momento de inércia adicional do casco."
+   ],
+   "correta": 3,
+   "comentario": "Item 3.8.2.",
+   "fonte": "Santos, item 3.8.2, PDF 46"
+  },
+  {
+   "id": "man023-09",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Para a força longitudinal no escoamento cruzado, assume-se Froude inferior a ________, desprezando-se a resistência de ondas frente à ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "0,25; friccional",
+    "0,1; de ar",
+    "0,3; de forma",
+    "0,25; induzida",
+    "0,1; friccional"
+   ],
+   "correta": 4,
+   "comentario": "Item 3.8.3 (pode-se empregar a expressão da ITTC-57).",
+   "fonte": "Santos, item 3.8.3, PDF 46"
+  },
+  {
+   "id": "man023-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para adimensionalizar o momento de guinada Nhid, divide-se por:",
+   "afirmativas": [],
+   "opcoes": [
+    "½ρL²V².",
+    "½ρL³V².",
+    "½ρL²V.",
+    "½ρL³V.",
+    "½ρL⁴V."
+   ],
+   "correta": 1,
+   "comentario": "Força usa ½ρL²V²; momento tem um comprimento a mais.",
+   "fonte": "Santos, item 3.9, PDF 47"
+  },
+  {
+   "id": "man023-11",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada derivada linear ao divisor que a torna adimensional e assinale a sequência correta.\n(1) Yv\n(2) Yr\n(3) Nr\n(4) Yv̇\n\n( ) ½ρL⁴V\n( ) ½ρL²V\n( ) ½ρL³V\n( ) ½ρL³",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2 – 4",
+    "4 – 3 – 1 – 2",
+    "4 – 1 – 2 – 3",
+    "3 – 4 – 1 – 2",
+    "1 – 3 – 2 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Yv: ½ρL²V. Yr: ½ρL³V. Nr: ½ρL⁴V. Yv̇: ½ρL³. Nv usa ½ρL³V, como Yr.",
+   "fonte": "Santos, item 3.9, PDF 47"
+  },
+  {
+   "id": "man023-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As equações lineares de manobra, em águas profundas e calmas, são úteis principalmente para avaliar:",
+   "afirmativas": [],
+   "opcoes": [
+    "as forças de segunda ordem das ondas sobre o casco fundeado.",
+    "o comportamento em grandes ângulos de deriva e velocidade quase nula.",
+    "as características inerentes da asa-casco e dos dispositivos de controle.",
+    "os efeitos de squat e de interação em canais estreitos e rasos.",
+    "a distância de parada em manobra de máquina toda força a ré."
+   ],
+   "correta": 2,
+   "comentario": "Item 3.9.3.",
+   "fonte": "Santos, item 3.9.3, PDF 47"
+  },
+  {
+   "id": "man023-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Santos chama de manobras \"definitivas\" a curva espiral, o zigue-zague e o giro porque elas:",
+   "afirmativas": [],
+   "opcoes": [
+    "são as únicas que o prático está autorizado a executar em águas restritas.",
+    "definem os limites operacionais de vento e corrente em cada porto.",
+    "dispensam o uso de derivadas hidrodinâmicas em qualquer simulação.",
+    "permitem obter índices numéricos das características inerentes de cada navio.",
+    "encerram as provas de mar, não podendo ser repetidas depois da entrega."
+   ],
+   "correta": 3,
+   "comentario": "Item 3.10.",
+   "fonte": "Santos, item 3.10, PDF 47"
+  },
+  {
+   "id": "man023-14",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre as derivadas hidrodinâmicas, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) São meros coeficientes numéricos, sem relação com a física da manobra.",
+    "(   ) A linearização descreve o movimento em águas profundas e calmas.",
+    "(   ) A forma adimensional da força usa a densidade, o comprimento e a velocidade.",
+    "(   ) Integram-se as contribuições de cada seção ao longo do comprimento do casco."
+   ],
+   "opcoes": [
+    "V – V – V – F",
+    "V – F – V – V",
+    "F – V – V – F",
+    "F – V – F – V",
+    "F – V – V – V"
+   ],
+   "correta": 4,
+   "comentario": "1ª F: relacionadas à física, explicam o porquê do comportamento do navio. 2ª V: item 3.9.3. 3ª V: item 3.9. 4ª V: itens 3.6 e 3.8.",
+   "fonte": "Santos, itens 3.6 a 3.10, PDF 43–47"
+  },
+  {
+   "id": "man023-15",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre o capítulo.",
+   "afirmativas": [],
+   "opcoes": [
+    "A força de arrasto de cada seção é projetada nas direções longitudinal e lateral.",
+    "O momento devido às forças laterais é o produto da força pela distância de aplicação.",
+    "O calado de cada seção entra no cálculo do arrasto cruzado.",
+    "As forças de arrasto e de sustentação são somadas para formar as resultantes totais.",
+    "No escoamento cruzado, a força lateral domina por sustentação da circulação."
+   ],
+   "correta": 4,
+   "comentario": "No escoamento cruzado predomina o ARRASTO transversal, não a sustentação.",
+   "fonte": "Santos, itens 3.6 a 3.8, PDF 43–46"
+  }
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-01.2",
+ "titulo": "Equação de movimento (II): origem fora do centro de gravidade, forças inerciais, seis e três graus de liberdade",
+ "fonte_geral": "Santos, Cap. 2, seções 2.4.3 a 2.8 (PDF 21–26)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man012-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A conveniência de escrever as equações em uma origem O fora do CG decorre de que:",
+   "afirmativas": [],
+   "opcoes": [
+    "a origem fora do CG elimina os termos centrífugos e de Euler das equações.",
+    "o momento de inércia é nulo em relação ao centro geométrico do casco.",
+    "o centro de gravidade coincide sempre com o centro geométrico do navio.",
+    "as leis de Newton só valem para origens situadas fora do centro de massa.",
+    "as forças hidrostáticas e hidrodinâmicas dependem muito da geometria do casco."
+   ],
+   "correta": 4,
+   "comentario": "Uma origem que aproveite as simetrias facilita expressar essas forças.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 21"
+  },
+  {
+   "id": "man012-02",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre o centro de gravidade e a origem O.",
+   "afirmativas": [],
+   "opcoes": [
+    "O CG pode não estar no centro geométrico do navio.",
+    "A origem O geralmente é o centro geométrico do navio.",
+    "Os eixos em O são paralelos aos principais de inércia.",
+    "O CG coincide necessariamente com o centro de carena.",
+    "xG, yG e zG são as distâncias de O até G nos três eixos."
+   ],
+   "correta": 3,
+   "comentario": "O CG pode não estar no centro geométrico nem no centro de carena.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 21"
+  },
+  {
+   "id": "man012-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A velocidade relativa de G em relação a O, num corpo rígido, só pode provir:",
+   "afirmativas": [],
+   "opcoes": [
+    "da variação do comprimento de R.",
+    "da variação da massa do navio.",
+    "da corrente que atua no casco.",
+    "do movimento de translação.",
+    "do movimento de rotação."
+   ],
+   "correta": 4,
+   "comentario": "R é fixo no corpo: só muda de direção.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 21"
+  },
+  {
+   "id": "man012-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em relação às equações com origem em G, as de força com origem não inercial diferem apenas:",
+   "afirmativas": [],
+   "opcoes": [
+    "pela troca das velocidades lineares pelas angulares.",
+    "pelos termos adicionais com xG, yG e zG.",
+    "pela supressão das acelerações translacionais.",
+    "pelo sinal negativo das acelerações centrípetas.",
+    "pela substituição da massa pelo momento de inércia."
+   ],
+   "correta": 1,
+   "comentario": "Se xG = yG = zG = 0, voltam à forma no CG.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 22"
+  },
+  {
+   "id": "man012-05",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Os termos Ω × (Ω × RG) representam as forças ________, e os termos Ω̇ × RG dão origem às forças de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "centrífugas; Euler",
+    "de Euler; Coriolis",
+    "de Coriolis; Euler",
+    "centrífugas; Coriolis",
+    "centrípetas; empuxo"
+   ],
+   "correta": 0,
+   "comentario": "Ambas surgem porque o referencial não é inercial.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 22–23"
+  },
+  {
+   "id": "man012-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Com a origem fora de G, o navio passa a guinar com aceleração angular, isto é, a razão de guinada está variando. A força inercial associada especificamente a essa variação é a de:",
+   "afirmativas": [],
+   "opcoes": [
+    "empuxo.",
+    "centrífuga.",
+    "sustentação.",
+    "Euler.",
+    "Coriolis."
+   ],
+   "correta": 3,
+   "comentario": "Forças de Euler vêm de Ω̇, a aceleração angular.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 23"
+  },
+  {
+   "id": "man012-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A direção da força centrífuga que aparece no referencial não inercial é:",
+   "afirmativas": [],
+   "opcoes": [
+    "perpendicular ao eixo de rotação.",
+    "paralela ao eixo de rotação.",
+    "sempre vertical, para a quilha.",
+    "tangente à trajetória da origem.",
+    "sempre longitudinal ao navio."
+   ],
+   "correta": 0,
+   "comentario": "Intensidade Δ[Ω × (Ω × RG)].",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 22"
+  },
+  {
+   "id": "man012-08",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Sobre as forças inerciais com origem fora de G, é correto afirmar o abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a de Euler depende da aceleração angular.",
+    "aparecem nos termos que envolvem a posição do CG.",
+    "existem mesmo quando a origem coincide com o CG.",
+    "a intensidade da centrífuga é proporcional à massa Δ.",
+    "a centrífuga decorre de o referencial não ser inercial."
+   ],
+   "correta": 2,
+   "comentario": "Com a origem no CG, xG, yG, zG são nulos e esses termos desaparecem.",
+   "fonte": "Santos, Cap. 2, 2.4.3, PDF 22–23"
+  },
+  {
+   "id": "man012-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O momento M₀, medido na origem não inercial O, relaciona-se ao momento no CG pela expressão:",
+   "afirmativas": [],
+   "opcoes": [
+    "M₀ = MG + F · Δ",
+    "M₀ = MG + Ω × F",
+    "M₀ = MG + F × R₀",
+    "M₀ = MG − Ω × R₀",
+    "M₀ = MG × F + R₀"
+   ],
+   "correta": 2,
+   "comentario": "Acresce o momento gerado pelo produto vetorial da força pelo vetor posição.",
+   "fonte": "Santos, Cap. 2, 2.4.4, PDF 24"
+  },
+  {
+   "id": "man012-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A força que gera o momento F × R₀, no desenvolvimento do livro, é conhecida como força de:",
+   "afirmativas": [],
+   "opcoes": [
+    "Euler.",
+    "Coriolis.",
+    "sustentação.",
+    "empuxo.",
+    "arrasto."
+   ],
+   "correta": 1,
+   "comentario": "Seção 2.4.4.",
+   "fonte": "Santos, Cap. 2, 2.4.4, PDF 24"
+  },
+  {
+   "id": "man012-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para a origem fora do CG, o momento de inércia em torno do eixo x é expresso por:",
+   "afirmativas": [],
+   "opcoes": [
+    "Ix = Δ(xG² + yG²)",
+    "Ix = Δ(zG² + xG²)",
+    "Ix = Δ(yG² + zG²)",
+    "Ix = Δ(yG² − zG²)",
+    "Ix = Δ(yG · zG)"
+   ],
+   "correta": 2,
+   "comentario": "Cada momento usa as duas coordenadas dos outros eixos.",
+   "fonte": "Santos, Cap. 2, 2.4.4, PDF 25"
+  },
+  {
+   "id": "man012-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os termos adicionais das equações de momento que multiplicam xG, yG e zG representam:",
+   "afirmativas": [],
+   "opcoes": [
+    "momentos das reações inerciais pela aceleração do CG.",
+    "momentos devidos à variação da massa deslocada.",
+    "momentos do leme e do propulsor sobre o casco.",
+    "momentos causados pelo vento sobre a superestrutura.",
+    "momentos restauradores do empuxo no centro de carena."
+   ],
+   "correta": 0,
+   "comentario": "Texto ao final das equações de momento.",
+   "fonte": "Santos, Cap. 2, 2.4.4, PDF 26"
+  },
+  {
+   "id": "man012-13",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o movimento à força ou momento correspondente e assinale a sequência correta.\n(1) Surge\n(2) Sway\n(3) Roll\n(4) Yaw\n\n( ) Y\n( ) K\n( ) N\n( ) X",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 4 – 2",
+    "2 – 3 – 4 – 1",
+    "2 – 3 – 1 – 4",
+    "3 – 1 – 2 – 4",
+    "1 – 3 – 2 – 4"
+   ],
+   "correta": 1,
+   "comentario": "Surge: x. Sway: y. Roll: k. Yaw: n.",
+   "fonte": "Santos, Cap. 2, 2.6, PDF 26"
+  },
+  {
+   "id": "man012-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "No plano horizontal, o navio é estudado com três graus de liberdade, que são:",
+   "afirmativas": [],
+   "opcoes": [
+    "surge, heave e pitch.",
+    "heave, roll e pitch.",
+    "surge, sway e yaw.",
+    "surge, sway e roll.",
+    "sway, roll e yaw."
+   ],
+   "correta": 2,
+   "comentario": "Avanço, deriva lateral e guinada.",
+   "fonte": "Santos, Cap. 2, 2.7 e 2.8, PDF 26"
+  },
+  {
+   "id": "man012-15",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Com origem no CG, as equações do movimento no plano horizontal são:",
+   "afirmativas": [],
+   "opcoes": [
+    "X = Δ(u̇ + vr); Y = Δ(v̇ − ur); N = Iz ṙ",
+    "X = Δ(u̇ − vr); Y = Δ(v̇ + ur); N = Iz r",
+    "X = Δ(v̇ − ur); Y = Δ(u̇ + vr); N = Iz ṙ",
+    "X = Δ(u̇ − vr); Y = Δ(v̇ + ur); N = Iz ṙ",
+    "X = Δ(u̇ − ur); Y = Δ(v̇ + vr); N = Iz ṙ"
+   ],
+   "correta": 3,
+   "comentario": "Equações da seção 2.8.",
+   "fonte": "Santos, Cap. 2, 2.8, PDF 26"
+  },
+  {
+   "id": "man012-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio de massa Δ guina para boreste (r > 0) com avanço u > 0, sem aceleração lateral (v̇ = 0), com a origem no CG. Pela equação de sway, a força lateral externa Y é:",
+   "afirmativas": [],
+   "opcoes": [
+    "Δ·u·r, positiva (para boreste).",
+    "nula, pois não há aceleração lateral.",
+    "Δ·u·r, negativa (para bombordo).",
+    "Iz·r, positiva (para boreste).",
+    "Δ·v·r, positiva (para boreste)."
+   ],
+   "correta": 0,
+   "comentario": "Y = Δ(v̇ + ur) = Δur. É a força centrípeta, dirigida para o lado da guinada.",
+   "fonte": "Santos, Cap. 2, 2.8, PDF 26"
+  },
+  {
+   "id": "man012-17",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Considere Δ = 10.000 t, u = 5 m/s, r = 0,02 rad/s e v̇ = 0, com origem no CG. A força lateral Y pela equação de sway vale:",
+   "afirmativas": [],
+   "opcoes": [
+    "2.000 kN.",
+    "1.000 kN.",
+    "100 kN.",
+    "500 kN.",
+    "250 kN."
+   ],
+   "correta": 1,
+   "comentario": "Y = Δ(v̇ + ur) = 10.000 t × (5 × 0,02) m/s² = 1.000 kN. Exercício novo, montado sobre a equação do livro.",
+   "fonte": "Santos, Cap. 2, 2.8, PDF 26"
+  },
+  {
+   "id": "man012-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Fora do CG, a equação de momento de guinada no plano horizontal é N = Iz ṙ mais o termo:",
+   "afirmativas": [],
+   "opcoes": [
+    "Δ[zG(v̇ + ur) − xG(ẇ + vp)]",
+    "Δ[yG(v̇ + ur) − xG(u̇ − vr)]",
+    "Δ[xG(v̇ − ur) − yG(u̇ + vr)]",
+    "Δ[xG(v̇ + ur) − yG(u̇ − vr)]",
+    "Δ[xG(u̇ − vr) + yG(v̇ + ur)]"
+   ],
+   "correta": 3,
+   "comentario": "Equação da seção 2.7.",
+   "fonte": "Santos, Cap. 2, 2.7, PDF 26"
+  },
+  {
+   "id": "man012-19",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre as equações de movimento, assinale V ou F e marque a sequência correta.",
+   "afirmativas": [
+    "(   ) Com origem no CG, N reduz-se a Iz ṙ no plano horizontal.",
+    "(   ) As forças centrífugas e de Euler decorrem de a origem ser não inercial.",
+    "(   ) No plano horizontal, o heave e o pitch integram os três graus de liberdade.",
+    "(   ) Com origem fora do CG, surgem termos com xG, yG e zG."
+   ],
+   "opcoes": [
+    "V – V – V – V",
+    "V – F – F – V",
+    "F – V – V – V",
+    "F – V – F – V",
+    "V – V – F – V"
+   ],
+   "correta": 4,
+   "comentario": "1ª V: seção 2.8. 2ª V: seção 2.4.3. 3ª F: são surge, sway e yaw. 4ª V: seções 2.4.3 e 2.5.",
+   "fonte": "Santos, Cap. 2, 2.4.3 a 2.8, PDF 22–26"
+  }
+ ]
+}

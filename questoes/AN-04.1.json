@@ -1,0 +1,207 @@
+{
+ "materia": "AN",
+ "sessao": "AN-04.1",
+ "titulo": "PIANC 235, Cap. 1: escopo, função, medidas de porte e limites dos dados",
+ "fonte_geral": "PIANC Report 235, Ship Dimensions and Data for Design of Marine Infrastructure, Cap. 1 (PDF 6–8; aviso na PDF 3)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an041-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "O PIANC Report 235 fornece dimensões e características, por tipo e porte, para o projeto de infraestrutura destinada a:",
+   "afirmativas": [],
+   "opcoes": [
+    "naval vessels (navios de guerra).",
+    "lakers (navios dos Grandes Lagos).",
+    "offshore units (unidades marítimas de apoio).",
+    "inland waterway vessels (navios de navegação interior).",
+    "ocean-going vessels (navios oceânicos)."
+   ],
+   "correta": 4,
+   "comentario": "Item 1.1: navegação oceânica.",
+   "fonte": "PIANC 235, item 1.1, PDF 6"
+  },
+  {
+   "id": "an041-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Assinale a embarcação que está entre as cobertas pelo relatório.",
+   "afirmativas": [],
+   "opcoes": [
+    "Laker dos Grandes Lagos norte-americanos.",
+    "Navio dedicado ao tráfego do Mar Cáspio.",
+    "Barcaça de canal de navegação interior.",
+    "Comboio que opera somente em rios.",
+    "Vehicle carrier (transportador de veículos)."
+   ],
+   "correta": 4,
+   "comentario": "Car carriers estão na lista de navios cobertos.",
+   "fonte": "PIANC 235, itens 1.1 e 1.3, PDF 6–7"
+  },
+  {
+   "id": "an041-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto à sua função em relação a relatórios MarCom mais antigos, os dados do WG 235:",
+   "afirmativas": [],
+   "opcoes": [
+    "complementam-nos, prevalecendo sempre o mais antigo.",
+    "valem apenas para os terminais de contêineres.",
+    "aplicam-se só a projetos anteriores a 2012.",
+    "substituem os dados semelhantes neles publicados.",
+    "são uma norma oficial de cumprimento obrigatório."
+   ],
+   "correta": 3,
+   "comentario": "Base consistente de parâmetros para todos os relatórios MarCom.",
+   "fonte": "PIANC 235, item 1.2, PDF 6"
+  },
+  {
+   "id": "an041-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre o caráter das recomendações do relatório, é correto afirmar que:",
+   "afirmativas": [],
+   "opcoes": [
+    "a conformidade não é obrigatória e exige julgamento de engenharia.",
+    "os valores substituem os dados dos navios que usarão o porto.",
+    "o relatório é uma norma oficial da PIANC de adoção compulsória.",
+    "a PIANC responde pelos projetos feitos conforme o texto.",
+    "o engenheiro deve aplicá-lo sem adaptações em casos especiais."
+   ],
+   "correta": 0,
+   "comentario": "A PIANC se exime caso o texto seja apresentado como padrão oficial.",
+   "fonte": "PIANC 235, aviso inicial, PDF 3"
+  },
+  {
+   "id": "an041-05",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o tipo de navio à unidade usada no relatório para expressar o porte, e assinale a sequência correta.\n(1) Graneleiros e petroleiros\n(2) Navios de cruzeiro\n(3) Porta-contêineres, além do DWT\n\n( ) GT (arqueação bruta).\n( ) DWT (porte bruto).\n( ) TEU (unidade de vinte pés).",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "2 – 1 – 3",
+    "1 – 3 – 2",
+    "3 – 2 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Graneleiros e petroleiros: dWT (porte bruto). Navios de cruzeiro: gT (arqueação bruta). Porta-contêineres, além do DWT: tEU (unidade de vinte pés).",
+   "fonte": "PIANC 235, itens 1.3 e 3.1, PDF 7 e 20"
+  },
+  {
+   "id": "an041-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os dados detalhados das dimensões por porte representativo são apresentados no:",
+   "afirmativas": [],
+   "opcoes": [
+    "Appendix B, junto aos gráficos de vento.",
+    "Appendix A, em planilha Excel separada.",
+    "Appendix C, no glossário do relatório.",
+    "Capítulo 2, em tabelas no próprio texto.",
+    "Capítulo 6, junto às referências."
+   ],
+   "correta": 1,
+   "comentario": "Acesso por link da PIANC.",
+   "fonte": "PIANC 235, item 1.1, PDF 6"
+  },
+  {
+   "id": "an041-07",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre os valores de upper limit (limite superior) das dimensões.",
+   "afirmativas": [],
+   "opcoes": [
+    "Representam um navio real de maior porte.",
+    "Servem para o alcance requerido de guindastes.",
+    "Servem para determinar o comprimento de berço.",
+    "Os máximos em geral não ocorrem juntos.",
+    "Servem para estimar o calado máximo de um porte."
+   ],
+   "correta": 0,
+   "comentario": "Não representam um navio real, salvo amostra muito pequena com um só projeto.",
+   "fonte": "PIANC 235, item 1.3, PDF 7"
+  },
+  {
+   "id": "an041-08",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um operador vai passar do planejamento ao projeto detalhado de um berço. O relatório recomenda que, nessa fase:",
+   "afirmativas": [],
+   "opcoes": [
+    "se usem apenas os valores de limite superior das tabelas.",
+    "se adote a média aritmética de todos os tipos de navio.",
+    "se usem também navios específicos, escolhidos com o operador.",
+    "se descartem os dados e se adote o maior navio do mundo.",
+    "se projete somente com base nos gráficos de área vélica."
+   ],
+   "correta": 2,
+   "comentario": "Item 1.3.",
+   "fonte": "PIANC 235, item 1.3, PDF 7–8"
+  },
+  {
+   "id": "an041-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para navios muito especializados, cuja variabilidade torna pouco confiáveis os dados tabelados, o relatório fornece:",
+   "afirmativas": [],
+   "opcoes": [
+    "tabelas de TEU e de arqueação.",
+    "apenas o coeficiente de bloco.",
+    "desenhos de arranjo de convés.",
+    "gráficos de calado, LOA e boca.",
+    "fórmulas únicas de deslocamento."
+   ],
+   "correta": 3,
+   "comentario": "LOA = Length Overall (comprimento total).",
+   "fonte": "PIANC 235, item 1.3, PDF 8"
+  },
+  {
+   "id": "an041-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Uma fonte importante dos dados do relatório é a base:",
+   "afirmativas": [],
+   "opcoes": [
+    "IHS Sea-web.",
+    "AIS da IALA.",
+    "Lloyd's Casualty.",
+    "GISIS da IMO.",
+    "Equasis da EMSA."
+   ],
+   "correta": 0,
+   "comentario": "Usada com permissão da IHS.",
+   "fonte": "PIANC 235, item 1.4, PDF 8"
+  },
+  {
+   "id": "an041-11",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Estão na relação de navios cobertos pelo relatório, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "refrigerated cargo (carga refrigerada).",
+    "RoPax (ro-ro com passageiros).",
+    "offshore vessels (embarcações offshore).",
+    "fishing vessels (embarcações de pesca).",
+    "livestock carriers (transportadores de gado vivo)."
+   ],
+   "correta": 2,
+   "comentario": "Offshore não está na lista de tipos cobertos.",
+   "fonte": "PIANC 235, item 1.3, PDF 7"
+  }
+ ]
+}

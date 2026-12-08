@@ -1,0 +1,430 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-03.2",
+ "titulo": "A carta náutica: elementos, uso, precisão, atualização e plano cartográfico",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 2 (itens 2.6 a 2.10)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar032-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Mapa e carta são representações da Terra no plano. A carta se distingue porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "indica fronteiras políticas e dados socioeconômicos para fins culturais.",
+    "representa a superfície terrestre sem qualquer deformação.",
+    "é traçada para que se trabalhe sobre ela na solução de problemas gráficos.",
+    "exibe as informações apenas por meio de cores, para fins ilustrativos.",
+    "dispensa o uso de coordenadas geográficas na determinação da posição."
+   ],
+   "correta": 2,
+   "comentario": "Item 2.1: a carta serve para uso técnico, permitindo medir distâncias e direções.",
+   "fonte": "Miguens v.1, item 2.1, PDF 17"
+  },
+  {
+   "id": "nar032-02",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre o título da carta náutica brasileira, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "As profundidades são em metros, referidas ao nível médio das baixa-mares de sizígia.",
+    "As altitudes são em metros, referidas ao nível médio do mar.",
+    "A escala natural vem acompanhada do paralelo de referência.",
+    "O título não informa as datas dos levantamentos que deram origem à carta."
+   ],
+   "opcoes": [
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: item 2.6.2c. II – verdadeira: item 2.6.2c. III – verdadeira: item 2.6.2c. IV – falsa: informa, e é um primeiro dado de confiabilidade.",
+   "fonte": "Miguens v.1, item 2.6.2c, PDF 47"
+  },
+  {
+   "id": "nar032-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Para a cartografia náutica, associe cada trecho da costa brasileira aos seus limites e assinale a sequência correta.\n(1) Costa Norte\n(2) Costa Leste\n(3) Costa Sul\n\n( ) Do Cabo Calcanhar ao Cabo Frio.\n( ) Do Cabo Orange ao Cabo Calcanhar.\n( ) Do Cabo Frio ao Arroio Chuí.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1",
+    "2 – 1 – 3",
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 1 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Item 2.6.2c(1).",
+   "fonte": "Miguens v.1, item 2.6.2c, PDF 47"
+  },
+  {
+   "id": "nar032-04",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio plota posições de satélite (referidas ao WGS) numa carta de grande escala construída sobre um datum local. O navegante deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "aplicar o datum vertical informado no título da carta.",
+    "aplicar a correção informada em nota de precaução da carta.",
+    "reduzir a posição ao paralelo de referência da escala natural.",
+    "corrigir a posição pela declinação magnética da rosa mais próxima.",
+    "plotar diretamente, pois o datum horizontal não afeta a posição."
+   ],
+   "correta": 1,
+   "comentario": "Item 2.6.2c(9). O datum VERTICAL refere-se às profundidades.",
+   "fonte": "Miguens v.1, item 2.6.2c, PDF 48"
+  },
+  {
+   "id": "nar032-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na rosa de rumos verdadeiros impressa na carta, aparece sempre em seu interior:",
+   "afirmativas": [],
+   "opcoes": [
+    "a declinação magnética, com o ano e a variação anual.",
+    "a declinação magnética, sem indicação de variação.",
+    "a escala natural, com o paralelo de referência.",
+    "o datum horizontal, com o ano do levantamento.",
+    "o desvio da agulha, com o ano e a variação anual."
+   ],
+   "correta": 0,
+   "comentario": "Item 2.6.2f. O desvio é próprio de cada navio e não vai na carta.",
+   "fonte": "Miguens v.1, item 2.6.2f, PDF 48"
+  },
+  {
+   "id": "nar032-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "À medida que a escala da carta diminui, os detalhes dos faróis são omitidos na seguinte ordem:",
+   "afirmativas": [],
+   "opcoes": [
+    "altitude do foco, guarnição, alcance, período e número de grupos.",
+    "alcance, número de grupos, período, altitude do foco e guarnição.",
+    "período, guarnição, altitude do foco, alcance e número de grupos.",
+    "guarnição, alcance, período, altitude do foco e número de grupos.",
+    "guarnição, altitude do foco, período, número de grupos e alcance."
+   ],
+   "correta": 4,
+   "comentario": "Item 2.6.2g: o alcance é o último a ser omitido.",
+   "fonte": "Miguens v.1, item 2.6.2g, PDF 49"
+  },
+  {
+   "id": "nar032-07",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre a parte terrestre e a parte marítima da carta, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A linha de contorno da costa corresponde à baixa-mar.",
+    "(   ) A carta náutica não é uma carta topográfica: só se representam os detalhes terrestres úteis ao navegante.",
+    "(   ) As profundidades são reduzidas ao Nível de Redução.",
+    "(   ) Estirâncio é a área que cobre e descobre com o movimento das marés."
+   ],
+   "opcoes": [
+    "V – F – V – V",
+    "F – V – V – F",
+    "V – V – V – F",
+    "F – V – V – V",
+    "F – F – F – V"
+   ],
+   "correta": 3,
+   "comentario": "1ª F: corresponde à PREAMAR. 2ª V: item 2.6.2h. 3ª V: item 2.6.2i. 4ª V: item 2.6.2i.",
+   "fonte": "Miguens v.1, item 2.6.2h e i, PDF 49–50"
+  },
+  {
+   "id": "nar032-08",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Nas cartas com escala menor que ________, as informações magnéticas são representadas por ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "1:150.000; curvas isogônicas",
+    "1:750.000; curvas isogônicas",
+    "1:80.000; curvas isogônicas",
+    "1:500.000; curvas isóbatas",
+    "1:750.000; rosas magnéticas"
+   ],
+   "correta": 1,
+   "comentario": "Item 2.6.2j.",
+   "fonte": "Miguens v.1, item 2.6.2j, PDF 51"
+  },
+  {
+   "id": "nar032-09",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre diagramas de levantamentos e de confiabilidade, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Cartas na escala de 1:500.000 e maiores devem conter Diagrama de Levantamentos.",
+    "O Diagrama de Levantamentos indica limites, datas e escalas dos levantamentos.",
+    "Os Diagramas de Levantamentos devem ser usados na fase de planejamento da derrota.",
+    "Os Diagramas de Confiabilidade constam obrigatoriamente de todas as cartas."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: item 2.6.2l. II – verdadeira: item 2.6.2l. III – verdadeira: item 2.6.2l. IV – falsa: são reservados a casos especiais, em rotas por áreas mal pesquisadas e perigosas.",
+   "fonte": "Miguens v.1, item 2.6.2l, PDF 51–52"
+  },
+  {
+   "id": "nar032-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As escalas lineares (quilométricas) aparecem, além das de latitude e longitude, nas cartas de escala:",
+   "afirmativas": [],
+   "opcoes": [
+    "1:80.000 ou maior.",
+    "1:500.000 ou maior.",
+    "1:150.000 ou menor.",
+    "1:80.000 ou menor.",
+    "1:25.000 ou menor."
+   ],
+   "correta": 0,
+   "comentario": "Item 2.6.2b.",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 45"
+  },
+  {
+   "id": "nar032-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Sobre a publicação Nº 12.000 – INT1, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Apresenta as tábuas de marés dos principais portos brasileiros.",
+    "Reúne os avisos permanentes que alteram as cartas náuticas brasileiras.",
+    "Reúne os símbolos e abreviaturas necessários à interpretação das cartas.",
+    "Descreve a costa, os portos e os auxílios à navegação por trecho.",
+    "Relaciona todas as cartas e publicações editadas pela DHN."
+   ],
+   "correta": 2,
+   "comentario": "Item 2.6.2m. As cartas editadas são listadas no Catálogo de Cartas e Publicações (2.10).",
+   "fonte": "Miguens v.1, itens 2.6.2m e 2.10, PDF 53 e 64"
+  },
+  {
+   "id": "nar032-12",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre o trabalho na carta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Distâncias longas podem ser medidas pela soma de várias aberturas do compasso.",
+    "Trabalha-se na carta apenas com lápis, nunca com caneta.",
+    "As distâncias são medidas na escala de latitudes, nunca na de longitudes.",
+    "Ao transportar um rumo da rosa, deve-se cuidar para não traçar a recíproca.",
+    "Traçam-se na carta rumos magnéticos, lidos na rosa interna."
+   ],
+   "correta": 4,
+   "comentario": "Só se traçam na carta rumos e marcações VERDADEIROS.",
+   "fonte": "Miguens v.1, item 2.7, PDF 53–57"
+  },
+  {
+   "id": "nar032-13",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Para, a partir de um ponto, traçar o rumo que passe a 1 milha de uma ponta, o navegante deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "traçar um círculo de 1 milha em torno do ponto de origem e a tangente a ele desde a ponta.",
+    "traçar um círculo de 1 milha em torno da ponta e a tangente a ele desde o ponto de origem.",
+    "medir 1 milha na escala de longitudes e deslocar a ponta nessa medida.",
+    "unir o ponto à ponta por uma reta e somar 1 grau ao rumo lido na rosa.",
+    "traçar a reta até a ponta e subtrair a declinação magnética do rumo lido."
+   ],
+   "correta": 1,
+   "comentario": "Item 2.7f: círculo em torno do ponto a resguardar e tangente a partir da origem; a distância é tomada na escala de latitudes.",
+   "fonte": "Miguens v.1, item 2.7f, PDF 58"
+  },
+  {
+   "id": "nar032-14",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre a confiança e a precisão da carta náutica, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O valor da carta depende principalmente da precisão do levantamento em que se baseia.",
+    "Sondagens esparsas e irregularmente distribuídas indicam levantamento pouco detalhado.",
+    "Espaços em branco cercados de pouca água, pedras e altos-fundos devem ser considerados suspeitos.",
+    "Quanto maior a escala, maior a possibilidade de um alto-fundo escapar entre duas linhas de sondagem."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas II é verdadeira.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: item 2.8. II – verdadeira: item 2.8. III – verdadeira: item 2.8. IV – falsa: a possibilidade é maior quanto MENOR a escala.",
+   "fonte": "Miguens v.1, item 2.8, PDF 58–59"
+  },
+  {
+   "id": "nar032-15",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Navegando numa costa rochosa com carta costeira, Miguens recomenda não passar, sem toda precaução, por dentro da isóbata de:",
+   "afirmativas": [],
+   "opcoes": [
+    "20 metros.",
+    "5 metros.",
+    "30 metros.",
+    "10 metros.",
+    "50 metros."
+   ],
+   "correta": 0,
+   "comentario": "Item 2.8: as cartas costeiras não são infalíveis.",
+   "fonte": "Miguens v.1, item 2.8, PDF 59"
+  },
+  {
+   "id": "nar032-16",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada tipo de alteração à forma de inseri-la na carta a bordo e assinale a sequência correta.\n(1) Aviso Permanente\n(2) Aviso Temporário\n(3) Aviso-Rádio\n\n( ) A tinta violeta, registrando ano e número na margem inferior esquerda.\n( ) A lápis, apagando quando novo aviso cancelar ou na data determinada.\n( ) A lápis, anotando junto à correção o número e o ano do aviso.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3",
+    "2 – 3 – 1",
+    "2 – 1 – 3",
+    "3 – 1 – 2",
+    "1 – 3 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Item 2.9a.",
+   "fonte": "Miguens v.1, item 2.9a, PDF 60"
+  },
+  {
+   "id": "nar032-17",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre a correção e a atualização das cartas, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Informações canceladas em caráter permanente devem ser riscadas a tinta violeta, nunca rasuradas.",
+    "(   ) A reimpressão de uma carta cancela a impressão anterior da mesma edição.",
+    "(   ) Uma nova edição cancela a edição anterior.",
+    "(   ) Ao receber carta recém-adquirida, deve-se verificar avisos que a tenham alterado após o último nela registrado."
+   ],
+   "opcoes": [
+    "V – V – V – V",
+    "V – F – F – F",
+    "V – F – F – V",
+    "V – F – V – V",
+    "V – F – V – F"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: item 2.9a. 2ª F: não cancela. 3ª V: item 2.9b. 4ª V: item 2.9a.",
+   "fonte": "Miguens v.1, item 2.9, PDF 59–60"
+  },
+  {
+   "id": "nar032-18",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Novos levantamentos de um porto trouxeram alterações importantes, além das já divulgadas em Avisos aos Navegantes. A DHN deve publicar:",
+   "afirmativas": [],
+   "opcoes": [
+    "um aviso temporário, a ser inserido a lápis.",
+    "uma nova edição, que cancela a anterior.",
+    "uma reimpressão, que cancela a anterior.",
+    "uma nova edição, sem cancelar a anterior.",
+    "uma reimpressão, sem cancelar a anterior."
+   ],
+   "correta": 1,
+   "comentario": "Item 2.9b.",
+   "fonte": "Miguens v.1, item 2.9b, PDF 60"
+  },
+  {
+   "id": "nar032-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a Diretoria de Hidrografia e Navegação (DHN), segundo o Plano Cartográfico descrito por Miguens, é correto afirmar que:",
+   "afirmativas": [],
+   "opcoes": [
+    "executa levantamentos apenas em águas oceânicas, cabendo os rios a outros órgãos.",
+    "divide com os portos a edição das cartas náuticas das áreas de porto organizado.",
+    "publica cartas somente da costa brasileira, não cobrindo áreas estrangeiras.",
+    "controla os levantamentos, mas delega a edição das cartas à Organização Hidrográfica.",
+    "a edição de cartas náuticas e os levantamentos para esse fim são atribuições exclusivas dela."
+   ],
+   "correta": 4,
+   "comentario": "Item 2.10: executa e controla os levantamentos em águas interiores e jurisdicionais; já publicou cartas do Rio da Prata e das Guianas.",
+   "fonte": "Miguens v.1, item 2.10, PDF 61 e 63"
+  },
+  {
+   "id": "nar032-20",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada grupo de cartas do I Plano Cartográfico à escala e assinale a sequência correta.\n(1) Cartas 10, 20 e 30\n(2) Cartas das dezenas 40 a 90\n(3) Cartas da série 100 a 2200\n(4) Planos\n\n( ) Em torno de 1:300.000.\n( ) Próxima de 1:1.000.000.\n( ) 1:25.000 ou maior.\n( ) 1:3.500.000.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3 – 4",
+    "2 – 1 – 4 – 3",
+    "2 – 4 – 3 – 1",
+    "3 – 2 – 4 – 1",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Cartas 10, 20 e 30: 1:3.500.000. Cartas das dezenas 40 a 90: próxima de 1:1.000.000. Cartas da série 100 a 2200: em torno de 1:300.000. Planos: 1:25.000 ou maior.",
+   "fonte": "Miguens v.1, item 2.10, PDF 61 e 63"
+  },
+  {
+   "id": "nar032-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As cartas particulares de aproximação têm geralmente escala:",
+   "afirmativas": [],
+   "opcoes": [
+    "entre 1:500.000 e 1:1.500.000.",
+    "entre 1:150.000 e 1:500.000.",
+    "entre 1:50.000 e 1:150.000.",
+    "igual ou maior que 1:25.000.",
+    "maior que 1:50.000."
+   ],
+   "correta": 2,
+   "comentario": "Item 2.10: cartas de porto têm escala maior que 1:50.000.",
+   "fonte": "Miguens v.1, item 2.10, PDF 61 e 63"
+  },
+  {
+   "id": "nar032-22",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "O II Plano Cartográfico Náutico Brasileiro, aprovado em ________, prevê 8 cartas na escala 1:1.000.000 e 26 na escala ________, com a numeração das cartas INT.",
+   "afirmativas": [],
+   "opcoes": [
+    "1995; 1:300.000",
+    "1935; 1:500.000",
+    "1995; 1:3.500.000",
+    "1982; 1:150.000",
+    "1975; 1:300.000"
+   ],
+   "correta": 0,
+   "comentario": "Item 2.10. O I Plano é de 1933–1935 e o plano básico foi completado em 1975.",
+   "fonte": "Miguens v.1, item 2.10, PDF 64"
+  }
+ ]
+}

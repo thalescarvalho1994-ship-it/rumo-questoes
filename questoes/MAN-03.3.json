@@ -1,0 +1,617 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-03.3",
+ "titulo": "PNA III, Cap. IX: controlabilidade, equações do movimento, estabilidade (S1–S3) e revisão das espirais",
+ "fonte_geral": "Principles of Naval Architecture, Vol. III, Cap. IX, S1–S3 (PDF 197–205) e revisão das manobras de S4–S5 (PDF 208–212)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man033-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada área da controllability (controlabilidade) ao seu foco e assinale a sequência correta.\n(1) Coursekeeping (manutenção de rumo)\n(2) Maneuvering (manobra)\n(3) Speed changing (mudança de velocidade)\n\n( ) Manter um rumo médio estável.\n( ) Alterar a velocidade, inclusive parar e dar atrás.\n( ) Mudança controlada da direção do movimento.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "3 – 2 – 1",
+    "2 – 1 – 3",
+    "2 – 3 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Coursekeeping (manutenção de rumo): manter um rumo médio estável. Maneuvering (manobra): mudança controlada da direção do movimento. Speed changing (mudança de velocidade): alterar a velocidade, inclusive parar e dar atrás.",
+   "fonte": "PNA Vol. III, Cap. IX, item 1.1, PDF 197"
+  },
+  {
+   "id": "man033-02",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Sobre o escopo da controlabilidade segundo o PNA, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Um navio que guina com facilidade tende também a manter bem o rumo.",
+    "Manter rumo e manobrar são qualidades muito sensíveis ao trim.",
+    "Abrange partir, governar, girar, reduzir, parar e dar atrás.",
+    "O desempenho varia com a profundidade e as restrições do canal.",
+    "Nos submarinos, a controlabilidade inclui também o mergulho."
+   ],
+   "correta": 0,
+   "comentario": "É o contrário: as duas qualidades tendem a trabalhar uma contra a outra; o navio que gira fácil pode ser difícil de manter no rumo. Em geral há um compromisso prático.",
+   "fonte": "PNA Vol. III, Cap. IX, item 1.1, PDF 197"
+  },
+  {
+   "id": "man033-03",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São tarefas geralmente envolvidas na produção de um navio com boa controlabilidade, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "realizar provas em escala real e comparar com o previsto.",
+    "prever o desempenho resultante do projeto.",
+    "projetar casco, superfícies de controle e aparelho de governo.",
+    "estabelecer especificações e critérios realistas.",
+    "treinar o timoneiro para compensar o projeto."
+   ],
+   "correta": 4,
+   "comentario": "As três tarefas são: critérios; projeto e previsão; provas em escala real. O treinamento do timoneiro não está entre elas.",
+   "fonte": "PNA Vol. III, Cap. IX, item 1.1, PDF 197"
+  },
+  {
+   "id": "man033-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No control loop (malha de controle) direcional, o erro entre a trajetória desejada e a percorrida é corrigido pelo timoneiro ou piloto automático, que:",
+   "afirmativas": [],
+   "opcoes": [
+    "aplica a força de controle diretamente sobre o casco.",
+    "modifica a trajetória desejada mostrada no display.",
+    "muda o leme, acionando o aparelho de governo.",
+    "anula as perturbações externas que atuam no navio.",
+    "altera a rotação do hélice para corrigir o rumo."
+   ],
+   "correta": 2,
+   "comentario": "A sequência é: erro, timoneiro/piloto, timão, aparelho de governo e leme, força de controle, navio. As perturbações externas atuam sobre o navio e não são anuladas pela malha.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.1 e Fig. 1, PDF 198"
+  },
+  {
+   "id": "man033-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Segundo o PNA, o único elo comum entre a malha de controle direcional e a malha de controle de velocidade é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o timoneiro ou o piloto automático.",
+    "o aparelho de governo e o leme.",
+    "o indicador de ângulo de leme.",
+    "a máquina principal de propulsão.",
+    "o conning officer, que dá as ordens."
+   ],
+   "correta": 4,
+   "comentario": "O conning officer emite as ordens nos dois casos. Em águas restritas, ordens às duas malhas podem ter de ser dadas simultaneamente.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.1, PDF 198"
+  },
+  {
+   "id": "man033-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O ângulo de deriva (drift ou leeway angle), β, é a diferença entre:",
+   "afirmativas": [],
+   "opcoes": [
+    "a proa e o rumo efetivo do centro de gravidade.",
+    "a direção da corrente e o plano diametral.",
+    "a direção do vento relativo e a proa do navio.",
+    "a proa do navio e o ângulo de leme aplicado.",
+    "o rumo ordenado e a proa efetivamente governada."
+   ],
+   "correta": 0,
+   "comentario": "Em trajetória curva, é a diferença entre a proa e a tangente à trajetória do CG.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.2 e Fig. 2, PDF 199"
+  },
+  {
+   "id": "man033-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "No sistema de eixos fixos na Terra da Fig. 2, o eixo z0 é positivo para ________ e o eixo y0 é positivo para ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "baixo; bombordo",
+    "baixo; boreste",
+    "vante; boreste",
+    "cima; bombordo",
+    "cima; boreste"
+   ],
+   "correta": 1,
+   "comentario": "Sistema ortogonal destrógiro: x0 na direção geral do movimento, y0 para boreste, z0 para baixo.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.2, PDF 199"
+  },
+  {
+   "id": "man033-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Nas equações referidas a eixos fixos no navio, a equação de sway (movimento lateral), no plano horizontal, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "Y = Δ(u̇ − v ψ̇).",
+    "Y = Δ(v̇ + u ψ̇).",
+    "Y = Δ(v̇ + v ψ̇).",
+    "Y = Δ(u̇ + v ψ̇).",
+    "Y = Δ(v̇ − u ψ̇)."
+   ],
+   "correta": 1,
+   "comentario": "Surge: X = Δ(u̇ − v ψ̇); sway: Y = Δ(v̇ + u ψ̇); yaw: N = Iz ψ̈. Os distratores trocam sinal ou componente.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.3, eq. (5), PDF 200"
+  },
+  {
+   "id": "man033-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os termos Δu ψ̇, na equação de sway, e Δv ψ̇, na de surge, são:",
+   "afirmativas": [],
+   "opcoes": [
+    "termos que também surgem em eixos fixos na Terra.",
+    "termos de massa adicional do fluido acelerado.",
+    "forças de controle produzidas pelo leme defletido.",
+    "termos centrífugos, próprios de eixos móveis.",
+    "forças de amortecimento devidas à viscosidade da água."
+   ],
+   "correta": 3,
+   "comentario": "Eles aparecem quando o sistema de eixos se move com o navio e não existem nas equações em eixos fixos na Terra.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.3, PDF 200"
+  },
+  {
+   "id": "man033-10",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a escolha da origem dos eixos móveis, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Para navios de superfície, é preferível a origem a meio comprimento, e não no centro de gravidade.",
+    "Uma razão é que a posição do centro de gravidade muda com a condição de carregamento.",
+    "No capítulo, admite-se que o LCG coincide com o LCB e com a seção de meio-navio."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "I, II e III são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas II e III são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: simplifica cálculos. II – verdadeira: é a segunda razão apresentada. III – verdadeira: hipótese declarada no texto.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.3, PDF 200"
+  },
+  {
+   "id": "man033-11",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São tipos de forças que atuam sobre o navio durante uma manobra, segundo o PNA, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "forças hidrodinâmicas no casco e apêndices.",
+    "forças hidrostáticas de restauração lateral.",
+    "forças externas, como rebocadores e thrusters.",
+    "forças ambientais de vento, ondas e correntes.",
+    "forças de reação inercial devidas à aceleração."
+   ],
+   "correta": 1,
+   "comentario": "São quatro tipos. No plano horizontal não há variações de empuxo que restaurem o navio.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.4 e item 3.2, b, PDF 200 e 202"
+  },
+  {
+   "id": "man033-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "As forças hidrodinâmicas dividem-se em duas categorias: as que surgem das velocidades do casco na água e as que surgem das acelerações. Chamam-se, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "forças de controle e de massa adicional.",
+    "forças centrífugas e de amortecimento.",
+    "forças de massa adicional e de amortecimento.",
+    "forças de amortecimento e de massa adicional.",
+    "forças de amortecimento e de d'Alembert."
+   ],
+   "correta": 3,
+   "comentario": "Velocidade: damping forces; aceleração: added mass forces. Forças e momentos de d'Alembert são as reações inerciais.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.4, PDF 200"
+  },
+  {
+   "id": "man033-13",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre o efeito do leme no giro, segundo o PNA.",
+   "afirmativas": [],
+   "opcoes": [
+    "O navio passa a assumir um ângulo de ataque em relação ao movimento.",
+    "Com o leme fixo, o giro estabiliza quando as forças e momentos se equilibram.",
+    "O leme produz um momento que muda a proa do navio.",
+    "A força do leme, sozinha, desloca o CG e produz o giro de forma direta.",
+    "As forças no casco causam, depois de algum tempo, deslocamento lateral do CG."
+   ],
+   "correta": 3,
+   "comentario": "O efeito do leme é indireto: ele gera momento e ângulo de ataque; são as forças hidrodinâmicas no casco que mudam a trajetória.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.4, PDF 200"
+  },
+  {
+   "id": "man033-14",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre forças ambientais e externas, classifique cada afirmativa como verdadeira (V) ou falsa (F) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A corrente é normalmente incorporada pela velocidade relativa entre o navio e a água.",
+    "(   ) As forças do vento são proporcionais à área acima d'água e ao quadrado da velocidade relativa.",
+    "(   ) Para a controlabilidade, as forças de onda de primeira ordem são em geral mais importantes que as de deriva.",
+    "(   ) Rebocadores e thrusters produzem forças efetivas em velocidades relativamente baixas."
+   ],
+   "opcoes": [
+    "V – F – F – V",
+    "F – V – V – V",
+    "F – V – F – V",
+    "V – V – V – V",
+    "V – V – F – V"
+   ],
+   "correta": 4,
+   "comentario": "1ª V: a corrente entra nas forças hidrodinâmicas, salvo estudos mais cuidadosos em águas restritas. 2ª V: dependem também da direção do vento em relação aos eixos do navio. 3ª F: as de deriva de segunda ordem são geralmente mais importantes; as de primeira ordem pesam no seakeeping e em mar de popa. 4ª V: são tratados como parcelas independentes.",
+   "fonte": "PNA Vol. III, Cap. IX, item 2.4, PDF 200–201"
+  },
+  {
+   "id": "man033-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o tipo de motion stability (estabilidade de movimento) à trajetória final após uma perturbação momentânea e assinale a sequência correta.\n(1) Straight-line (dinâmica)\n(2) Directional (direcional)\n(3) Positional (posicional)\n\n( ) Mesma direção e mesma posição transversal originais.\n( ) Reta, porém com direção alterada.\n( ) Mesma direção original, em posição diferente.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "1 – 3 – 2",
+    "2 – 1 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Straight-line (dinâmica): reta, porém com direção alterada. Directional (direcional): mesma direção original, em posição diferente. Positional (posicional): mesma direção e mesma posição transversal originais.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.1 e Fig. 3, PDF 201"
+  },
+  {
+   "id": "man033-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na Fig. 3 do PNA, os casos II e III são ambos de estabilidade direcional. O que distingue o caso III é que o navio:",
+   "afirmativas": [],
+   "opcoes": [
+    "mantém a reta, mas não a direção original.",
+    "retorna também à posição transversal original.",
+    "chega à trajetória final oscilando (índices complexos).",
+    "chega à trajetória final sem oscilar (índices reais).",
+    "depende de leme livre para recuperar a direção."
+   ],
+   "correta": 3,
+   "comentario": "No caso III a aproximação é suave, com índices de estabilidade reais; no caso II há oscilação, com índices complexos.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.1 e Fig. 3, PDF 201"
+  },
+  {
+   "id": "man033-17",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio mercante autopropulsado, em mar aberto e calmo, está com o leme fixo. No plano horizontal, a única estabilidade de movimento que ele pode possuir é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "de linha reta.",
+    "direcional com índices reais.",
+    "posicional.",
+    "posicional com índices complexos.",
+    "direcional."
+   ],
+   "correta": 0,
+   "comentario": "Não há no plano horizontal as variações de empuxo que estabilizam o plano vertical. Muitos navios nem sequer têm a estabilidade de linha reta, que é desejável, mas não obrigatória.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.2, b e c, PDF 202"
+  },
+  {
+   "id": "man033-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Um navio de superfície em mar calmo possui, no plano vertical e com controles fixos:",
+   "afirmativas": [],
+   "opcoes": [
+    "nenhuma estabilidade de movimento.",
+    "apenas estabilidade direcional.",
+    "estabilidade posicional.",
+    "apenas estabilidade em linha reta.",
+    "estabilidade somente com piloto automático."
+   ],
+   "correta": 2,
+   "comentario": "Forças e momentos hidrostáticos dão ao plano vertical a estabilidade do caso IV, que no plano horizontal exigiria controle atuando.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.2, a, PDF 202"
+  },
+  {
+   "id": "man033-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para linearizar as equações em torno do movimento reto a velocidade constante, o PNA usa a expansão de Taylor. Na condição de equilíbrio inicial, para um navio simétrico em relação ao plano xz, o único termo não nulo entre os abaixo é:",
+   "afirmativas": [],
+   "opcoes": [
+    "a velocidade longitudinal u1.",
+    "a aceleração angular ψ̈1.",
+    "a velocidade angular ψ̇1.",
+    "a aceleração longitudinal u̇1.",
+    "a velocidade lateral v1."
+   ],
+   "correta": 0,
+   "comentario": "u1 é igual à velocidade resultante V. Com número ímpar de hélices ou hélices de mesmo sentido, v1 não é necessariamente zero.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.3, PDF 202–203"
+  },
+  {
+   "id": "man033-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A derivada ∂Y/∂u (e também ∂Y/∂u̇) é considerada nula porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "o leme é mantido a meio durante o movimento.",
+    "a origem dos eixos está a meio comprimento.",
+    "o casco é simétrico em relação ao plano yz.",
+    "o casco é simétrico em relação ao plano xz.",
+    "a aceleração lateral é nula no equilíbrio."
+   ],
+   "correta": 3,
+   "comentario": "Variar a velocidade ou a aceleração avante não produz força transversal em formas simétricas em relação ao plano diametral (xz). Em relação ao plano yz os navios não são simétricos.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.3, PDF 203"
+  },
+  {
+   "id": "man033-21",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Para adimensionalizar as equações lineares, as equações de força são divididas por (ρ/2) ________ e a de momento por (ρ/2) ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "L³ V²; L⁵ V²",
+    "L² V; L³ V",
+    "L² V²; L⁴ V²",
+    "L² V²; L³ V²",
+    "L³ V²; L² V²"
+   ],
+   "correta": 3,
+   "comentario": "Forças: (ρ/2)L²V²; momentos: uma potência de L a mais.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.4, PDF 203"
+  },
+  {
+   "id": "man033-22",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio com L = 150 m navega a V = 6 m/s com razão de guinada r = 0,01 rad/s. A razão de guinada adimensional r' é:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,50.",
+    "0,0004.",
+    "0,25.",
+    "0,40.",
+    "0,04."
+   ],
+   "correta": 2,
+   "comentario": "r' = rL/V = 0,01 × 150 / 6 = 0,25.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.4, PDF 204"
+  },
+  {
+   "id": "man033-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A derivada Y'v̇, que se soma à massa nas equações lineares, é chamada de coeficiente de massa virtual e é:",
+   "afirmativas": [],
+   "opcoes": [
+    "positiva quando a popa domina.",
+    "nula em navios simétricos em xz.",
+    "sempre negativa.",
+    "de sinal incerto e pequena.",
+    "sempre positiva."
+   ],
+   "correta": 2,
+   "comentario": "Y opõe-se a uma aceleração v̇ positiva. É idêntica ao conceito de massa adicional. Pequenas e de sinal incerto são as derivadas acopladas Y'ṙ e N'v̇.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.4, PDF 204"
+  },
+  {
+   "id": "man033-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Nas equações (12), valem as aproximações usuais n'z = I'z − N'ṙ e Δ'y = Δ' − Y'v̇ iguais, respectivamente, a:",
+   "afirmativas": [],
+   "opcoes": [
+    "zero e 2 Δ'.",
+    "I'z / 2 e Δ' / 2.",
+    "I'z e Δ'.",
+    "2 I'z e Δ' / 2.",
+    "2 I'z e 2 Δ'."
+   ],
+   "correta": 4,
+   "comentario": "As inércias virtuais quase dobram a massa e o momento de inércia efetivos.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.5, eq. (12), PDF 205"
+  },
+  {
+   "id": "man033-25",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Pela convenção do PNA, para um navio com leme na popa, um ângulo de leme δR positivo corresponde a:",
+   "afirmativas": [],
+   "opcoes": [
+    "guinada para boreste.",
+    "deriva para boreste sem guinada.",
+    "guinada para bombordo.",
+    "leme a meio.",
+    "máquina atrás."
+   ],
+   "correta": 2,
+   "comentario": "A deflexão positiva corresponde a um giro para bombordo. É o oposto do que muitos esperam.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.5, PDF 205"
+  },
+  {
+   "id": "man033-26",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o PNA, após a deflexão do leme, o ângulo de ataque assumido pelo casco gera um momento Nv v que:",
+   "afirmativas": [],
+   "opcoes": [
+    "não influi no giro de um bom casco.",
+    "reduz à metade o momento do leme.",
+    "anula o momento do leme no regime.",
+    "só atua depois que o leme volta a meio.",
+    "aumenta muito o momento do leme."
+   ],
+   "correta": 4,
+   "comentario": "O casco bem projetado age como um fólio e o momento Nv v amplifica grandemente o do leme.",
+   "fonte": "PNA Vol. III, Cap. IX, item 3.5, PDF 205"
+  },
+  {
+   "id": "man033-27",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o PNA, as manobras definidas espiral, zigue-zague e curva de giro servem principalmente para determinar, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "estabilidade, controle e qualidades de giro.",
+    "controle, qualidades de giro e estabilidade.",
+    "controle, estabilidade e qualidades de giro.",
+    "estabilidade, qualidades de giro e controle.",
+    "qualidades de giro, controle e estabilidade."
+   ],
+   "correta": 0,
+   "comentario": "Espiral: características de estabilidade; zigue-zague: de controle; giro: qualidades de giro. Já caiu (2008, q. 61).",
+   "fonte": "PNA Vol. III, Cap. IX, item 5.2, PDF 212"
+  },
+  {
+   "id": "man033-28",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre as manobras de prova, de acordo com o PNA, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A Dieudonné spiral identifica as características de estabilidade direcional do navio.",
+    "O pull-out indica principalmente a qualidade do navio para realizar a curva de giro.",
+    "O Kempf overshoot indica a capacidade do leme de controlar o navio.",
+    "A curva de giro identifica as características de estabilidade direcional do navio."
+   ],
+   "opcoes": [
+    "Apenas I e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas I, III e IV são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: item 4.3. II – falsa: indica a estabilidade em rumo reto. III – verdadeira: item 5.3. IV – falsa: denota as qualidades de giro. Tema já caiu (2011, q. 1).",
+   "fonte": "PNA Vol. III, Cap. IX, itens 4.3, 4.4, 5.2 e 5.3, PDF 208 e 211–212"
+  },
+  {
+   "id": "man033-29",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Na Dieudonné spiral descrita pelo PNA, o leme é levado a cerca de ________ e depois reduzido em pequenos passos de cerca de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "15°; 1°",
+    "15°; 5°",
+    "20°; 10°",
+    "35°; 5°",
+    "25°; 10°"
+   ],
+   "correta": 1,
+   "comentario": "Cerca de 15 graus, mantido até a razão de guinada ficar constante por cerca de 1 minuto, e reduções de cerca de 5 graus.",
+   "fonte": "PNA Vol. III, Cap. IX, item 4.3, PDF 208"
+  },
+  {
+   "id": "man033-30",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na curva espiral de um navio instável, a altura e a largura do laço de histerese medem:",
+   "afirmativas": [],
+   "opcoes": [
+    "o diâmetro tático do navio.",
+    "o grau de instabilidade do navio.",
+    "o ângulo de banda no giro.",
+    "a eficiência da máquina do leme.",
+    "a capacidade de parada do navio."
+   ],
+   "correta": 1,
+   "comentario": "Quanto maior o laço, mais instável o navio.",
+   "fonte": "PNA Vol. III, Cap. IX, item 4.3, PDF 208"
+  },
+  {
+   "id": "man033-31",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para a prova de estabilidade de um submarino no plano vertical, onde a espiral não pode ser feita, o PNA indica o:",
+   "afirmativas": [],
+   "opcoes": [
+    "pull-out test.",
+    "turning test.",
+    "meander test.",
+    "zigzag test.",
+    "reverse spiral test."
+   ],
+   "correta": 2,
+   "comentario": "Os lemes horizontais de ré são defletidos por pouco tempo e voltam ao neutro: oscilação que decai indica estabilidade direcional.",
+   "fonte": "PNA Vol. III, Cap. IX, item 4.3, PDF 210"
+  },
+  {
+   "id": "man033-32",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre a Bech reverse spiral (espiral reversa).",
+   "afirmativas": [],
+   "opcoes": [
+    "Em navios estáveis, dá resultado semelhante ao da espiral direta.",
+    "É conduzida com o leme fixo, medindo-se a razão de guinada resultante.",
+    "Requer razão-giro calibrada e indicador de leme preciso.",
+    "Mede-se o ângulo médio de leme para manter uma razão de guinada.",
+    "Os pontos da curva podem ser levantados em qualquer ordem."
+   ],
+   "correta": 1,
+   "comentario": "Na reversa fixa-se a razão de guinada e mede-se o leme; por isso a prova deixa de ser com controles fixos.",
+   "fonte": "PNA Vol. III, Cap. IX, item 4.4, PDF 210–211"
+  },
+  {
+   "id": "man033-33",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Num pull-out feito por ambos os bordos, a razão de guinada decaiu para zero nos dois lados após o leme voltar a meio. Conclui-se que o navio é:",
+   "afirmativas": [],
+   "opcoes": [
+    "direcionalmente estável, com leme fixo.",
+    "posicionalmente estável.",
+    "moderadamente instável.",
+    "instável apenas para boreste.",
+    "estável em linha reta."
+   ],
+   "correta": 4,
+   "comentario": "Decaimento a zero nos dois bordos indica estabilidade; uma razão residual indica instabilidade moderada. No plano horizontal, o leme fixo não dá estabilidade direcional nem posicional.",
+   "fonte": "PNA Vol. III, Cap. IX, item 4.4 e item 3.2, PDF 211 e 202"
+  }
+ ]
+}

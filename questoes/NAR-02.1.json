@@ -1,0 +1,482 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-02.1",
+ "titulo": "Nayak, Cap. 5, Entering Pilotage Waters: águas confinadas, verificações antes do canal e entrada no canal",
+ "fonte_geral": "Nayak, Theory and Practices of Marine Pilotage, 2ª ed., Cap. 5 (PDF 65–80)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar021-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo Nayak, o ponto de embarque do prático é uma conjuntura crítica porque, nele, o comandante:",
+   "afirmativas": [],
+   "opcoes": [
+    "ainda pode recusar o prático e manter a segurança do navio.",
+    "já não pode abortar a passagem, pois está dentro do canal.",
+    "transfere ao prático a responsabilidade legal pelo navio.",
+    "deve assinar o plano antes de qualquer troca de informações.",
+    "perde definitivamente o comando em favor do prático embarcado."
+   ],
+   "correta": 0,
+   "comentario": "Só prossegue quando satisfeito com o plano e os recursos; o prático atua como assessor.",
+   "fonte": "Nayak, Marine Pilotage, introdução, PDF 65"
+  },
+  {
+   "id": "nar021-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a folga (clearance) à grandeza que a mede, segundo o autor, e assinale a sequência correta.\n(1) Longitudinal\n(2) Athwartship (transversal)\n(3) Under keel (abaixo da quilha)\n(4) Headroom (vertical acima)\n\n( ) Folga relativa ao air draft (calado aéreo).\n( ) UKC em metros.\n( ) Velocidade proa-popa (GPS no fundo).\n( ) Set (caimento em graus) e deriva.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1 – 4",
+    "4 – 3 – 1 – 2",
+    "4 – 2 – 1 – 3",
+    "4 – 1 – 2 – 3",
+    "1 – 4 – 2 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Longitudinal: velocidade proa-popa (GPS no fundo). Athwartship (transversal): set (caimento em graus) e deriva. Under keel (abaixo da quilha): uKC em metros. Headroom (vertical acima): folga relativa ao air draft (calado aéreo).",
+   "fonte": "Nayak, Marine Pilotage, item 1, PDF 66"
+  },
+  {
+   "id": "nar021-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Dentro dos limites do porto, a folga que em geral constitui o elemento mais restritivo é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "de proa em relação a navios.",
+    "longitudinal (fore and aft).",
+    "de popa em relação a terra.",
+    "vertical acima (headroom).",
+    "transversal (athwartship)."
+   ],
+   "correta": 4,
+   "comentario": "A longitudinal é a maior componente.",
+   "fonte": "Nayak, Marine Pilotage, item 1, PDF 66"
+  },
+  {
+   "id": "nar021-04",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São efeitos de águas rasas sobre a manobra citados no capítulo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "smelling ground (o navio \"sente o fundo\").",
+    "aumento da capacidade de guinada e de parada.",
+    "sluggishness (respostas lentas).",
+    "bank effects (efeitos de margem).",
+    "squat e canal effect (efeito de canal)."
+   ],
+   "correta": 1,
+   "comentario": "A capacidade de guinar e de parar diminui.",
+   "fonte": "Nayak, Marine Pilotage, item 2, PDF 66–67"
+  },
+  {
+   "id": "nar021-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Comparadas ao vento, a velocidade e a direção das correntes em águas confinadas são:",
+   "afirmativas": [],
+   "opcoes": [
+    "bem mais fáceis de prever.",
+    "irrelevantes para a manobra.",
+    "relativamente imprevisíveis.",
+    "constantes ao longo do canal.",
+    "menos importantes que em mar aberto."
+   ],
+   "correta": 2,
+   "comentario": "Topografia, estreitos, marés, chuvas e obras alteram a corrente.",
+   "fonte": "Nayak, Marine Pilotage, item 6, PDF 67"
+  },
+  {
+   "id": "nar021-06",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre os abort points (pontos de abortar).",
+   "afirmativas": [],
+   "opcoes": [
+    "Marcam o limite para voltar sem auxílio externo.",
+    "Antes deles, comandante ou prático podem abortar a passagem.",
+    "Depois deles, segue-se ao destino administrando os riscos.",
+    "Devem estar bem assinalados nas cartas.",
+    "Após o ponto, o navio ainda pode retornar livremente ao mar."
+   ],
+   "correta": 4,
+   "comentario": "Passado o abort point, o navio não pode inverter o rumo sem ajuda.",
+   "fonte": "Nayak, Marine Pilotage, Key factors, item 2, PDF 69"
+  },
+  {
+   "id": "nar021-07",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio precisa manter reserva de máquina em um trecho crítico. Segundo o autor, é preferível navegar a 2 nós em vez de 3–4 nós porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "o leme passa a ser mais eficaz sem qualquer ordem de máquina.",
+    "o efeito da corrente deixa de atuar sobre o casco.",
+    "os rebocadores só conseguem operar abaixo de 2 nós.",
+    "pode-se usar ordens de máquina mais altas por curto tempo.",
+    "o squat desaparece completamente abaixo de 3 nós."
+   ],
+   "correta": 3,
+   "comentario": "A mais velocidade, não sobra margem para usar a máquina sem ganhar seguimento demais.",
+   "fonte": "Nayak, Marine Pilotage, Key factors, item 3, PDF 69–70"
+  },
+  {
+   "id": "nar021-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto às fontes de informação sobre o movimento do navio nos limites do porto, Nayak considera:",
+   "afirmativas": [],
+   "opcoes": [
+    "os auxílios visuais os melhores; o eletrônico serve de comparação.",
+    "que o eletrônico não tem atraso relevante na informação.",
+    "o eletrônico o principal; a observação visual serve de reserva.",
+    "que referências em terra são raras dentro dos portos.",
+    "que os dois têm o mesmo atraso e podem ser usados sozinhos."
+   ],
+   "correta": 0,
+   "comentario": "A informação eletrônica tem atraso crítico.",
+   "fonte": "Nayak, Marine Pilotage, Key factors, itens 4 e 5, PDF 70"
+  },
+  {
+   "id": "nar021-09",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Estão na lista de verificações antes de entrar no canal de acesso, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a desobstrução e o espaço do berço.",
+    "os outros movimentos no porto e no canal.",
+    "a conferência do manifesto de carga do navio.",
+    "as referências físicas visíveis ao prático.",
+    "o número e a potência dos rebocadores."
+   ],
+   "correta": 2,
+   "comentario": "A lista tem 11 itens operacionais; manifesto não está entre eles.",
+   "fonte": "Nayak, Marine Pilotage, Checks prior entry, PDF 71–76"
+  },
+  {
+   "id": "nar021-10",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Sem normas locais, a potência total de rebocadores (t), com vento de 10 m/s, é estimada por 0,075 × DWT^0,6, sendo 1 t equivalente a 100 HP. Para 100.000 DWT (100.000^0,6 = 1.000), obtém-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "750 t, ou 75.000 HP.",
+    "7,5 t, ou 750 HP.",
+    "75 t, ou 750 HP.",
+    "75 t, ou 7.500 HP.",
+    "60 t, ou 6.000 HP."
+   ],
+   "correta": 3,
+   "comentario": "0,075 × 1.000 = 75 t. O prático decide no local.",
+   "fonte": "Nayak, Marine Pilotage, item 2, PDF 72"
+  },
+  {
+   "id": "nar021-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Navegando em canal sem rebocadores, sob vento, é muito importante o prático saber se consegue manter o rumo com ângulo de leme máximo de:",
+   "afirmativas": [],
+   "opcoes": [
+    "30º.",
+    "15º.",
+    "20º.",
+    "45º.",
+    "60º."
+   ],
+   "correta": 0,
+   "comentario": "Caso contrário, o uso de rebocador torna-se inevitável.",
+   "fonte": "Nayak, Marine Pilotage, item 4, PDF 72"
+  },
+  {
+   "id": "nar021-12",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Segundo a figura de capacidade de manter o rumo, quando a razão entre a velocidade do ________ e a do ________ excede ________, surge uma região de ângulos relativos em que o rumo não pode ser mantido.",
+   "afirmativas": [],
+   "opcoes": [
+    "vento; navio; 7,3",
+    "vento; navio; 1,7",
+    "navio; vento; 4,5",
+    "navio; vento; 3,7",
+    "vento; navio; 3,7"
+   ],
+   "correta": 4,
+   "comentario": "Exemplo do texto: navio a 4 nós e vento de 16 nós entre 45º e 135º.",
+   "fonte": "Nayak, Marine Pilotage, item 4, PDF 73–74"
+  },
+  {
+   "id": "nar021-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Vento relativo pela bochecha de boreste: o ponto de aplicação da força do vento (W) está avante de G. O momento do vento tende a girar a proa para:",
+   "afirmativas": [],
+   "opcoes": [
+    "barlavento (boreste).",
+    "boreste, qualquer que seja a posição de W.",
+    "sotavento (bombordo).",
+    "o mesmo bordo do momento da resistência da água.",
+    "nenhum bordo, pois W coincide com G."
+   ],
+   "correta": 2,
+   "comentario": "O momento da resistência da água (R avante de W) tende a girar para barlavento.",
+   "fonte": "Nayak, Marine Pilotage, item 4, PDF 72"
+  },
+  {
+   "id": "nar021-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um prático avalia que o set observado é maior que o set tolerável máximo do canal para o navio. O correto é:",
+   "afirmativas": [],
+   "opcoes": [
+    "entrar reduzindo a máquina ao mínimo.",
+    "entrar e corrigir somente com o ECDIS.",
+    "não tentar entrar no canal.",
+    "entrar junto à margem de sotavento.",
+    "entrar mantendo a proa no eixo do canal."
+   ],
+   "correta": 2,
+   "comentario": "Proa e popa tocariam as bordas do canal.",
+   "fonte": "Nayak, Marine Pilotage, item 5, PDF 74"
+  },
+  {
+   "id": "nar021-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe a área ao valor de UKC/d (calado) sugerido pelo ICORELS e assinale a sequência correta.\n(1) Mar aberto exposto a vagalhão, alta velocidade\n(2) Canal menos exposto a vagalhão\n(3) Área de manobra e atracação protegida\n(4) Área de espera exposta a forte vagalhão\n\n( ) 0,20.\n( ) 0,07.\n( ) 0,15.\n( ) 0,10.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3 – 4",
+    "4 – 3 – 2 – 1",
+    "3 – 4 – 2 – 1",
+    "1 – 3 – 4 – 2",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Mar aberto exposto a vagalhão, alta velocidade: 0,20. Canal menos exposto a vagalhão: 0,10. Área de manobra e atracação protegida: 0,07. Área de espera exposta a forte vagalhão: 0,15.",
+   "fonte": "Nayak, Marine Pilotage, item 6, PDF 75"
+  },
+  {
+   "id": "nar021-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na falta de informação específica em contrário, a regra prática do autor para UKC de 1,5 m é velocidade segura limite de:",
+   "afirmativas": [],
+   "opcoes": [
+    "9 nós.",
+    "10 nós.",
+    "12 nós.",
+    "6 nós.",
+    "3 nós."
+   ],
+   "correta": 3,
+   "comentario": "Rule of thumb do item 6.",
+   "fonte": "Nayak, Marine Pilotage, item 6, PDF 75"
+  },
+  {
+   "id": "nar021-17",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Navio de LOA 200 m e calado de chegada 12,0 m. Considerando sinkage de 0,2% do LOA e squat calculado de 0,6 m, o calado máximo em movimento é:",
+   "afirmativas": [],
+   "opcoes": [
+    "12,8 m.",
+    "13,0 m.",
+    "14,4 m.",
+    "13,6 m.",
+    "12,6 m."
+   ],
+   "correta": 1,
+   "comentario": "12,0 + 0,4 + 0,6 = 13,0 m.",
+   "fonte": "Nayak, Marine Pilotage, item 7, PDF 75"
+  },
+  {
+   "id": "nar021-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Quanto à incerteza das profundidades cartográficas, o erro admissível indicado é de até:",
+   "afirmativas": [],
+   "opcoes": [
+    "0,3 m até 20 m e 1,0 m entre 20 e 100 m.",
+    "1,0 m até 20 m e 0,3 m entre 20 e 100 m.",
+    "0,3 m até 100 m, em qualquer área.",
+    "0,1 m até 20 m e 0,5 m entre 20 e 100 m.",
+    "0,5 m até 20 m e 2,0 m entre 20 e 100 m."
+   ],
+   "correta": 0,
+   "comentario": "Usado no cálculo da profundidade mínima requerida.",
+   "fonte": "Nayak, Marine Pilotage, item 7, PDF 75"
+  },
+  {
+   "id": "nar021-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "As marcas de referência escolhidas pelo prático não estão visíveis por causa de neblina. Segundo o autor, o prático:",
+   "afirmativas": [],
+   "opcoes": [
+    "busca outras referências e pode considerar abortar o movimento.",
+    "deve fundear imediatamente no eixo do canal de acesso.",
+    "prossegue com a mesma velocidade, confiando apenas no plano.",
+    "aumenta a velocidade para sair logo da neblina.",
+    "transfere ao comandante a condução da manobra."
+   ],
+   "correta": 0,
+   "comentario": "Item 10 das verificações.",
+   "fonte": "Nayak, Marine Pilotage, item 10, PDF 76"
+  },
+  {
+   "id": "nar021-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Antes de entrar no canal, se a situação permitir, o navio deve estar alinhado com o eixo a uma distância de:",
+   "afirmativas": [],
+   "opcoes": [
+    "meio comprimento do navio.",
+    "1 a 2 comprimentos do navio.",
+    "4 a 5 comprimentos do navio.",
+    "1 a 2 amarras, em qualquer caso.",
+    "8 a 10 comprimentos do navio."
+   ],
+   "correta": 2,
+   "comentario": "Depois de alinhado, pode ganhar velocidade.",
+   "fonte": "Nayak, Marine Pilotage, Entering the Channel, item a, PDF 76"
+  },
+  {
+   "id": "nar021-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A área próxima à entrada do canal onde se determina o efeito das forças externas e se aplicam correções é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "bacia de evolução do porto.",
+    "CEMA (Channel Entry Management Area).",
+    "blue margin (margem azul) do canal.",
+    "zona de abort point do canal interno.",
+    "área de fundeio de contingência."
+   ],
+   "correta": 1,
+   "comentario": "Permite estimar corrente e vento antes de entrar.",
+   "fonte": "Nayak, Marine Pilotage, item a, CEMA, PDF 77"
+  },
+  {
+   "id": "nar021-22",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Ordene a entrada preferencial no canal.\n(1) 1º passo\n(2) 2º passo\n(3) 3º passo\n(4) 4º passo\n\n( ) Já dentro dos limites, ajustar o rumo para trazer o navio ao eixo.\n( ) Entrar em ângulo agudo, de no máximo 5º a 15º.\n( ) A 1–2 amarras da linha de boias, reduzir o ângulo.\n( ) Aproximar-se em ângulo aberto, quando longe do canal.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3 – 4",
+    "3 – 4 – 2 – 1",
+    "4 – 2 – 3 – 1",
+    "4 – 3 – 1 – 2",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Sequência do item a.",
+   "fonte": "Nayak, Marine Pilotage, item a, PDF 78"
+  },
+  {
+   "id": "nar021-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O desdobrar gradual do canal diante do prático, observado pela mudança de aspecto das boias, é chamado pelo autor de:",
+   "afirmativas": [],
+   "opcoes": [
+    "bank cushion (almofada de margem).",
+    "parallel indexing (indexação paralela).",
+    "bow kissing the buoys (proa beijando as boias).",
+    "opening of buoys (abertura das boias).",
+    "skewed view (visão distorcida)."
+   ],
+   "correta": 3,
+   "comentario": "Item b.",
+   "fonte": "Nayak, Marine Pilotage, item b, PDF 79"
+  },
+  {
+   "id": "nar021-24",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Com vento e corrente de través, um navegante centra o navio apenas pela simetria das boias. O risco é:",
+   "afirmativas": [],
+   "opcoes": [
+    "ficar exatamente no eixo, pois as boias não se movem.",
+    "ficar fora do eixo, pois o canal visual está deslocado.",
+    "ver o canal estreitado, pois as boias se aproximam entre si.",
+    "perder o sinal do GPS pela inclinação das boias.",
+    "ver as boias 200 a 300 m fora de posição em ambos os lados."
+   ],
+   "correta": 1,
+   "comentario": "As boias podem deslocar-se 20 a 30 m para sotavento, deslocando o canal aparente.",
+   "fonte": "Nayak, Marine Pilotage, item c, PDF 79–80"
+  },
+  {
+   "id": "nar021-25",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre as águas confinadas, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Normalmente dragam-se os portos com UKC de 1 a 2 m para o maior navio esperado.",
+    "(   ) O aumento de velocidade em águas rasas reduz o UKC efetivo pelo squat.",
+    "(   ) Fundo de rocha facilita o desencalhe em comparação com lama.",
+    "(   ) Fundeadouros de contingência devem ser marcados na rota."
+   ],
+   "opcoes": [
+    "V – V – F – V",
+    "F – V – V – V",
+    "V – V – V – F",
+    "V – V – F – F",
+    "F – V – F – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V: item 8. 2ª V: item 3. 3ª F: lama e areia mole favorecem a reflutuação. 4ª V: nem todo ponto serve para fundear.",
+   "fonte": "Nayak, Marine Pilotage, itens 3, 8, 9 e 12, PDF 67–70"
+  },
+  {
+   "id": "nar021-26",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Calado máximo calculado de 15,0 m, margem para erro cartográfico de 0,3 m e UKC de 10% do calado máximo. A profundidade mínima requerida é:",
+   "afirmativas": [],
+   "opcoes": [
+    "17,3 m.",
+    "16,3 m.",
+    "15,8 m.",
+    "16,5 m.",
+    "16,8 m."
+   ],
+   "correta": 4,
+   "comentario": "15,0 + 0,3 + 1,5 = 16,8 m.",
+   "fonte": "Nayak, Marine Pilotage, item 7, PDF 75"
+  }
+ ]
+}

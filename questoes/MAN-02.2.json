@@ -1,0 +1,361 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-02.2",
+ "titulo": "Desenvolvimento da guinada, série de Taylor e significado físico das derivadas",
+ "fonte_geral": "Santos, A manobrabilidade do navio no século 21, Cap. 3 (itens 3.3 a 3.5)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man022-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Com um ângulo de deriva ainda muito pequeno, logo após o leme induzir a guinada, o momento que principalmente faz o navio começar a guinar é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o momento de inércia adicional.",
+    "o momento do arrasto cruzado nas extremidades.",
+    "o momento de Munk.",
+    "o momento da sustentação no centro de pressão do casco.",
+    "o momento viscoso de amortecimento."
+   ],
+   "correta": 2,
+   "comentario": "Com β pequeno, a sustentação do casco ainda é pequena.",
+   "fonte": "Santos, item 3.3, PDF 35"
+  },
+  {
+   "id": "man022-02",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Conforme a guinada se desenvolve e o ângulo de deriva cresce, o efeito do leme (flape) tende a:",
+   "afirmativas": [],
+   "opcoes": [
+    "dobrar, porque a esteira acelera o fluxo no leme.",
+    "aumentar, porque seu ângulo de ataque cresce.",
+    "manter-se, pois depende apenas do ângulo da cana.",
+    "diminuir, porque seu ângulo de ataque se reduz.",
+    "inverter-se, passando a se opor totalmente à guinada."
+   ],
+   "correta": 3,
+   "comentario": "Item 3.3.",
+   "fonte": "Santos, item 3.3, PDF 35"
+  },
+  {
+   "id": "man022-03",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Entram em equilíbrio quando a trajetória do navio se torna um círculo de giro constante, EXCETO o momento:",
+   "afirmativas": [],
+   "opcoes": [
+    "de Munk.",
+    "da força de sustentação do casco.",
+    "da força gerada pelo leme.",
+    "da resistência longitudinal na popa.",
+    "de amortecimento das forças viscosas."
+   ],
+   "correta": 3,
+   "comentario": "Item 3.3: Munk, sustentação, leme e amortecimento viscoso.",
+   "fonte": "Santos, item 3.3, PDF 35"
+  },
+  {
+   "id": "man022-04",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre os momentos que se opõem à guinada desde o início, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Um deles é a resistência à aceleração (momento de inércia adicional).",
+    "Outro resulta de efeitos viscosos, como separação e descolamento de vórtices.",
+    "São os momentos de cálculo mais simples de todo o conjunto.",
+    "O momento de Munk é um dos que se opõem à guinada."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas II é verdadeira."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: item 3.3. II – verdadeira: item 3.3. III – falsa: são de definição e cálculo mais difíceis. IV – falsa: o momento de Munk favorece a guinada.",
+   "fonte": "Santos, item 3.3, PDF 35"
+  },
+  {
+   "id": "man022-05",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "As forças hidrodinâmicas sobre casco e apêndices são função das seguintes variáveis, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "da velocidade do navio no meio.",
+    "da rotação do eixo propulsor.",
+    "da força do vento no costado.",
+    "da deflexão aplicada ao leme.",
+    "da aceleração do navio no meio."
+   ],
+   "correta": 2,
+   "comentario": "Vento, correntes e ondas são forças ambientais, categoria separada.",
+   "fonte": "Santos, item 3.4, PDF 36"
+  },
+  {
+   "id": "man022-06",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada termo da equação de movimento aos exemplos e assinale a sequência correta.\n(1) Forças ambientais\n(2) Forças externas\n(3) Forças de reação inercial\n\n( ) Vento, correntes e ondas.\n( ) Causadas pela aceleração do navio.\n( ) Rebocadores e impelidores.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "1 – 3 – 2",
+    "3 – 1 – 2"
+   ],
+   "correta": 3,
+   "comentario": "Item 3.4.",
+   "fonte": "Santos, item 3.4, PDF 36"
+  },
+  {
+   "id": "man022-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "As forças hidrodinâmicas nascidas da velocidade do casco são as de ________; as nascidas da aceleração, as associadas à ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "restauração; massa adicional",
+    "amortecimento; massa adicional",
+    "amortecimento; restauração",
+    "sustentação; resistência friccional",
+    "massa adicional; sustentação"
+   ],
+   "correta": 1,
+   "comentario": "Item 3.4.",
+   "fonte": "Santos, item 3.4, PDF 36"
+  },
+  {
+   "id": "man022-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em navios de alta velocidade, a representação correta das equações de manobra geralmente exige incluir, além de surge, sway e yaw:",
+   "afirmativas": [],
+   "opcoes": [
+    "o trim estático.",
+    "a deriva pelo vento (leeway).",
+    "o afundamento (heave).",
+    "o arfagem (pitch).",
+    "o adernamento (roll)."
+   ],
+   "correta": 4,
+   "comentario": "Item 3.4.",
+   "fonte": "Santos, item 3.4, PDF 36"
+  },
+  {
+   "id": "man022-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A expansão em série de Taylor até a terceira ordem é suficiente para analisar movimentos de cascos com número de Froude:",
+   "afirmativas": [],
+   "opcoes": [
+    "abaixo de 0,3.",
+    "abaixo de 0,1.",
+    "abaixo de 0,25.",
+    "acima de 0,3.",
+    "entre 0,5 e 1,0."
+   ],
+   "correta": 0,
+   "comentario": "Item 3.4.1. Não confundir com Fn < 0,25 (corpo duplo) e < 0,1 (escoamento cruzado).",
+   "fonte": "Santos, item 3.4.1, PDF 37"
+  },
+  {
+   "id": "man022-10",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada hipótese simplificadora ao que ela produz e assinale a sequência correta.\n(1) Dependência linear com a aceleração\n(2) Ausência de acoplamento entre velocidade e aceleração\n(3) Simetria boreste–bombordo\n\n( ) Anula termos de X lineares em v e em r.\n( ) Anula termos de aceleração de segunda e terceira ordens.\n( ) Anula termos que combinam as duas grandezas.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "1 – 2 – 3",
+    "3 – 1 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Dependência linear com a aceleração: anula termos de aceleração de segunda e terceira ordens. Ausência de acoplamento entre velocidade e aceleração: anula termos que combinam as duas grandezas. Simetria boreste–bombordo: anula termos de X lineares em v e em r.",
+   "fonte": "Santos, item 3.4.1, PDF 37–38"
+  },
+  {
+   "id": "man022-11",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre a paridade das funções, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A força longitudinal X é função par da velocidade lateral v.",
+    "(   ) A força lateral Y é função ímpar de v.",
+    "(   ) O momento de guinada N é função par de v.",
+    "(   ) Mudando o ângulo de deriva de β para −β, a força longitudinal se mantém e Y e N se invertem."
+   ],
+   "opcoes": [
+    "F – V – V – V",
+    "F – F – F – V",
+    "V – V – F – V",
+    "V – V – F – F",
+    "F – V – F – F"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: item 3.4.1. 2ª V: item 3.4.2. 3ª F: N é função ÍMPAR de v. 4ª V: item 3.4.1.",
+   "fonte": "Santos, itens 3.4.1 a 3.4.3, PDF 37–40"
+  },
+  {
+   "id": "man022-12",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Navio avante com razão de guinada positiva (+r), origem a meio-navio. As contribuições de proa e popa são:",
+   "afirmativas": [],
+   "opcoes": [
+    "ambas somam para uma grande força Y negativa.",
+    "ambas somam para um grande momento N negativo.",
+    "opostas, gerando um momento N positivo.",
+    "nulas, pois r só afeta a força longitudinal X.",
+    "opostas, anulando o momento N resultante."
+   ],
+   "correta": 1,
+   "comentario": "A proa gera Y negativa e N negativo; a popa, Y positiva e N negativo.",
+   "fonte": "Santos, item 3.4.3, PDF 41"
+  },
+  {
+   "id": "man022-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Por que não se anulam os termos cruzados entre as variáveis de sway e de yaw?",
+   "afirmativas": [],
+   "opcoes": [
+    "Porque o casco usual não é simétrico em relação ao plano yz.",
+    "Porque o leme introduz acoplamento apenas quando há banda.",
+    "Porque o número de Froude é sempre superior a 0,3.",
+    "Porque o casco usual não é simétrico em relação ao plano xz.",
+    "Porque a aceleração depende não linearmente da força."
+   ],
+   "correta": 0,
+   "comentario": "Há simetria BE–BB (plano xz), mas não proa–popa (plano yz).",
+   "fonte": "Santos, itens 3.4.2 e 3.4.3, PDF 40–41"
+  },
+  {
+   "id": "man022-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na notação adotada em 1952 pela SNAME, a derivada Xu representa:",
+   "afirmativas": [],
+   "opcoes": [
+    "a força X no instante inicial de equilíbrio.",
+    "a derivada parcial da força X em relação a u.",
+    "a derivada da velocidade u em relação ao tempo.",
+    "o coeficiente de arrasto adimensional em X.",
+    "a massa adicional na direção longitudinal."
+   ],
+   "correta": 1,
+   "comentario": "Item 3.4.1.",
+   "fonte": "Santos, item 3.4.1, PDF 37"
+  },
+  {
+   "id": "man022-15",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Com ângulo de deriva zero e velocidade constante, a força hidrodinâmica Xhid corresponde:",
+   "afirmativas": [],
+   "opcoes": [
+    "à resistência do casco naquela velocidade.",
+    "ao empuxo líquido do propulsor.",
+    "à sustentação máxima da asa-casco.",
+    "ao arrasto induzido pelo leme.",
+    "à massa virtual longitudinal do navio."
+   ],
+   "correta": 0,
+   "comentario": "Pode ser obtida da curva do coeficiente de resistência total.",
+   "fonte": "Santos, item 3.5.1, PDF 41"
+  },
+  {
+   "id": "man022-16",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada derivada ao seu significado e assinale a sequência correta.\n(1) Xu̇ (X ponto u)\n(2) Yv̇ (Y ponto v)\n(3) Nṙ (N ponto r)\n(4) Yv\n\n( ) Massa adicional na direção longitudinal.\n( ) Massa adicional na direção lateral.\n( ) Efeito da velocidade lateral na sustentação do casco.\n( ) Momento de inércia adicional em torno do eixo z.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 2 – 3 – 1",
+    "3 – 2 – 4 – 1",
+    "3 – 4 – 1 – 2",
+    "2 – 1 – 3 – 4",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 4,
+   "comentario": "Xu̇ (X ponto u): massa adicional na direção longitudinal. Yv̇ (Y ponto v): massa adicional na direção lateral. Nṙ (N ponto r): momento de inércia adicional em torno do eixo z. Yv: efeito da velocidade lateral na sustentação do casco.",
+   "fonte": "Santos, itens 3.5.1 a 3.5.3, PDF 41–42"
+  },
+  {
+   "id": "man022-17",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a massa adicional.",
+   "afirmativas": [],
+   "opcoes": [
+    "Só existe em fluido viscoso e atua mesmo com velocidade constante.",
+    "Nasce da aceleração do corpo no fluido.",
+    "Sempre se opõe ao movimento acelerado.",
+    "Faz a força para acelerar o corpo superar massa vezes aceleração.",
+    "Somada à massa do navio, forma a massa virtual."
+   ],
+   "correta": 0,
+   "comentario": "Existe mesmo em fluido ideal e está ligada à ACELERAÇÃO.",
+   "fonte": "Santos, item 3.5.1, PDF 41"
+  },
+  {
+   "id": "man022-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a derivada Yv, é correto afirmar que:",
+   "afirmativas": [],
+   "opcoes": [
+    "muda de sinal conforme o bordo da guinada.",
+    "é sempre negativa.",
+    "é nula em navios simétricos BE–BB.",
+    "é um termo de massa adicional.",
+    "é sempre positiva."
+   ],
+   "correta": 1,
+   "comentario": "A força lateral se opõe à velocidade lateral e cresce com o ângulo de deriva.",
+   "fonte": "Santos, item 3.5.2, PDF 42"
+  },
+  {
+   "id": "man022-19",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "São termos ________ de inércia adicional as derivadas Yṙ e ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "puros; Nṙ",
+    "viscosos; Nv̇",
+    "puros; Xu̇",
+    "acoplados; Nv̇",
+    "acoplados; Nv"
+   ],
+   "correta": 3,
+   "comentario": "Item 3.5: Yṙ liga força lateral à aceleração angular; Nv̇, momento à aceleração lateral.",
+   "fonte": "Santos, itens 3.5.2 e 3.5.3, PDF 42"
+  }
+ ]
+}

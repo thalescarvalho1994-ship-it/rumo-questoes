@@ -1,0 +1,374 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-03.2",
+ "titulo": "Nv, Yr e Nr; geometria e estabilidade; espirais direta e reversa, pull-out e critérios IMO",
+ "fonte_geral": "Santos, A manobrabilidade do navio no século 21, Cap. 4 (PDF 62–73)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man032-01",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "A derivada Nv resulta do momento da ________ no centro de pressão lateral, de efeito estabilizador em navio bem construído, e do ________, potencial e desestabilizador.",
+   "afirmativas": [],
+   "opcoes": [
+    "força de massa adicional; momento viscoso",
+    "força centrífuga; momento de inércia",
+    "resistência friccional; momento de Munk",
+    "força de sustentação; momento do leme",
+    "força de sustentação; momento de Munk"
+   ],
+   "correta": 4,
+   "comentario": "Item 4.7.3.2.",
+   "fonte": "Santos, item 4.7.3.2, PDF 62–63"
+  },
+  {
+   "id": "man032-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Em um navio bem construído, a posição xp do centro de resistência lateral (positiva para vante, a partir do meio) é:",
+   "afirmativas": [],
+   "opcoes": [
+    "negativa, cerca de 0,5 L.",
+    "positiva, cerca de 0,1 L.",
+    "pequena e negativa, cerca de 0,1 L.",
+    "grande e positiva, cerca de 0,4 L.",
+    "nula, coincidindo com o centro do navio."
+   ],
+   "correta": 2,
+   "comentario": "Proas cheias ou bulbo podem levar xp mais para vante.",
+   "fonte": "Santos, item 4.7.3.2.1, PDF 62"
+  },
+  {
+   "id": "man032-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Considerando as contribuições de proa e popa, associe cada derivada ao seu sinal e assinale a sequência correta.\n(1) Yv'\n(2) Yr'\n(3) Nv'\n\n( ) Negativa se a proa dominar; positiva se a popa dominar.\n( ) Sempre negativa.\n( ) Contribuições competem; negativa se a proa dominar.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3",
+    "1 – 3 – 2",
+    "3 – 1 – 2",
+    "2 – 3 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Yv': sempre negativa. Yr': negativa se a proa dominar; positiva se a popa dominar. Nv': contribuições competem; negativa se a proa dominar. Nr' também é sempre negativa.",
+   "fonte": "Santos, item 4.7.4, PDF 64"
+  },
+  {
+   "id": "man032-04",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um projetista propõe um navio extremamente estável em linha reta, tornando Nv' muito positivo. Segundo Santos, o ideal é:",
+   "afirmativas": [],
+   "opcoes": [
+    "estabilidade posicional, obtida somente pela forma do casco.",
+    "grande instabilidade, para que o leme trabalhe constantemente.",
+    "estabilidade moderada, para não comprometer a manobrabilidade.",
+    "estabilidade nula, com índices de estabilidade iguais a zero.",
+    "máxima estabilidade, pois ela sempre melhora a manobrabilidade."
+   ],
+   "correta": 2,
+   "comentario": "Se não for possível, que tenha pouca instabilidade.",
+   "fonte": "Santos, item 4.7.4, PDF 64"
+  },
+  {
+   "id": "man032-05",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "De modo geral, melhoram a estabilidade direcional em linha reta, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "skegs na popa.",
+    "bulbo de proa volumoso.",
+    "aumento da razão L/T.",
+    "trim pela popa.",
+    "leme-skeg grande na popa."
+   ],
+   "correta": 1,
+   "comentario": "Skeg na proa (como o bulbo) diminui a estabilidade.",
+   "fonte": "Santos, itens 4.7.3 e 4.8, PDF 64–66"
+  },
+  {
+   "id": "man032-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio é carregado com trim pela popa. Em relação à condição em águas parelhas, espera-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "mesma estabilidade e menor diâmetro de giro.",
+    "melhor estabilidade em linha reta e menor diâmetro de giro.",
+    "melhor estabilidade em linha reta e maior diâmetro de giro.",
+    "pior estabilidade em linha reta e menor diâmetro de giro.",
+    "pior estabilidade em linha reta e maior diâmetro de giro."
+   ],
+   "correta": 2,
+   "comentario": "Trim pela proa faz o inverso.",
+   "fonte": "Santos, item 4.8, PDF 66"
+  },
+  {
+   "id": "man032-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A espiral direta (de Dieudonné) é um teste definitivo cujo objetivo é:",
+   "afirmativas": [],
+   "opcoes": [
+    "determinar a distância de parada em toda força a ré.",
+    "verificar a estabilidade em linha reta.",
+    "calibrar o piloto automático para mau tempo.",
+    "medir o tempo para quebrar uma guinada.",
+    "medir o avanço e o diâmetro tático do navio."
+   ],
+   "correta": 1,
+   "comentario": "Relaciona ângulo de leme e razão de guinada constante. Tema já caiu (2011, q1).",
+   "fonte": "Santos, item 4.9, PDF 66"
+  },
+  {
+   "id": "man032-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na espiral direta, após estabilizar o rumo, o leme é levado a cerca de 15º a um bordo e depois:",
+   "afirmativas": [],
+   "opcoes": [
+    "invertido de uma só vez para 15º no bordo oposto e mantido até quebrar a guinada.",
+    "alternado entre os bordos sempre que a proa variar 10º do rumo inicial.",
+    "mantido fixo até completar 720º de giro, registrando-se o diâmetro tático.",
+    "reduzido por etapas até o bordo oposto, esperando razão de guinada constante em cada uma.",
+    "colocado a meio imediatamente, medindo-se apenas a razão residual de guinada."
+   ],
+   "correta": 3,
+   "comentario": "Sequência 15, 10, 5, 1, 0 e depois o outro bordo, repetindo-se na volta.",
+   "fonte": "Santos, item 4.9.1, PDF 66–67"
+  },
+  {
+   "id": "man032-09",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a interpretação da curva espiral, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A existência de ciclo de histerese indica instabilidade em linha reta.",
+    "A altura e a largura do ciclo medem o grau de instabilidade.",
+    "Em navios estáveis, a inclinação da curva no leme neutro define a intensidade da estabilidade.",
+    "A teoria linear basta para definir as características do ciclo de um navio instável."
+   ],
+   "opcoes": [
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas II é verdadeira."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: item 4.9. II – verdadeira: item 4.9. III – verdadeira: item 4.9. IV – falsa: a teoria linear NÃO é suficiente.",
+   "fonte": "Santos, item 4.9, PDF 67"
+  },
+  {
+   "id": "man032-10",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Uma espiral feita com apenas 60 s entre deflexões de leme mostrou um ciclo de histerese. A conclusão prudente é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o ciclo decorre apenas do passo do hélice e deve ser desprezado.",
+    "o navio é seguramente instável, pois qualquer ciclo o comprova.",
+    "o navio é estável posicionalmente, pois o ciclo é transitório.",
+    "o teste deve ser repetido com intervalo menor entre as deflexões.",
+    "o ciclo pode ser falso, por falta de tempo para atingir o equilíbrio."
+   ],
+   "correta": 4,
+   "comentario": "Sem limite de tempo, o mesmo navio mostrou-se bastante estável (Strom-Tejsen).",
+   "fonte": "Santos, item 4.9, PDF 68"
+  },
+  {
+   "id": "man032-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em navios com um só hélice, ou com hélices de rotação em sentido único, a curva espiral:",
+   "afirmativas": [],
+   "opcoes": [
+    "fica deslocada para um dos lados.",
+    "não pode ser executada.",
+    "perde a relação entre leme e guinada.",
+    "sempre apresenta ciclo de histerese.",
+    "permanece simétrica em relação à origem."
+   ],
+   "correta": 0,
+   "comentario": "O leme neutro deixa de coincidir com leme zero.",
+   "fonte": "Santos, item 4.9, PDF 68"
+  },
+  {
+   "id": "man032-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na analogia de Abkowitz, a inclinação da curva razão de guinada × ângulo de leme corresponde, na estabilidade transversal, à inclinação da curva:",
+   "afirmativas": [],
+   "opcoes": [
+    "momento de adriçamento × ângulo de banda.",
+    "altura metacêntrica × deslocamento.",
+    "momento de trim × calado de ré.",
+    "reserva de flutuabilidade × ângulo de banda.",
+    "braço emborcador × velocidade do vento."
+   ],
+   "correta": 0,
+   "comentario": "Navio instável em linha reta é análogo a navio com instabilidade transversal.",
+   "fonte": "Santos, item 4.10, PDF 68–69"
+  },
+  {
+   "id": "man032-13",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio instável em linha reta guina para boreste e o leme é progressivamente levado para bombordo. Pode ocorrer de o navio:",
+   "afirmativas": [],
+   "opcoes": [
+    "parar de guinar assim que o leme passar por meio, sem qualquer atraso.",
+    "reduzir a razão a zero e mantê-la nula até o leme todo a BB.",
+    "inverter a guinada antes mesmo de o leme chegar a meio.",
+    "seguir guinando para BE até certo ângulo e passar de repente a guinar para BB.",
+    "manter a guinada para BE com qualquer ângulo de leme a BB."
+   ],
+   "correta": 3,
+   "comentario": "É o efeito de histerese: guina contra o leme.",
+   "fonte": "Santos, item 4.10, PDF 69"
+  },
+  {
+   "id": "man032-14",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a espiral reversa (Bech).",
+   "afirmativas": [],
+   "opcoes": [
+    "É um teste mais rápido que a espiral direta.",
+    "Os pontos da curva podem ser tomados em qualquer ordem.",
+    "Pode ser conduzida em espaços bem mais confinados.",
+    "Requer um medidor de razão de guinada bem calibrado.",
+    "Fixa o leme e mede a razão de guinada."
+   ],
+   "correta": 4,
+   "comentario": "É o inverso: fixa-se a razão de guinada e mede-se o ângulo MÉDIO de leme. Tema já caiu (2011, q1).",
+   "fonte": "Santos, item 4.11, PDF 70"
+  },
+  {
+   "id": "man032-15",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a manobra de pull-out, é correto afirmar que:",
+   "afirmativas": [],
+   "opcoes": [
+    "mede com precisão a largura do ciclo de histerese.",
+    "indica se o navio é estável, mas não o grau de estabilidade.",
+    "exige manter o leme carregado até a razão de guinada dobrar.",
+    "substitui o zigue-zague na medição do overshoot.",
+    "avalia a qualidade da curva de giro pelo diâmetro tático."
+   ],
+   "correta": 1,
+   "comentario": "Estabiliza-se uma guinada, leva-se o leme a meio e observa-se a razão final. Tema já caiu (2011, q1).",
+   "fonte": "Santos, item 4.12, PDF 70"
+  },
+  {
+   "id": "man032-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No pull-out feito pelos dois bordos, restaram razões de guinada residuais diferentes para BE e BB, e as curvas não se encontraram. O navio é:",
+   "afirmativas": [],
+   "opcoes": [
+    "direcionalmente estável com índices reais.",
+    "estável, com pequena assimetria.",
+    "instável em linha reta.",
+    "posicionalmente estável.",
+    "estável e simétrico."
+   ],
+   "correta": 2,
+   "comentario": "Com assimetria em navio estável, a razão final não é zero, mas é única.",
+   "fonte": "Santos, item 4.12, PDF 70–71"
+  },
+  {
+   "id": "man032-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os critérios IMO para a espiral citados por Santos aplicam-se a navios com Lpp maior que:",
+   "afirmativas": [],
+   "opcoes": [
+    "100 m, e a todo gaseiro ou químico.",
+    "50 m, e a todo navio de passageiros.",
+    "200 m, e a todo gaseiro.",
+    "150 m, e a todo petroleiro.",
+    "100 m, excluídos gaseiros e químicos."
+   ],
+   "correta": 0,
+   "comentario": "Gaseiros e químicos, independentemente do comprimento.",
+   "fonte": "Santos, item 4.13, PDF 71"
+  },
+  {
+   "id": "man032-18",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um navio com Lpp = 270 m navega a 9 m/s. A largura máxima aceitável do ciclo de histerese é:",
+   "afirmativas": [],
+   "opcoes": [
+    "12º.",
+    "7º.",
+    "10º.",
+    "30º.",
+    "3º."
+   ],
+   "correta": 1,
+   "comentario": "Lpp/V = 30 s (entre 9 e 45): 30/3 − 3 = 7º.",
+   "fonte": "Santos, item 4.13, PDF 72"
+  },
+  {
+   "id": "man032-19",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio com Lpp = 300 m navega a 6 m/s. Pelo critério citado, a largura máxima do ciclo de histerese é:",
+   "afirmativas": [],
+   "opcoes": [
+    "0º.",
+    "16,7º.",
+    "7º.",
+    "13,7º.",
+    "12º."
+   ],
+   "correta": 4,
+   "comentario": "Lpp/V = 50 s > 45 s: limite de 12º.",
+   "fonte": "Santos, item 4.13, PDF 72"
+  },
+  {
+   "id": "man032-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na espiral simplificada, se o navio não volta a razão de guinada zero com o leme a meio, o terceiro ponto é obtido com leme ao bordo oposto em ângulo igual:",
+   "afirmativas": [],
+   "opcoes": [
+    "ao dobro da largura de histerese permitida.",
+    "a 10º, qualquer que seja o navio.",
+    "à largura total do ciclo medido.",
+    "à metade da largura de histerese permitida.",
+    "ao ângulo máximo de leme do navio."
+   ],
+   "correta": 3,
+   "comentario": "Item 4.14.",
+   "fonte": "Santos, item 4.14, PDF 73"
+  }
+ ]
+}

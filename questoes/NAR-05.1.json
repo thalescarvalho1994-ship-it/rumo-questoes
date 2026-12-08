@@ -1,0 +1,703 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-05.1",
+ "titulo": "A posição no mar; navegação costeira (linhas de posição, determinação da posição, técnicas e erros)",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 4 e Apêndice (PDF 120–155)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar051-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Chama-se Linha de Posição (LDP):",
+   "afirmativas": [],
+   "opcoes": [
+    "o caminho efetivamente percorrido pelo navio em relação ao fundo entre duas observações.",
+    "o lugar geométrico das posições possíveis do navio, dada uma observação em certo instante.",
+    "o conjunto de pontos de inflexão da derrota registrada durante o planejamento da viagem.",
+    "a linha de rumo traçada na carta a partir da última posição determinada do navio.",
+    "o ponto em que o navio se encontra, definido por uma só observação em certo instante."
+   ],
+   "correta": 1,
+   "comentario": "Uma só LDP contém a posição, mas não a define.",
+   "fonte": "Miguens v.1, item 4.2, PDF 123"
+  },
+  {
+   "id": "nar051-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a observação à forma da LDP e assinale a sequência correta.\n(1) Distância a um objeto\n(2) Ângulo horizontal entre dois pontos\n(3) Profundidade medida\n(4) Marcação de um objeto\n\n( ) Circunferência do segmento capaz.\n( ) Reta.\n( ) Isobatimétrica.\n( ) Circunferência de igual distância.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 4 – 3",
+    "3 – 1 – 2 – 4",
+    "1 – 4 – 3 – 2",
+    "3 – 2 – 1 – 4",
+    "2 – 4 – 3 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Distância a um objeto: circunferência de igual distância. Ângulo horizontal entre dois pontos: circunferência do segmento capaz. Profundidade medida: isobatimétrica. Marcação de um objeto: reta.",
+   "fonte": "Miguens v.1, item 4.2, PDF 123–126"
+  },
+  {
+   "id": "nar051-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A LDP de maior precisão, obtida por observação direta a olho nu, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "a isobatimétrica.",
+    "a reta de altura.",
+    "a reta de marcação.",
+    "o alinhamento.",
+    "a distância radar."
+   ],
+   "correta": 3,
+   "comentario": "Não necessita de instrumento algum.",
+   "fonte": "Miguens v.1, item 4.2.a, PDF 123"
+  },
+  {
+   "id": "nar051-04",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Para um alinhamento ser utilizável, os dois pontos devem estar na carta e bem identificados, e a altitude do ponto ________ deve ser ________ que a do ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "posterior; menor; anterior",
+    "posterior; igual à; anterior",
+    "anterior; maior; posterior",
+    "posterior; maior; anterior",
+    "anterior; muito maior; posterior"
+   ],
+   "correta": 3,
+   "comentario": "O de trás precisa aparecer acima do da frente.",
+   "fonte": "Miguens v.1, item 4.2.a, PDF 123"
+  },
+  {
+   "id": "nar051-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a LDP marcação visual.",
+   "afirmativas": [],
+   "opcoes": [
+    "É talvez a LDP mais utilizada em navegação costeira e em águas restritas.",
+    "Na repetidora da giroscópica, considera-se o desvio da giro.",
+    "Traça-se apenas o trecho próximo da posição estimada, poupando a carta.",
+    "Com agulha magnética, consideram-se o desvio e a declinação magnética.",
+    "Pode ser traçada na carta com o valor lido diretamente na agulha, sem correções."
+   ],
+   "correta": 4,
+   "comentario": "Só se traçam na carta marcações verdadeiras.",
+   "fonte": "Miguens v.1, item 4.2.b, PDF 124"
+  },
+  {
+   "id": "nar051-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um ecobatímetro ajustado para indicar a profundidade abaixo da quilha marca 12 m; o calado é 8 m e a altura da maré no instante é 1,5 m. A profundidade reduzida ao NR, para comparar com a carta, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "18,5 m.",
+    "10,5 m.",
+    "2,5 m.",
+    "21,5 m.",
+    "20,0 m."
+   ],
+   "correta": 0,
+   "comentario": "Soma-se o calado (20 m) e subtrai-se a altura da maré (18,5 m).",
+   "fonte": "Miguens v.1, item 4.2.d, PDF 126"
+  },
+  {
+   "id": "nar051-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O emprego da isobatimétrica como LDP só tem valor real em áreas onde o relevo submarino é:",
+   "afirmativas": [],
+   "opcoes": [
+    "formado exclusivamente por lama.",
+    "plano e de profundidade constante.",
+    "muito acidentado e irregular.",
+    "mais raso que o dobro do calado.",
+    "bem definido e de variação regular."
+   ],
+   "correta": 4,
+   "comentario": "É LDP aproximada, muito usada como LDP de segurança (alarme do ecobatímetro).",
+   "fonte": "Miguens v.1, item 4.2.d, PDF 125"
+  },
+  {
+   "id": "nar051-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A posição por marcação e distância de um mesmo objeto produz bons resultados porque as duas LDP se cortam em ângulo de:",
+   "afirmativas": [],
+   "opcoes": [
+    "120º.",
+    "90º.",
+    "45º.",
+    "60º.",
+    "180º."
+   ],
+   "correta": 1,
+   "comentario": "Marcação visual com distância radar é combinação especialmente indicada.",
+   "fonte": "Miguens v.1, item 4.3.1.c, PDF 128"
+  },
+  {
+   "id": "nar051-09",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Uma torre notável, interiorizada, fornece boa marcação mas má distância radar; esta é tirada de uma laje próxima ao mar. Em comparação com marcação e distância de um mesmo objeto, o ponto obtido tem:",
+   "afirmativas": [],
+   "opcoes": [
+    "menor consistência, pois as LDP não são perpendiculares.",
+    "nenhum valor, pois as LDP têm naturezas diferentes.",
+    "maior consistência, pois elimina o erro de identificação.",
+    "a mesma consistência, pois o número de LDP é igual.",
+    "maior consistência, pois usa dois objetos independentes."
+   ],
+   "correta": 0,
+   "comentario": "Podem-se cruzar LDP de naturezas diferentes, mas a geometria pesa.",
+   "fonte": "Miguens v.1, item 4.3.1.d, PDF 128"
+  },
+  {
+   "id": "nar051-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Quando a posição é obtida por LDP simultâneas, na carta:",
+   "afirmativas": [],
+   "opcoes": [
+    "rotula-se cada LDP com hora e odômetro.",
+    "anota-se apenas o nome dos pontos visados.",
+    "nada se anota, pois o ponto é evidente.",
+    "rotulam-se apenas as LDP, com a marcação.",
+    "rotula-se só a posição, com hora e odômetro."
+   ],
+   "correta": 4,
+   "comentario": "As LDP não precisam de identificação individual.",
+   "fonte": "Miguens v.1, item 4.3.2, PDF 128"
+  },
+  {
+   "id": "nar051-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para traçar graficamente o segmento capaz de um ângulo observado de 35º entre dois pontos M e F, marca-se a partir de M, sobre a corda, um ângulo de ________ até interceptar a mediatriz de MF.",
+   "afirmativas": [],
+   "opcoes": [
+    "70º",
+    "145º",
+    "35º",
+    "55º",
+    "65º"
+   ],
+   "correta": 3,
+   "comentario": "Ângulo de 90º − α.",
+   "fonte": "Miguens v.1, item 4.4.1, PDF 131"
+  },
+  {
+   "id": "nar051-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na regra prática do segmento capaz, não se devem observar ângulos horizontais a uma distância superior a cerca de:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,5 vezes a distância entre os pontos visados.",
+    "0,5 vez a distância entre os pontos visados.",
+    "5 vezes a distância entre os pontos visados.",
+    "2,5 vezes o comprimento total do navio.",
+    "10 vezes a altitude do ponto central visado."
+   ],
+   "correta": 0,
+   "comentario": "Assim o ângulo não fica inferior a 30º.",
+   "fonte": "Miguens v.1, item 4.4.1, PDF 131"
+  },
+  {
+   "id": "nar051-13",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre os cuidados na observação do segmento capaz, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Os pontos visados devem ser de baixa altitude e sem diferença apreciável entre si.",
+    "(   ) O ângulo medido não deve ser inferior a 30º.",
+    "(   ) O erro instrumental do sextante pode ser desprezado.",
+    "(   ) O método dispensa o uso de agulhas."
+   ],
+   "opcoes": [
+    "F – V – F – V",
+    "V – V – F – V",
+    "V – F – F – V",
+    "V – V – V – F",
+    "F – V – F – F"
+   ],
+   "correta": 1,
+   "comentario": "1ª V: o sextante mede o ângulo inclinado. 2ª V: ângulos menores aumentam o erro. 3ª F: deve ser aplicado às leituras. 4ª V: item 4.4.4.",
+   "fonte": "Miguens v.1, itens 4.4.1 e 4.4.4, PDF 131–136"
+  },
+  {
+   "id": "nar051-14",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "São condições favoráveis para evitar a circunferência de indeterminação na posição por segmentos capazes, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "o navio estar sobre a circunferência dos três pontos.",
+    "o ponto central estar mais próximo do navio.",
+    "os três pontos estarem em linha reta ou quase.",
+    "o navio estar dentro do triângulo dos três pontos.",
+    "a circunferência ter a convexidade voltada ao navio."
+   ],
+   "correta": 0,
+   "comentario": "Nessa situação a posição é indeterminada.",
+   "fonte": "Miguens v.1, item 4.4.3, PDF 134–135"
+  },
+  {
+   "id": "nar051-15",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "O desvio da agulha é desconhecido, mas há três pontos notáveis adjacentes. Pelo conceito de segmentos capazes, o navegante deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "subtrair as marcações duas a duas e plotar com os ângulos obtidos.",
+    "usar somente a marcação do ponto central e a profundidade.",
+    "somar as três marcações e dividir o resultado pelo número de pontos.",
+    "plotar as três marcações e adotar o centro do triângulo formado.",
+    "aplicar às marcações apenas a declinação magnética local."
+   ],
+   "correta": 0,
+   "comentario": "A subtração elimina o desvio desconhecido (estaciógrafo).",
+   "fonte": "Miguens v.1, item 4.4.4, PDF 138"
+  },
+  {
+   "id": "nar051-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Na execução da derrota costeira, a posição é determinada periodicamente a intervalos médios de:",
+   "afirmativas": [],
+   "opcoes": [
+    "4 horas, por quarto.",
+    "30 a 60 minutos.",
+    "1 a 3 minutos.",
+    "10 a 30 minutos.",
+    "1 a 2 horas."
+   ],
+   "correta": 3,
+   "comentario": "Intervalos pequenos.",
+   "fonte": "Miguens v.1, item 4.5.1, PDF 139"
+  },
+  {
+   "id": "nar051-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O confronto entre o ponto observado e o ponto estimado de um mesmo instante serve para:",
+   "afirmativas": [],
+   "opcoes": [
+    "calibrar o ecobatímetro e o alarme de profundidade.",
+    "calcular a hora do nascer e do pôr do Sol e da Lua.",
+    "determinar a corrente e corrigir rumo e velocidade.",
+    "determinar o desvio da agulha e a declinação local.",
+    "atualizar a carta náutica com os Avisos aos Navegantes."
+   ],
+   "correta": 2,
+   "comentario": "Item 4.5.1.",
+   "fonte": "Miguens v.1, item 4.5.1, PDF 139"
+  },
+  {
+   "id": "nar051-18",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a escolha das cartas para a navegação costeira.",
+   "afirmativas": [],
+   "opcoes": [
+    "A leitura da carta deve ser complementada pelo Roteiro.",
+    "A INT1 (Carta 12.000) traz símbolos e abreviaturas.",
+    "Usam-se, como norma, as cartas de maior escala existentes.",
+    "As de maior escala têm deformações menos expressivas.",
+    "Preferem-se as cartas gerais, por cobrirem maior área."
+   ],
+   "correta": 4,
+   "comentario": "Cartas gerais não têm a riqueza de detalhes necessária.",
+   "fonte": "Miguens v.1, item 4.5.2, PDF 139–140"
+  },
+  {
+   "id": "nar051-19",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para três LDP de pontos visados todos dentro de um arco de 180º, como ao longo de uma costa, o ângulo ideal de cruzamento é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "45º.",
+    "60º.",
+    "30º.",
+    "120º.",
+    "90º."
+   ],
+   "correta": 1,
+   "comentario": "180º/n; com pontos por ambos os bordos, o texto indica 120º.",
+   "fonte": "Miguens v.1, item 4.5.3, PDF 140–141"
+  },
+  {
+   "id": "nar051-20",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Na posição por duas LDP, devem ser evitados ângulos de cruzamento menores que ________ ou maiores que ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "20º; 160º",
+    "45º; 135º",
+    "15º; 165º",
+    "60º; 120º",
+    "30º; 150º"
+   ],
+   "correta": 4,
+   "comentario": "O ângulo ótimo é 90º.",
+   "fonte": "Miguens v.1, item 4.5.3, PDF 142"
+  },
+  {
+   "id": "nar051-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Usando duas retas de marcação, para melhor definir o caimento e o avanço (ou atraso), devem-se visar, se possível:",
+   "afirmativas": [],
+   "opcoes": [
+    "os dois pontos mais distantes disponíveis.",
+    "dois pontos pelo través, um em cada bordo.",
+    "um ponto pela proa ou popa e outro pelo través.",
+    "um ponto pela proa e outro exatamente pela popa.",
+    "dois pontos pela bochecha de um mesmo bordo."
+   ],
+   "correta": 2,
+   "comentario": "O da proa/popa mostra o caimento; o do través, o avanço.",
+   "fonte": "Miguens v.1, item 4.5.3, PDF 142"
+  },
+  {
+   "id": "nar051-22",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Três marcações formam um pequeno triângulo de incerteza próximo a um baixio. O navegante deve adotar como posição:",
+   "afirmativas": [],
+   "opcoes": [
+    "o centro geométrico do triângulo, por ser pequeno.",
+    "a posição estimada, desprezando as três marcações.",
+    "o vértice mais próximo do perigo e obter logo outra.",
+    "o vértice mais afastado do perigo e manter o rumo.",
+    "o ponto médio do lado voltado para o alto-mar."
+   ],
+   "correta": 2,
+   "comentario": "Regra de segurança; triângulo grande é abandonado.",
+   "fonte": "Miguens v.1, item 4.5.4, PDF 143"
+  },
+  {
+   "id": "nar051-23",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São causas do triângulo de incerteza, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a não simultaneidade das marcações.",
+    "o erro na identificação de objetos.",
+    "o desvio da giro não detectado.",
+    "o uso de três pontos em vez de dois.",
+    "o erro de representação na própria carta."
+   ],
+   "correta": 3,
+   "comentario": "A terceira LDP revela o erro; não o causa.",
+   "fonte": "Miguens v.1, item 4.5.4, PDF 143"
+  },
+  {
+   "id": "nar051-24",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a sequência de observações na navegação costeira, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Marcações de objetos pelo través variam mais rapidamente.",
+    "Distâncias a pontos pelo través variam mais rapidamente que as de proa e popa.",
+    "A hora da posição deve ser a da LDP que varia mais rapidamente.",
+    "Com o \"top\" comandado por outro, marcam-se primeiro os pontos próximos do través."
+   ],
+   "opcoes": [
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: item 4.5.5. II – falsa: as de proa e popa é que variam mais rápido. III – verdadeira: regra geral. IV – verdadeira: e adota-se a hora da primeira marcação.",
+   "fonte": "Miguens v.1, item 4.5.5, PDF 144–145"
+  },
+  {
+   "id": "nar051-25",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Erros que se reproduzem identicamente quando a observação é repetida nas mesmas circunstâncias são os:",
+   "afirmativas": [],
+   "opcoes": [
+    "lapsos.",
+    "acidentais.",
+    "sistemáticos.",
+    "aparentes (resíduos).",
+    "prováveis."
+   ],
+   "correta": 2,
+   "comentario": "Podem ser determinados por calibragem.",
+   "fonte": "Miguens v.1, Apêndice, item 2, PDF 147"
+  },
+  {
+   "id": "nar051-26",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o tipo de erro ao exemplo ou característica e assinale a sequência correta.\n(1) Sistemático\n(2) Lapso\n(3) Acidental\n\n( ) Leitura errada do instrumento ou inversão de sinal.\n( ) Grandeza e sinal imprevisíveis.\n( ) Equação pessoal do observador.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3",
+    "2 – 1 – 3",
+    "3 – 1 – 2",
+    "3 – 2 – 1",
+    "2 – 3 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Sistemático: equação pessoal do observador. Lapso: leitura errada do instrumento ou inversão de sinal. Acidental: grandeza e sinal imprevisíveis.",
+   "fonte": "Miguens v.1, Apêndice, item 2, PDF 147"
+  },
+  {
+   "id": "nar051-27",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os efeitos dos erros acidentais podem ser reduzidos:",
+   "afirmativas": [],
+   "opcoes": [
+    "calibrando o instrumento uma única vez.",
+    "usando a LDP traçada na carta de menor escala.",
+    "fazendo várias medições e adotando a média.",
+    "trocando de observador a cada medição.",
+    "adotando sempre o menor valor medido."
+   ],
+   "correta": 2,
+   "comentario": "Mesmas condições de observação.",
+   "fonte": "Miguens v.1, Apêndice, item 2, PDF 147"
+  },
+  {
+   "id": "nar051-28",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Em 5 medições de distância, a soma dos quadrados dos desvios em relação à média é 0,36. O erro médio quadrático é:",
+   "afirmativas": [],
+   "opcoes": [
+    "± 0,07 milha.",
+    "± 0,27 milha.",
+    "± 0,20 milha.",
+    "± 0,30 milha.",
+    "± 0,09 milha."
+   ],
+   "correta": 3,
+   "comentario": "e = √(0,36 / 4) = 0,30.",
+   "fonte": "Miguens v.1, Apêndice, item 3.1, PDF 149"
+  },
+  {
+   "id": "nar051-29",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Se o erro médio quadrático de uma observação é de 0,30 milha, o erro provável (50%) é aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "0,20 milha.",
+    "0,15 milha.",
+    "0,60 milha.",
+    "0,45 milha.",
+    "0,90 milha."
+   ],
+   "correta": 0,
+   "comentario": "E = 2/3 do erro médio quadrático.",
+   "fonte": "Miguens v.1, Apêndice, item 4, PDF 149"
+  },
+  {
+   "id": "nar051-30",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o valor do erro à probabilidade de não ser excedido (E = erro provável) e assinale a sequência correta.\n(1) E\n(2) 3/2 E\n(3) 3 E\n(4) 4 E\n\n( ) 99%.\n( ) 50%.\n( ) 67%.\n( ) 95%.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 1 – 2",
+    "4 – 1 – 2 – 3",
+    "2 – 1 – 3 – 4",
+    "1 – 2 – 4 – 3",
+    "3 – 4 – 1 – 2"
+   ],
+   "correta": 1,
+   "comentario": "E: 50%. 3/2 E: 67%. 3 E: 95%. 4 E: 99%.",
+   "fonte": "Miguens v.1, Apêndice, item 4, PDF 150"
+  },
+  {
+   "id": "nar051-31",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Uma marcação magnética tem erros prováveis independentes de 1º (observação), 2º (desvio) e 2º (declinação). O erro provável total é:",
+   "afirmativas": [],
+   "opcoes": [
+    "3º.",
+    "5º.",
+    "1,7º.",
+    "9º.",
+    "2º."
+   ],
+   "correta": 0,
+   "comentario": "Et = √(1 + 4 + 4) = 3º.",
+   "fonte": "Miguens v.1, Apêndice, item 4, PDF 150"
+  },
+  {
+   "id": "nar051-32",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Duas LDP com erros prováveis iguais que se cruzam obliquamente definem uma zona de confiança em forma de:",
+   "afirmativas": [],
+   "opcoes": [
+    "círculo.",
+    "hipérbole.",
+    "elipse.",
+    "quadrado.",
+    "triângulo."
+   ],
+   "correta": 2,
+   "comentario": "Só é círculo se forem perpendiculares e com erros iguais.",
+   "fonte": "Miguens v.1, Apêndice, item 5.1, PDF 151"
+  },
+  {
+   "id": "nar051-33",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "O erro radial é r = (3/2)·√(E1² + E2²)·cosec α. Com E1 = 0,3 M, E2 = 0,4 M e α = 30º, vale:",
+   "afirmativas": [],
+   "opcoes": [
+    "1,00 M.",
+    "0,38 M.",
+    "1,50 M.",
+    "2,10 M.",
+    "0,75 M."
+   ],
+   "correta": 2,
+   "comentario": "1,5 × 0,5 × 2 = 1,50.",
+   "fonte": "Miguens v.1, Apêndice, item 5.2, PDF 152"
+  },
+  {
+   "id": "nar051-34",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A probabilidade de o navio estar dentro do círculo de raio igual ao erro radial (r) é de cerca de:",
+   "afirmativas": [],
+   "opcoes": [
+    "99 a 100%.",
+    "30 a 35%.",
+    "95 a 98%.",
+    "65 a 68%.",
+    "50 a 55%."
+   ],
+   "correta": 3,
+   "comentario": "0,8 r: 50 a 55%; 2 r: 95 a 98%.",
+   "fonte": "Miguens v.1, Apêndice, item 5.2, PDF 152"
+  },
+  {
+   "id": "nar051-35",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a precisão do ponto por duas LDP.",
+   "afirmativas": [],
+   "opcoes": [
+    "Melhora quando o erro de cada LDP é menor.",
+    "Melhora quando o ângulo de cruzamento se aproxima de zero.",
+    "O erro cresce à medida que diminui o ângulo de cruzamento.",
+    "Melhora quando o cruzamento se aproxima de 90º.",
+    "Duas LDP definem, a rigor, uma área de incerteza."
+   ],
+   "correta": 1,
+   "comentario": "O ótimo é 90º.",
+   "fonte": "Miguens v.1, Apêndice, itens 5.1 e 5.2, PDF 151–153"
+  },
+  {
+   "id": "nar051-36",
+   "bloco": 2,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o termo à sua definição segundo Miguens e assinale a sequência correta.\n(1) Precisão\n(2) Resolução\n(3) Acurácia\n\n( ) Quanto uma medida se desvia de sua média.\n( ) Grau de aproximação de uma variável ao seu valor real.\n( ) Maior definição lida no último dígito significativo.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "3 – 1 – 2",
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "2 – 3 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Precisão: quanto uma medida se desvia de sua média. Resolução: maior definição lida no último dígito significativo. Acurácia: grau de aproximação de uma variável ao seu valor real.",
+   "fonte": "Miguens v.1, Apêndice, item 6, PDF 154"
+  },
+  {
+   "id": "nar051-37",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No planejamento da derrota, a SOA (speed of advance, velocidade de avanço) é usada principalmente para calcular:",
+   "afirmativas": [],
+   "opcoes": [
+    "o abatimento causado pelo vento em cada perna.",
+    "o ETD/ETA previsto em cada ponto da derrota.",
+    "o erro radial das posições a serem determinadas.",
+    "a escala das cartas náuticas a serem usadas.",
+    "o desvio da agulha em cada rumo planejado."
+   ],
+   "correta": 1,
+   "comentario": "Permite saber se o navio está adiantado ou atrasado.",
+   "fonte": "Miguens v.1, item 4.1, PDF 121"
+  },
+  {
+   "id": "nar051-38",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No estudo da viagem, um oficial quer navegar bem rente à costa para encurtar a singradura. Segundo Miguens, o afastamento muito reduzido:",
+   "afirmativas": [],
+   "opcoes": [
+    "é o ideal, pois sempre reduz consumo sem aumentar riscos.",
+    "só é desaconselhado em noites sem lua.",
+    "aumenta demais os riscos para o pequeno lucro que dá.",
+    "denota falta de confiança e aumenta o gasto de combustível.",
+    "é indiferente, desde que se use o GPS diferencial."
+   ],
+   "correta": 2,
+   "comentario": "O afastamento excessivo é que denota falta de confiança.",
+   "fonte": "Miguens v.1, item 4.5.1, PDF 139"
+  }
+ ]
+}

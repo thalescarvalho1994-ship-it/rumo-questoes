@@ -1,0 +1,551 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-03.1",
+ "titulo": "O problema geral da navegação, projeções cartográficas e escala",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 1 e Cap. 2 (itens 2.1 a 2.6.2b)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar031-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe cada tipo de navegação à sua descrição e assinale a sequência correta.\n(1) Navegação oceânica\n(2) Navegação costeira\n(3) Navegação em águas restritas\n(4) Navegação estimada\n\n( ) Prevê a posição futura a partir de rumo, velocidade e tempo.\n( ) Ao largo, normalmente a mais de 50 milhas da costa.\n( ) A que maior precisão exige, em portos, barras, canais e rios.\n( ) Normalmente entre 50 e 3 milhas da costa ou do perigo mais próximo.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2 – 4",
+    "4 – 1 – 3 – 2",
+    "1 – 4 – 3 – 2",
+    "4 – 1 – 2 – 3",
+    "2 – 3 – 1 – 4"
+   ],
+   "correta": 1,
+   "comentario": "Navegação oceânica: ao largo, normalmente a mais de 50 milhas da costa. Navegação costeira: normalmente entre 50 e 3 milhas da costa ou do perigo mais próximo. Navegação em águas restritas: a que maior precisão exige, em portos, barras, canais e rios. Navegação estimada: prevê a posição futura a partir de rumo, velocidade e tempo.",
+   "fonte": "Miguens v.1, item 1.2, PDF 5–6"
+  },
+  {
+   "id": "nar031-02",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre a forma da Terra, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O geoide é o sólido formado pela superfície do nível médio dos mares prolongada sob os continentes.",
+    "O elipsoide de revolução é a superfície teórica que mais se aproxima da forma real da Terra.",
+    "Nos cálculos da navegação astronômica, adota-se a esfera como superfície teórica da Terra.",
+    "O geoide é uma superfície geometricamente definida, gerada pela rotação de uma elipse."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – verdadeira: item 1.3. II – verdadeira: item 1.3. III – verdadeira: item 1.3. IV – falsa: o geoide ainda não é geometricamente definido; o gerado pela elipse é o elipsoide.",
+   "fonte": "Miguens v.1, item 1.3, PDF 6–7"
+  },
+  {
+   "id": "nar031-03",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre as linhas do globo terrestre.",
+   "afirmativas": [],
+   "opcoes": [
+    "Os paralelos materializam a direção leste–oeste.",
+    "Os paralelos são círculos máximos paralelos ao Equador.",
+    "Círculo menor resulta de um plano que não contém o centro da Terra.",
+    "Os meridianos são círculos máximos que contêm os polos da Terra.",
+    "O Equador é um círculo máximo que separa os hemisférios Norte e Sul."
+   ],
+   "correta": 1,
+   "comentario": "Os paralelos são círculos MENORES (só o Equador é círculo máximo).",
+   "fonte": "Miguens v.1, item 1.4, PDF 8–9"
+  },
+  {
+   "id": "nar031-04",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "O ponto A está na latitude 40º N e o ponto B, na latitude 12º S. A diferença de latitude e a latitude média entre eles são, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "28º e 14º N.",
+    "52º e 26º N.",
+    "28º e 26º N.",
+    "52º e 14º N.",
+    "52º e 14º S."
+   ],
+   "correta": 3,
+   "comentario": "Nomes contrários: soma para a diferença (52º) e semidiferença para a média (14º), com o nome do maior valor (N).",
+   "fonte": "Miguens v.1, item 1.5, PDF 10"
+  },
+  {
+   "id": "nar031-05",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio sai da longitude 015º W e chega à longitude 010º E. A diferença de longitude é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "25º E.",
+    "5º E.",
+    "5º W.",
+    "25º W.",
+    "12,5º E."
+   ],
+   "correta": 0,
+   "comentario": "Nomes contrários somam-se: 15 + 10 = 25º, no sentido do deslocamento (para leste).",
+   "fonte": "Miguens v.1, item 1.5, PDF 10"
+  },
+  {
+   "id": "nar031-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a milha náutica, assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Corresponde exatamente a 2.000 jardas, valor adotado por acordo internacional.",
+    "Varia com a latitude nas cartas e, por isso, não tem valor convencional fixo.",
+    "Foi fixada em 1.852 m por acordo internacional de 1929, independentemente da latitude.",
+    "Foi fixada em 1.852 m por acordo internacional de 1929, válida apenas no Equador.",
+    "Corresponde ao comprimento de 1' de longitude em qualquer latitude da Terra."
+   ],
+   "correta": 2,
+   "comentario": "É o arco de 1' de LATITUDE; o valor é constante (1.852 m). 1 milha tem 2.025,37 jardas; 2.000 é aproximação.",
+   "fonte": "Miguens v.1, itens 1.6a e 1.9, PDF 10 e 16"
+  },
+  {
+   "id": "nar031-07",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada unidade ao seu valor e assinale a sequência correta.\n(1) Jarda\n(2) Braça\n(3) Amarra\n(4) Pé\n\n( ) 3 pés, ou 0,914 m.\n( ) 100 braças, ou cerca de 183 m.\n( ) 12 polegadas, ou 0,3048 m.\n( ) 6 pés, ou 1,83 m.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3 – 4",
+    "3 – 4 – 1 – 2",
+    "4 – 1 – 3 – 2",
+    "1 – 3 – 4 – 2",
+    "4 – 3 – 2 – 1"
+   ],
+   "correta": 3,
+   "comentario": "Jarda: 3 pés, ou 0,914 m. Braça: 6 pés, ou 1,83 m. Amarra: 100 braças, ou cerca de 183 m. Pé: 12 polegadas, ou 0,3048 m.",
+   "fonte": "Miguens v.1, item 1.9, PDF 16"
+  },
+  {
+   "id": "nar031-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Ortodromia\n(2) Loxodromia\n(3) Proa\n(4) Rumos práticos\n\n( ) Segmento de círculo máximo; menor distância entre dois pontos.\n( ) Direções referidas a pontos de terra, usadas em rios e canais estreitos.\n( ) Direção para a qual o navio aponta num determinado instante.\n( ) Linha que corta os meridianos segundo um ângulo constante.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1 – 4",
+    "1 – 4 – 3 – 2",
+    "1 – 3 – 4 – 2",
+    "3 – 4 – 1 – 2",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Ortodromia: segmento de círculo máximo; menor distância entre dois pontos. Loxodromia: linha que corta os meridianos segundo um ângulo constante. Proa: direção para a qual o navio aponta num determinado instante. Rumos práticos: direções referidas a pontos de terra, usadas em rios e canais estreitos.",
+   "fonte": "Miguens v.1, itens 1.6b e 1.7, PDF 11 e 13"
+  },
+  {
+   "id": "nar031-09",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre rumos e marcações, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Os rumos são medidos de 000º a 360º no sentido horário a partir da direção de referência.",
+    "(   ) A marcação polar é medida de 000º a 360º a partir da proa, no sentido horário.",
+    "(   ) O rumo no fundo é normalmente a resultante do rumo na superfície com a corrente.",
+    "(   ) A marcação verdadeira é igual à marcação relativa somada ao rumo verdadeiro."
+   ],
+   "opcoes": [
+    "V – F – F – V",
+    "F – F – F – V",
+    "V – F – V – V",
+    "F – V – V – V",
+    "V – V – V – V"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: item 1.7. 2ª F: isso é a marcação RELATIVA; a polar vai de 000º a 180º para BE ou BB. 3ª V: item 1.7. 4ª V: Mv = Mr + R.",
+   "fonte": "Miguens v.1, item 1.7, PDF 13–15"
+  },
+  {
+   "id": "nar031-10",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio no rumo verdadeiro 045º marca um farol exatamente pelo través de bombordo. A marcação relativa e a marcação verdadeira do farol são:",
+   "afirmativas": [],
+   "opcoes": [
+    "270º e 315º.",
+    "270º e 135º.",
+    "270º e 225º.",
+    "090º e 135º.",
+    "090º e 045º."
+   ],
+   "correta": 0,
+   "comentario": "Través de BB: Mp 090º BB = Mr 270º. Mv = Mr + R = 270 + 045 = 315º. (A edição traz outro número para Mv neste exemplo, em contradição com a própria fórmula.)",
+   "fonte": "Miguens v.1, item 1.7, PDF 15–16"
+  },
+  {
+   "id": "nar031-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "facil",
+   "enunciado": "Um navio deve percorrer 36 milhas em 2 h 30 min. A velocidade de avanço necessária é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "18,0 nós.",
+    "15,6 nós.",
+    "16,0 nós.",
+    "14,4 nós.",
+    "12,0 nós."
+   ],
+   "correta": 3,
+   "comentario": "1 nó = 1 milha por hora: 36 / 2,5 = 14,4 nós. A velocidade de avanço (SOA) serve de base para ETA e ETD.",
+   "fonte": "Miguens v.1, item 1.8, PDF 16"
+  },
+  {
+   "id": "nar031-12",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No planejamento, o encarregado de navegação indica a velocidade com que pretende progredir ao longo da derrota para calcular os ETA. Essa é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "velocidade no fundo.",
+    "velocidade relativa.",
+    "velocidade econômica.",
+    "velocidade na superfície.",
+    "velocidade de avanço."
+   ],
+   "correta": 4,
+   "comentario": "SOA (speed of advance). Velocidade no fundo é a da derrota realmente seguida.",
+   "fonte": "Miguens v.1, item 1.8, PDF 16"
+  },
+  {
+   "id": "nar031-13",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "A única forma rigorosa de representar a superfície da Terra é por meio de ________; no plano, há deformações porque a superfície da esfera não é ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "globos; equivalente",
+    "globos; conforme",
+    "cartas; desenvolvível",
+    "globos; desenvolvível",
+    "mapas; projetável"
+   ],
+   "correta": 3,
+   "comentario": "Item 2.1.",
+   "fonte": "Miguens v.1, item 2.1, PDF 17–18"
+  },
+  {
+   "id": "nar031-14",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada propriedade à sua definição e assinale a sequência correta.\n(1) Conforme\n(2) Equivalente\n(3) Equidistante\n(4) Afilática\n\n( ) Não conserva comprimentos, áreas nem ângulos.\n( ) Não apresenta deformações lineares em determinada direção.\n( ) Não deforma as áreas.\n( ) Não deforma os ângulos nem a forma das pequenas áreas.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 4 – 1",
+    "4 – 3 – 2 – 1",
+    "4 – 2 – 3 – 1",
+    "4 – 1 – 3 – 2",
+    "1 – 4 – 3 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Conforme: não deforma os ângulos nem a forma das pequenas áreas. Equivalente: não deforma as áreas. Equidistante: não apresenta deformações lineares em determinada direção. Afilática: não conserva comprimentos, áreas nem ângulos.",
+   "fonte": "Miguens v.1, item 2.3, PDF 21–22"
+  },
+  {
+   "id": "nar031-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada projeção perspectiva à posição do ponto de vista e assinale a sequência correta.\n(1) Gnomônica\n(2) Estereográfica\n(3) Ortográfica\n\n( ) Na superfície da Terra.\n( ) No centro da Terra.\n( ) No infinito.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3",
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "1 – 2 – 3",
+    "3 – 2 – 1"
+   ],
+   "correta": 0,
+   "comentario": "Gnomônica: no centro da Terra. Estereográfica: na superfície da Terra. Ortográfica: no infinito.",
+   "fonte": "Miguens v.1, item 2.3, PDF 19"
+  },
+  {
+   "id": "nar031-16",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a Projeção de Mercator, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "É classificada como cilíndrica equatorial conforme, também chamada ortomorfa.",
+    "Representa as loxodromias por linhas retas.",
+    "Representa todos os círculos máximos por linhas retas.",
+    "Permite representar os polos, com deformações moderadas."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas II e IV são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas I e IV são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: item 2.5.2. II – verdadeira: itens 2.5.1 e 2.5.3. III – falsa: só o Equador e os meridianos aparecem como retas. IV – falsa: não representa os polos e deforma excessivamente nas altas latitudes.",
+   "fonte": "Miguens v.1, itens 2.5.1 a 2.5.3, PDF 23–26"
+  },
+  {
+   "id": "nar031-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A Projeção de Mercator é geralmente limitada, pelas deformações, ao paralelo de ________, podendo ser usada satisfatoriamente, com precauções na escala de distâncias, até ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "45º; 60º",
+    "60º; 75º",
+    "80º; 90º",
+    "70º; 85º",
+    "60º; 80º"
+   ],
+   "correta": 4,
+   "comentario": "Item 2.5.5.",
+   "fonte": "Miguens v.1, item 2.5.5, PDF 28"
+  },
+  {
+   "id": "nar031-18",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Numa Carta de Mercator, um oficial mede a distância entre dois pontos abrindo o compasso e levando-o à escala. O procedimento correto é usar a escala de:",
+   "afirmativas": [],
+   "opcoes": [
+    "longitudes, na borda inferior, pois ela é constante.",
+    "latitudes, em qualquer ponto, pois ela é constante.",
+    "longitudes, na altura da longitude média entre os pontos.",
+    "latitudes, na altura da latitude média entre os pontos.",
+    "latitudes, na altura do paralelo extremo superior da carta."
+   ],
+   "correta": 3,
+   "comentario": "A escala de longitudes é constante e a de latitudes cresce com a latitude: mede-se na de latitudes, na altura do trecho.",
+   "fonte": "Miguens v.1, itens 2.5.4 e 2.7e, PDF 28 e 57"
+  },
+  {
+   "id": "nar031-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Latitude crescida é o comprimento do arco de meridiano entre a projeção do paralelo e o Equador, tomando-se como unidade:",
+   "afirmativas": [],
+   "opcoes": [
+    "o arco de 1' do paralelo considerado.",
+    "o arco de 1' de latitude no próprio paralelo.",
+    "a milha náutica medida na latitude média.",
+    "o arco de 1' do Equador (1' de longitude).",
+    "o arco de 1º do meridiano de Greenwich."
+   ],
+   "correta": 3,
+   "comentario": "Item 2.5.4.",
+   "fonte": "Miguens v.1, item 2.5.4, PDF 28"
+  },
+  {
+   "id": "nar031-20",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a projeção gnomônica.",
+   "afirmativas": [],
+   "opcoes": [
+    "Representa todos os círculos máximos por linhas retas.",
+    "É conforme, razão pela qual é empregada no traçado de derrotas loxodrômicas.",
+    "A escala só se mantém exata no ponto de tangência.",
+    "Utiliza um plano tangente, com o ponto de vista no centro da Terra.",
+    "Representa sem deformação os azimutes a partir do ponto de tangência."
+   ],
+   "correta": 1,
+   "comentario": "A gnomônica NÃO é conforme (nem equivalente, nem equidistante); serve à navegação ortodrômica.",
+   "fonte": "Miguens v.1, item 2.5.6a, PDF 29–30"
+  },
+  {
+   "id": "nar031-21",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada projeção ao principal emprego indicado e assinale a sequência correta.\n(1) Gnomônica\n(2) Estereográfica\n(3) Ortográfica\n(4) Conforme de Lambert\n\n( ) Navegação astronômica, para solucionar graficamente o triângulo de posição.\n( ) Cartas para navegação ortodrômica e radiogoniometria com estação fixa.\n( ) Principalmente cartas das regiões polares.\n( ) Principalmente cartas aeronáuticas.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 3 – 2 – 1",
+    "1 – 3 – 4 – 2",
+    "4 – 2 – 1 – 3",
+    "4 – 2 – 3 – 1",
+    "3 – 1 – 2 – 4"
+   ],
+   "correta": 4,
+   "comentario": "Gnomônica: cartas para navegação ortodrômica e radiogoniometria com estação fixa. Estereográfica: principalmente cartas das regiões polares. Ortográfica: navegação astronômica, para solucionar graficamente o triângulo de posição. Conforme de Lambert: principalmente cartas aeronáuticas.",
+   "fonte": "Miguens v.1, item 2.5.6, PDF 30–38"
+  },
+  {
+   "id": "nar031-22",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre projeções cônicas e transversa de Mercator, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A Conforme de Lambert usa um cone secante com dois paralelos padrões.",
+    "(   ) A policônica é conforme e por isso é a preferida em navegação.",
+    "(   ) Na Transversa de Mercator, o cilindro é tangente à Terra ao longo de um meridiano.",
+    "(   ) Na Conforme de Lambert, uma reta pode ser considerada idêntica a um círculo máximo para a navegação."
+   ],
+   "opcoes": [
+    "F – F – F – V",
+    "V – F – F – V",
+    "V – F – V – V",
+    "V – V – V – V",
+    "F – F – V – F"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: item 2.5.6e. 2ª F: não é conforme e não é costumeiramente usada em navegação; é muito usada em atlas. 3ª V: item 2.5.6f. 4ª V: item 2.5.6e.",
+   "fonte": "Miguens v.1, item 2.5.6e e f, PDF 37–40"
+  },
+  {
+   "id": "nar031-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para a navegação costeira muito extensa, a diferença entre loxodromia e ortodromia importa. Segundo Miguens, de Sidney a Valparaíso essa diferença é de:",
+   "afirmativas": [],
+   "opcoes": [
+    "748 milhas.",
+    "1 milha.",
+    "350 milhas.",
+    "74 milhas.",
+    "1.480 milhas."
+   ],
+   "correta": 0,
+   "comentario": "Item 2.5.6a. Já para dois pontos afastados 350 milhas na latitude 40º, a diferença é de apenas 1 milha.",
+   "fonte": "Miguens v.1, item 2.5.6a, PDF 28–29"
+  },
+  {
+   "id": "nar031-24",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "facil",
+   "enunciado": "Assinale a opção INCORRETA sobre escala.",
+   "afirmativas": [],
+   "opcoes": [
+    "Escala é a relação entre o valor gráfico na carta e o valor real na Terra.",
+    "Quanto maior a escala, mais detalhada pode ser a representação.",
+    "Quanto maior o denominador da escala, maior é a escala da carta.",
+    "Havendo cartas de escalas diversas da mesma área, navega-se na de maior escala.",
+    "Um mesmo erro gráfico representa maior erro real na carta de menor escala."
+   ],
+   "correta": 2,
+   "comentario": "Quanto MAIOR o denominador, MENOR a escala.",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 44–45"
+  },
+  {
+   "id": "nar031-25",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "(Prova de 2011) Na carta ALFA, 3 km são representados por 40 mm; na carta BRAVO, 1 cm representa 1 km. Para preparar a derrota num trecho coberto por ambas, escolhe-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "BRAVO, por ser a de menor escala e apresentar maior detalhe do relevo submarino.",
+    "ALFA, por ser a de maior escala e apresentar maior detalhe do relevo submarino.",
+    "ALFA, por ser a de maior escala e apresentar menor detalhe do relevo submarino.",
+    "BRAVO, por ser a de maior escala e apresentar maior detalhe do relevo submarino.",
+    "ALFA, por ser a de menor escala e apresentar maior detalhe do relevo submarino."
+   ],
+   "correta": 1,
+   "comentario": "ALFA: 3.000.000 mm / 40 = 1:75.000. BRAVO: 1 km / 1 cm = 1:100.000. ALFA tem escala maior. Já caiu (2011, q26).",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 44–45"
+  },
+  {
+   "id": "nar031-26",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Numa carta na escala 1:25.000, uma dimensão medida com 15 mm corresponde, no terreno, a:",
+   "afirmativas": [],
+   "opcoes": [
+    "600 m.",
+    "37,5 m.",
+    "375 m.",
+    "3.750 m.",
+    "167 m."
+   ],
+   "correta": 2,
+   "comentario": "15 mm × 25.000 = 375.000 mm = 375 m.",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 44"
+  },
+  {
+   "id": "nar031-27",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Que comprimento gráfico representa 2.000 m numa carta na escala 1:50.000?",
+   "afirmativas": [],
+   "opcoes": [
+    "40 mm.",
+    "25 mm.",
+    "400 mm.",
+    "4 mm.",
+    "100 mm."
+   ],
+   "correta": 0,
+   "comentario": "2.000.000 mm / 50.000 = 40 mm.",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 44"
+  },
+  {
+   "id": "nar031-28",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A escala natural de uma Carta de Mercator é a escala:",
+   "afirmativas": [],
+   "opcoes": [
+    "média entre as escalas de latitude e de longitude da carta.",
+    "de longitudes ao longo do meridiano central da área abrangida.",
+    "de latitudes num paralelo de referência, em geral o paralelo médio.",
+    "de latitudes no paralelo mais próximo do Equador na carta.",
+    "de longitudes no paralelo superior, onde é constante."
+   ],
+   "correta": 2,
+   "comentario": "Só ao longo desse paralelo a escala natural é perfeitamente válida.",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 42"
+  },
+  {
+   "id": "nar031-29",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada classe de carta da DHN à faixa de escala e assinale a sequência correta.\n(1) Cartas gerais\n(2) Cartas de médios trechos\n(3) Cartas de pequenos trechos\n(4) Cartas particulares\n\n( ) Entre 1:1.500.000 e 1:500.000.\n( ) Maior que 1:150.000.\n( ) Menor que 1:3.000.000.\n( ) Entre 1:500.000 e 1:150.000.",
+   "afirmativas": [],
+   "opcoes": [
+    "4 – 1 – 3 – 2",
+    "3 – 1 – 4 – 2",
+    "1 – 3 – 2 – 4",
+    "3 – 4 – 2 – 1",
+    "2 – 4 – 1 – 3"
+   ],
+   "correta": 4,
+   "comentario": "Cartas gerais: menor que 1:3.000.000. Cartas de médios trechos: entre 1:1.500.000 e 1:500.000. Cartas de pequenos trechos: entre 1:500.000 e 1:150.000. Cartas particulares: maior que 1:150.000. Grandes trechos: entre 1:3.000.000 e 1:1.500.000; planos: 1:25.000 ou maior.",
+   "fonte": "Miguens v.1, item 2.6.2b, PDF 45"
+  }
+ ]
+}

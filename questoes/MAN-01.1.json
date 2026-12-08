@@ -1,0 +1,482 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-01.1",
+ "titulo": "Equação de movimento (I): referenciais, seis graus de liberdade, vetores e equações com origem no centro de gravidade",
+ "fonte_geral": "Santos, Cap. 2, seções 2.1 a 2.4.2 (PDF 14–21)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man011-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Os seis graus de liberdade de movimento de um navio compreendem:",
+   "afirmativas": [],
+   "opcoes": [
+    "três translações em relação ao fundo e três em relação à água.",
+    "duas translações no plano horizontal e quatro rotações no espaço.",
+    "três translações ao longo dos eixos e três rotações em torno deles.",
+    "quatro translações ao longo dos eixos e duas rotações em torno deles.",
+    "seis rotações em torno dos eixos geográficos e dos eixos do navio."
+   ],
+   "correta": 2,
+   "comentario": "Translação ao longo de três eixos ortogonais e rotação em torno de cada um.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 14"
+  },
+  {
+   "id": "man011-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "facil",
+   "enunciado": "Associe o movimento à sua descrição e assinale a sequência correta.\n(1) Surge (avanço)\n(2) Sway (deriva lateral)\n(3) Heave (arfagem vertical)\n\n( ) Translação ao longo do eixo vertical.\n( ) Translação ao longo do eixo longitudinal.\n( ) Translação ao longo do eixo transversal.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "3 – 1 – 2",
+    "1 – 2 – 3",
+    "1 – 3 – 2",
+    "3 – 2 – 1"
+   ],
+   "correta": 1,
+   "comentario": "Surge (avanço): translação ao longo do eixo longitudinal. Sway (deriva lateral): translação ao longo do eixo transversal. Heave (arfagem vertical): translação ao longo do eixo vertical.",
+   "fonte": "Santos, Cap. 2, 2.1, Figura 1, PDF 14"
+  },
+  {
+   "id": "man011-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a rotação ao eixo em torno do qual ocorre e assinale a sequência correta.\n(1) Roll (balanço)\n(2) Pitch (caturro)\n(3) Yaw (guinada)\n\n( ) Eixo y.\n( ) Eixo z.\n( ) Eixo x.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1",
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "2 – 3 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Roll (balanço): eixo x. Pitch (caturro): eixo y. Yaw (guinada): eixo z.",
+   "fonte": "Santos, Cap. 2, 2.1 e 2.3, PDF 14–16"
+  },
+  {
+   "id": "man011-04",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre o sistema de eixos fixado no navio.",
+   "afirmativas": [],
+   "opcoes": [
+    "Os eixos x e z estão no plano de simetria.",
+    "O eixo x é positivo para vante.",
+    "O eixo y é positivo para boreste.",
+    "O eixo y é perpendicular ao plano de simetria.",
+    "O eixo z é positivo para cima."
+   ],
+   "correta": 4,
+   "comentario": "O eixo z é positivo para baixo, em direção à quilha.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 14"
+  },
+  {
+   "id": "man011-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A principal razão para fixar o sistema de eixos no navio, embora esse referencial não seja inercial, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "permitir descrever a posição do navio em relação ao norte.",
+    "dispensar o conhecimento da geometria do casco.",
+    "anular as acelerações centrípetas das equações.",
+    "aproveitar a simetria do casco para expressar as forças.",
+    "tornar as leis de Newton válidas sem qualquer correção."
+   ],
+   "correta": 3,
+   "comentario": "A complicação de eixos que giram é menor que o ganho obtido com a simetria.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 14–15"
+  },
+  {
+   "id": "man011-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Referencial inercial é, por definição, aquele:",
+   "afirmativas": [],
+   "opcoes": [
+    "que gira junto com o navio durante a guinada.",
+    "cuja origem se desloca com aceleração constante.",
+    "fixado no centro geométrico do navio em movimento.",
+    "no qual as leis de movimento de Newton são válidas.",
+    "orientado pelo plano de simetria do casco."
+   ],
+   "correta": 3,
+   "comentario": "Qualquer referencial com velocidade constante em relação a um inercial também é inercial.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 15"
+  },
+  {
+   "id": "man011-07",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um referencial se desloca com velocidade constante em relação a outro, inercial. Quanto à aceleração de um corpo medida nos dois:",
+   "afirmativas": [],
+   "opcoes": [
+    "é igual, e o primeiro também é inercial.",
+    "é nula no referencial que se desloca.",
+    "difere por um termo centrípeto.",
+    "é igual, mas o primeiro não é inercial.",
+    "difere pela velocidade relativa entre eles."
+   ],
+   "correta": 0,
+   "comentario": "É o argumento do livro para o segundo referencial também ser inercial.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 15"
+  },
+  {
+   "id": "man011-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No sistema NED empregado como referencial inercial, os eixos x, y e z positivos apontam, respectivamente, para:",
+   "afirmativas": [],
+   "opcoes": [
+    "Norte, Leste e cima.",
+    "Leste, Norte e baixo.",
+    "Norte, Leste e baixo.",
+    "vante, boreste e quilha.",
+    "Norte, Oeste e cima."
+   ],
+   "correta": 2,
+   "comentario": "NED = North-East-Down. A última opção descreve o referencial do navio.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 15"
+  },
+  {
+   "id": "man011-09",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São análises feitas no sistema de coordenadas inercial, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a determinação do ângulo de rumo.",
+    "o alinhamento de vias de acesso e a posição de fundeadouros.",
+    "a definição do sentido de vento, corrente e ondas dos boletins.",
+    "a descrição da posição do navio e o acompanhamento da trajetória.",
+    "o cálculo das forças hidrodinâmicas com uso da simetria do casco."
+   ],
+   "correta": 4,
+   "comentario": "As forças hidrodinâmicas são expressas com vantagem no referencial fixo ao navio.",
+   "fonte": "Santos, Cap. 2, 2.1, PDF 15"
+  },
+  {
+   "id": "man011-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O vetor posição R₀ de um elemento de massa dm, no sistema NED, é dado por R₀ = Rb + RG, em que Rb e RG acompanham, respectivamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "o centro de carena no NED e o CG em relação à quilha.",
+    "o CG no referencial do navio e o elemento no referencial NED.",
+    "o elemento em relação ao CG e o CG no referencial inercial.",
+    "o centro geométrico e o centro de carena do navio.",
+    "o CG no referencial inercial e o elemento em relação ao CG."
+   ],
+   "correta": 4,
+   "comentario": "Texto da seção 2.2.",
+   "fonte": "Santos, Cap. 2, 2.2, PDF 15"
+  },
+  {
+   "id": "man011-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quando o navio rotaciona, as derivadas no tempo dos vetores unitários î, ĵ e k̂ fixos a ele:",
+   "afirmativas": [],
+   "opcoes": [
+    "são zero, pois seu comprimento não muda.",
+    "não são zero, pois sua orientação muda.",
+    "são iguais às velocidades lineares u, v e w.",
+    "representam a variação da massa do navio.",
+    "são zero no referencial inercial NED."
+   ],
+   "correta": 1,
+   "comentario": "O comprimento não se altera, mas a direção sim.",
+   "fonte": "Santos, Cap. 2, 2.3, PDF 16"
+  },
+  {
+   "id": "man011-12",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe as componentes de velocidade angular de Ω = pî + qĵ + rk̂.\n(1) p\n(2) q\n(3) r\n\n( ) dψ/dt (guinada).\n( ) dθ/dt (caturro).\n( ) dϕ/dt (balanço).",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1",
+    "2 – 3 – 1",
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "2 – 1 – 3"
+   ],
+   "correta": 0,
+   "comentario": "p = dϕ/dt, q = dθ/dt, r = dψ/dt.",
+   "fonte": "Santos, Cap. 2, 2.3, PDF 17"
+  },
+  {
+   "id": "man011-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O vínculo cinemático de um corpo rígido permite determinar todo o campo de velocidades conhecendo-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "as velocidades de translação, desprezada qualquer rotação.",
+    "a velocidade do CG e a massa total deslocada pelo corpo.",
+    "a velocidade de um ponto do corpo e o seu vetor de rotação.",
+    "as forças externas e os momentos de inércia principais.",
+    "a posição de dois pontos e a aceleração da gravidade."
+   ],
+   "correta": 2,
+   "comentario": "O ponto é arbitrariamente escolhido.",
+   "fonte": "Santos, Cap. 2, 2.3, PDF 17"
+  },
+  {
+   "id": "man011-14",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre as componentes u, v e w da velocidade no referencial do navio.",
+   "afirmativas": [],
+   "opcoes": [
+    "w é a componente na direção do eixo z.",
+    "u é a componente na direção do eixo x.",
+    "u é positiva para vante.",
+    "w é positiva para baixo.",
+    "v é positiva para bombordo."
+   ],
+   "correta": 4,
+   "comentario": "v é positiva para boreste.",
+   "fonte": "Santos, Cap. 2, 2.3, PDF 17"
+  },
+  {
+   "id": "man011-15",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A expressão cinemática que dá a velocidade ŪG no referencial do navio é:",
+   "afirmativas": [],
+   "opcoes": [
+    "ŪG = V̄G + Ω × R̄G",
+    "ŪG = V̄G + Ω · R̄G",
+    "ŪG = Ω × V̄G + R̄G",
+    "ŪG = V̄G − Ω × R̄G",
+    "ŪG = V̄G × (Ω + R̄G)"
+   ],
+   "correta": 0,
+   "comentario": "Soma da velocidade de translação com o termo rotacional (produto vetorial).",
+   "fonte": "Santos, Cap. 2, 2.3, PDF 17–18"
+  },
+  {
+   "id": "man011-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Ao reduzir a equação de movimento no referencial inercial a F = ΔU̇, o autor admite que:",
+   "afirmativas": [],
+   "opcoes": [
+    "a velocidade do navio é constante.",
+    "o navio não sofre qualquer força externa.",
+    "a massa adicional da água é desprezível.",
+    "o navio não possui velocidade angular.",
+    "a massa do navio é constante durante a manobra."
+   ],
+   "correta": 4,
+   "comentario": "A variação de massa pelo consumo de combustível é desprezada.",
+   "fonte": "Santos, Cap. 2, 2.4.1, PDF 18"
+  },
+  {
+   "id": "man011-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em movimento puro de translação, o navio, corpo rígido, pode ser tratado como:",
+   "afirmativas": [],
+   "opcoes": [
+    "um corpo deformável cuja geometria varia no tempo.",
+    "um conjunto de partículas com velocidades distintas.",
+    "um sistema de massa variável centrado na popa.",
+    "uma grande partícula com a massa concentrada no CG.",
+    "um corpo com massa concentrada no centro de carena."
+   ],
+   "correta": 3,
+   "comentario": "Todas as linhas permanecem paralelas ao sentido original.",
+   "fonte": "Santos, Cap. 2, 2.4.1, PDF 18"
+  },
+  {
+   "id": "man011-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Com origem no CG e massa constante, a equação da força longitudinal é:",
+   "afirmativas": [],
+   "opcoes": [
+    "X = Δ(u̇ + wq − vr)",
+    "X = Δ(u̇ + vp − uq)",
+    "X = Δ(u̇ + wr − vq)",
+    "X = Δ(u̇ − wq + vr)",
+    "X = Δ(u̇ + ur − wp)"
+   ],
+   "correta": 0,
+   "comentario": "As demais saem por permutação.",
+   "fonte": "Santos, Cap. 2, 2.4.2.1, PDF 19"
+  },
+  {
+   "id": "man011-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Aplicando o processo de permutação a X = Δ(u̇ + wq − vr), obtém-se para a força lateral:",
+   "afirmativas": [],
+   "opcoes": [
+    "Y = Δ(v̇ + vp − uq)",
+    "Y = Δ(v̇ − ur + wp)",
+    "Y = Δ(v̇ + ur − wp)",
+    "Y = Δ(v̇ + uq − wr)",
+    "Y = Δ(v̇ + wr − up)"
+   ],
+   "correta": 2,
+   "comentario": "Troca cíclica: u→v→w, p→q→r, X→Y.",
+   "fonte": "Santos, Cap. 2, 2.4.2.1, PDF 17 e 19"
+  },
+  {
+   "id": "man011-20",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Em X = Δ(u̇ + wq − vr), o termo u̇ é uma aceleração ________, e o conjunto (wq − vr) é uma aceleração ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "translacional; de Coriolis",
+    "translacional; centrípeta",
+    "angular; de Euler",
+    "angular; centrípeta",
+    "centrípeta; translacional"
+   ],
+   "correta": 1,
+   "comentario": "u̇, v̇, ẇ: translacionais; (wq − vr), (ur − wp), (vp − uq): centrípetas.",
+   "fonte": "Santos, Cap. 2, 2.4.2.1, PDF 19"
+  },
+  {
+   "id": "man011-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A quantidade de movimento angular de um elemento de massa, como definida por Euler, resulta do produto vetorial:",
+   "afirmativas": [],
+   "opcoes": [
+    "do vetor força externa pelo vetor velocidade do centro de massa.",
+    "do vetor posição do elemento pela quantidade de movimento rotacional.",
+    "da massa do elemento pela velocidade de translação do navio.",
+    "da velocidade angular pela velocidade linear do centro de massa.",
+    "do momento de inércia pela aceleração angular do corpo."
+   ],
+   "correta": 1,
+   "comentario": "H = R × dm(Ω × R).",
+   "fonte": "Santos, Cap. 2, 2.4.2.2, PDF 19"
+  },
+  {
+   "id": "man011-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Com os eixos no CG, tomados como eixos principais de inércia, o tensor de inércia:",
+   "afirmativas": [],
+   "opcoes": [
+    "iguala os três momentos de inércia entre si.",
+    "mantém apenas os produtos de inércia fora da diagonal.",
+    "fica nulo, pois os momentos de inércia se anulam.",
+    "fica diagonal, pois os produtos de inércia são nulos.",
+    "torna-se variável no tempo mesmo com massa constante."
+   ],
+   "correta": 3,
+   "comentario": "Resulta H = Ix p î + Iy q ĵ + Iz r k̂.",
+   "fonte": "Santos, Cap. 2, 2.4.2.2, PDF 20"
+  },
+  {
+   "id": "man011-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na convenção SNAME, os momentos K, M e N estão associados, respectivamente, a:",
+   "afirmativas": [],
+   "opcoes": [
+    "roll, pitch e yaw.",
+    "surge, sway e heave.",
+    "roll, yaw e pitch.",
+    "yaw, pitch e roll.",
+    "pitch, roll e yaw."
+   ],
+   "correta": 0,
+   "comentario": "M = Kî + Mĵ + Nk̂.",
+   "fonte": "Santos, Cap. 2, 2.4.2.2, PDF 21"
+  },
+  {
+   "id": "man011-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Com origem no CG e eixos principais, o momento de guinada é dado por:",
+   "afirmativas": [],
+   "opcoes": [
+    "N = Iz ṙ + (Iy − Ix)pq",
+    "N = Iz r + (Ix − Iy)pq",
+    "N = Iz ṙ + (Ix − Iz)pr",
+    "N = Iz ṙ + (Iz − Iy)qr",
+    "N = Ix ṗ + (Iy − Ix)pq"
+   ],
+   "correta": 0,
+   "comentario": "K = Ix ṗ + (Iz − Iy)qr; M = Iy q̇ + (Ix − Iz)pr.",
+   "fonte": "Santos, Cap. 2, 2.4.2.2, PDF 21"
+  },
+  {
+   "id": "man011-25",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Os termos (Iz − Iy)qr, (Ix − Iz)pr e (Iy − Ix)pq representam momentos devidos a:",
+   "afirmativas": [],
+   "opcoes": [
+    "variação de massa pelo consumo de combustível.",
+    "efeitos giroscópicos, como precessão e nutação.",
+    "resistência hidrodinâmica ao avanço do casco.",
+    "acelerações translacionais do centro de gravidade.",
+    "forças de empuxo no centro de carena."
+   ],
+   "correta": 1,
+   "comentario": "Já ṗ, q̇, ṙ são acelerações angulares.",
+   "fonte": "Santos, Cap. 2, 2.4.2.2, PDF 21"
+  },
+  {
+   "id": "man011-26",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Analise as afirmativas sobre a construção da equação de movimento e assinale a opção correta.",
+   "afirmativas": [
+    "As forças externas são relacionadas à aceleração resultante pela segunda lei de Newton.",
+    "As forças sobre o navio independem significativamente de sua geometria.",
+    "A assimetria dinâmica causada pelo sentido de rotação de um único hélice pode ser tratada e controlada.",
+    "A quantidade de movimento translacional relaciona-se aos momentos, e a angular, às forças."
+   ],
+   "opcoes": [
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I é verdadeira."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: introdução do capítulo. II – falsa: dependem significativamente da geometria. III – verdadeira: seção 2.1. IV – falsa: é o contrário.",
+   "fonte": "Santos, Cap. 2, 2.1 e 2.4.2, PDF 14 e 19"
+  }
+ ]
+}

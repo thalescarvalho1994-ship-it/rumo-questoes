@@ -1,0 +1,518 @@
+{
+ "materia": "LEG",
+ "sessao": "LEG-01.1",
+ "titulo": "Estrutura da Autoridade Marítima: LC 97/1999, art. 17, e Portaria 37/MB/MD/2022",
+ "fonte_geral": "LC 97/1999, art. 17 (PDF 5–6); Portaria 37/MB/MD, de 21/02/2022 (PDF 1–15)",
+ "cor": "#FFD23F",
+ "questoes": [
+  {
+   "id": "leg011-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Para o trato das atribuições subsidiárias particulares da Marinha, é designado \"Autoridade Marítima\":",
+   "afirmativas": [],
+   "opcoes": [
+    "o Chefe do Estado-Maior da Armada.",
+    "o Comandante da Marinha.",
+    "o Ministro da Defesa.",
+    "o Diretor-Geral de Navegação.",
+    "o Diretor de Portos e Costas."
+   ],
+   "correta": 1,
+   "comentario": "Parágrafo único do art. 17 da LC 97. O Chefe do Estado-Maior da Armada é o Assessor da AM.",
+   "fonte": "LC 97/1999, art. 17, parágrafo único, PDF 6"
+  },
+  {
+   "id": "leg011-02",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São atribuições subsidiárias particulares da Marinha previstas no art. 17 da LC 97, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "prover a segurança da navegação aérea sobre o mar.",
+    "implementar e fiscalizar o cumprimento de leis no mar e nas águas interiores.",
+    "orientar e controlar a Marinha Mercante, no que interessa à defesa nacional.",
+    "contribuir para a formulação de políticas nacionais que digam respeito ao mar.",
+    "prover a segurança da navegação aquaviária."
+   ],
+   "correta": 0,
+   "comentario": "Segurança da navegação aérea é atribuição da Aeronáutica (art. 18, II).",
+   "fonte": "LC 97/1999, arts. 17 e 18, PDF 5–6"
+  },
+  {
+   "id": "leg011-03",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "A Marinha coopera com os órgãos federais na repressão aos delitos de repercussão nacional ou internacional na forma de apoio ________, de inteligência, de comunicações e de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "logístico; polícia judiciária",
+    "operacional; instrução",
+    "logístico; instrução",
+    "bélico; fiscalização",
+    "logístico; patrulhamento"
+   ],
+   "correta": 2,
+   "comentario": "Art. 17, V.",
+   "fonte": "LC 97/1999, art. 17, V, PDF 6"
+  },
+  {
+   "id": "leg011-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "As atribuições da Autoridade Marítima NÃO abrangem, segundo o art. 1º do Anexo da Portaria 37, os assuntos relacionados com:",
+   "afirmativas": [],
+   "opcoes": [
+    "a cooperação na repressão aos delitos no mar.",
+    "a formulação de políticas nacionais sobre o mar.",
+    "a defesa da Pátria e a garantia da lei e da ordem.",
+    "a Marinha Mercante e suas atividades correlatas.",
+    "a segurança da navegação aquaviária."
+   ],
+   "correta": 2,
+   "comentario": "A AM trata das atribuições subsidiárias.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 1º, PDF 2"
+  },
+  {
+   "id": "leg011-05",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a figura da estrutura da Autoridade Marítima ao seu titular.\n(1) Autoridade Marítima\n(2) Assessor da Autoridade Marítima\n(3) Agentes da Autoridade Marítima\n\n( ) Titulares de outras OM e prepostos com atribuições pelas NORMAM.\n( ) Comandante da Marinha.\n( ) Chefe do Estado-Maior da Armada.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 3 – 1",
+    "3 – 1 – 2",
+    "2 – 1 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Arts. 1º, 4º e 5º.",
+   "fonte": "Portaria 37/MB/MD, Anexo, arts. 1º, 4º e 5º, PDF 2–3"
+  },
+  {
+   "id": "leg011-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A supervisão dos Agentes da Autoridade Marítima subordinados compete:",
+   "afirmativas": [],
+   "opcoes": [
+    "aos Comandantes dos Distritos Navais a que estejam subordinados.",
+    "ao Diretor-Geral de Navegação, por meio de suas Diretorias.",
+    "ao Comandante de Operações Navais, em âmbito nacional.",
+    "ao Diretor de Portos e Costas, em qualquer área de jurisdição.",
+    "ao Chefe do Estado-Maior da Armada, como Assessor da AM."
+   ],
+   "correta": 0,
+   "comentario": "Parágrafo único do art. 5º.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 5º, PDF 3"
+  },
+  {
+   "id": "leg011-07",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Compete ao Chefe do Estado-Maior da Armada, como Assessor da AM, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "manter a estrutura da AM atualizada em relação à legislação.",
+    "propor responsáveis por atribuições não especificadas na estrutura.",
+    "criar Grupos de Trabalho para o trato de assuntos da AM.",
+    "julgar em última instância os recursos sobre multas.",
+    "dirimir dúvidas sobre as atribuições da Autoridade Marítima."
+   ],
+   "correta": 3,
+   "comentario": "O julgamento em última instância dos recursos sobre multas cabe ao DPC.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 6º, PDF 3"
+  },
+  {
+   "id": "leg011-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O DGN e o DPC são Representantes da AM para orientar e controlar a Marinha Mercante, juntamente com o:",
+   "afirmativas": [],
+   "opcoes": [
+    "Comandante em Chefe da Esquadra, responsável pela Patrulha Naval.",
+    "Comandante de Operações Navais, responsável pelo emprego dos meios.",
+    "Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
+    "Diretor de Hidrografia e Navegação, responsável pelas cartas náuticas.",
+    "Chefe do Estado-Maior da Armada, na condição de Assessor da AM."
+   ],
+   "correta": 2,
+   "comentario": "Art. 7º.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 7º, PDF 4"
+  },
+  {
+   "id": "leg011-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Quanto ao Ensino Profissional Marítimo, compete ao Diretor-Geral de Navegação:",
+   "afirmativas": [],
+   "opcoes": [
+    "fiscalizar o ensino nos estabelecimentos navais.",
+    "estabelecer a Política desse ensino.",
+    "gerir o Fundo de Desenvolvimento do ensino.",
+    "baixar os atos relativos a esse ensino.",
+    "expedir certidões do pessoal mercante."
+   ],
+   "correta": 1,
+   "comentario": "Os demais itens são do DPC.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 7º, §§ 1º e 2º, PDF 4"
+  },
+  {
+   "id": "leg011-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Fornecer orientações aos navios de bandeira brasileira ou afretados por empresas brasileiras com relação à sua proteção compete ao:",
+   "afirmativas": [],
+   "opcoes": [
+    "Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
+    "Comandante de Operações Navais, como responsável pelo socorro no mar.",
+    "Diretor-Geral de Navegação, como supervisor das atividades mercantes.",
+    "Comandante do Distrito Naval em cuja área de jurisdição o navio opere.",
+    "Diretor de Portos e Costas, como responsável pela Marinha Mercante."
+   ],
+   "correta": 0,
+   "comentario": "Art. 7º, § 3º.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 7º, § 3º, PDF 4"
+  },
+  {
+   "id": "leg011-11",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Uma norma deve definir a zona em que a praticagem é obrigatória e as embarcações dispensadas. A competência é do:",
+   "afirmativas": [],
+   "opcoes": [
+    "Diretor-Geral de Navegação.",
+    "Diretor de Hidrografia e Navegação.",
+    "Comandante do Distrito Naval.",
+    "Comandante de Operações Navais.",
+    "Diretor de Portos e Costas."
+   ],
+   "correta": 4,
+   "comentario": "Art. 9º, § 1º, II.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 9º, § 1º, II, PDF 6"
+  },
+  {
+   "id": "leg011-12",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o ato ao Representante da AM competente e assinale a sequência correta.\n(1) Regulamentar o serviço de praticagem (NORMAM)\n(2) Determinar a elaboração dos Avisos aos Navegantes\n(3) Aprovar normas, na MB, sobre socorro de vida humana no mar\n(4) Coordenar as Administrações dos Portos no que concerne à AM\n\n( ) Diretor de Hidrografia e Navegação.\n( ) Comandante de Operações Navais.\n( ) Diretor de Portos e Costas.\n( ) Comandantes dos Distritos Navais.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 3 – 1",
+    "2 – 3 – 1 – 4",
+    "3 – 1 – 2 – 4",
+    "4 – 2 – 1 – 3",
+    "1 – 4 – 3 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Regulamentar o serviço de praticagem (NORMAM): diretor de Portos e Costas. Determinar a elaboração dos Avisos aos Navegantes: diretor de Hidrografia e Navegação. Aprovar normas, na MB, sobre socorro de vida humana no mar: comandante de Operações Navais. Coordenar as Administrações dos Portos no que concerne à AM: comandantes dos Distritos Navais.",
+   "fonte": "Portaria 37/MB/MD, Anexo, arts. 8º e 9º, PDF 5–9"
+  },
+  {
+   "id": "leg011-13",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "Compete ao Diretor de Hidrografia e Navegação aprovar NORMAM relativas aos assuntos abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "atividades de meteorologia marítima.",
+    "levantamentos hidrográficos e cartas náuticas.",
+    "funcionamento de sinais e auxílios à navegação.",
+    "utilização de faróis.",
+    "tráfego e permanência de embarcações."
+   ],
+   "correta": 4,
+   "comentario": "Tráfego e permanência é NORMAM do DPC.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 9º, §§ 1º, X, e 2º, VII, PDF 7 e 9"
+  },
+  {
+   "id": "leg011-14",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Quanto à Tarifa de Utilização de Faróis, o valor é atualizado pelo:",
+   "afirmativas": [],
+   "opcoes": [
+    "DGN, mediante proposta do DPC.",
+    "DHN, mediante proposta do DGN.",
+    "DGN, mediante proposta do DHN.",
+    "ComOpNav, mediante proposta do DHN.",
+    "DPC, mediante proposta do DHN."
+   ],
+   "correta": 2,
+   "comentario": "Art. 8º, § 2º, II.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 8º, § 2º, II, PDF 6"
+  },
+  {
+   "id": "leg011-15",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre competências na estrutura da Autoridade Marítima, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Cabe ao Comandante de Operações Navais, e não aos Distritos, adotar as medidas administrativas previstas na LESTA.",
+    "Cabe aos Comandantes dos Distritos Navais coordenar a redução de danos em sinistros e o salvamento de náufragos.",
+    "Cabe ao Diretor-Geral de Navegação determinar a edição das cartas e publicações náuticas.",
+    "Cabe ao DPC estabelecer as Regras Especiais complementares ao RIPEAM para rios, canais, lagoas e lagos."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas II e IV são verdadeiras."
+   ],
+   "correta": 4,
+   "comentario": "I – falsa: as medidas administrativas da LESTA cabem aos Comandantes dos Distritos Navais. II – verdadeira: art. 10, V. III – falsa: é do Diretor de Hidrografia e Navegação. IV – verdadeira: art. 9º, § 1º, XVII.  Tema semelhante já caiu (2012, q. 34), com base na antiga Portaria 156/MB.",
+   "fonte": "Portaria 37/MB/MD, Anexo, arts. 9º e 10, PDF 8–10"
+  },
+  {
+   "id": "leg011-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "São Representantes da AM para o Socorro e Salvamento:",
+   "afirmativas": [],
+   "opcoes": [
+    "o Diretor de Portos e Costas.",
+    "o Diretor-Geral de Navegação.",
+    "o Comandante de Operações Navais.",
+    "os Comandantes dos Distritos Navais.",
+    "os Capitães dos Portos."
+   ],
+   "correta": 3,
+   "comentario": "Art. 10. Note que o ComOpNav tem competências de socorro no art. 8º, mas o Representante nomeado para a subseção é o Comandante de Distrito.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 10, PDF 10"
+  },
+  {
+   "id": "leg011-17",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre as competências do Comandante de Operações Navais.",
+   "afirmativas": [],
+   "opcoes": [
+    "Aprovar normas sobre cobrança de serviços de salvamento marítimo.",
+    "Supervisionar a Patrulha Naval e a Inspeção Naval.",
+    "Coordenar a assistência e salvamento de embarcação em perigo.",
+    "Julgar, em última instância, os recursos sobre multas por poluição.",
+    "Elaborar e revisar normas de Patrulha Naval e Inspeção Naval."
+   ],
+   "correta": 3,
+   "comentario": "Os recursos sobre multas por poluição são julgados em última instância pelo DPC.",
+   "fonte": "Portaria 37/MB/MD, Anexo, arts. 8º, 11 e 14, PDF 5, 11 e 14"
+  },
+  {
+   "id": "leg011-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Quanto à Patrulha Naval e à Inspeção Naval, o Comandante em Chefe da Esquadra:",
+   "afirmativas": [],
+   "opcoes": [
+    "promove eventualmente a sua execução.",
+    "promove a sua execução em caráter permanente.",
+    "não possui qualquer competência.",
+    "supervisiona a sua execução pelos Distritos.",
+    "elabora e revisa as suas normas."
+   ],
+   "correta": 0,
+   "comentario": "Art. 14, § 2º, I.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 14, PDF 14–15"
+  },
+  {
+   "id": "leg011-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Uma obra à margem de um rio foi feita em desacordo com as normas da AM. Ordenar a sua demolição compete ao:",
+   "afirmativas": [],
+   "opcoes": [
+    "Comandante de Operações Navais.",
+    "Comandante do Distrito Naval.",
+    "Diretor de Hidrografia e Navegação.",
+    "Diretor de Portos e Costas.",
+    "Chefe do Estado-Maior da Armada."
+   ],
+   "correta": 1,
+   "comentario": "Art. 9º, § 3º, X.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 9º, § 3º, X, PDF 10"
+  },
+  {
+   "id": "leg011-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Delegar aos municípios a fiscalização do tráfego de embarcações que ponham em risco pessoas nas áreas adjacentes às praias compete:",
+   "afirmativas": [],
+   "opcoes": [
+    "aos Comandantes dos Distritos Navais.",
+    "ao Comandante de Operações Navais.",
+    "ao Diretor-Geral de Navegação.",
+    "aos Capitães dos Portos.",
+    "ao Diretor de Portos e Costas."
+   ],
+   "correta": 0,
+   "comentario": "Praias marítimas, fluviais ou lacustres.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 9º, § 3º, XII, PDF 10"
+  },
+  {
+   "id": "leg011-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os recursos sobre multas por infração aos regulamentos de segurança da navegação são julgados, em última instância, pelo:",
+   "afirmativas": [],
+   "opcoes": [
+    "Comandante do Distrito Naval.",
+    "Diretor-Geral de Navegação.",
+    "Tribunal Marítimo.",
+    "Comandante da Marinha.",
+    "Diretor de Portos e Costas."
+   ],
+   "correta": 4,
+   "comentario": "Art. 9º, § 1º, XI.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 9º, § 1º, XI, PDF 8"
+  },
+  {
+   "id": "leg011-22",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Em matéria de meio ambiente, compete ao Diretor de Portos e Costas, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "julgar em última instância os recursos sobre multas por poluição.",
+    "acompanhar incidentes de poluição por óleo em cada área distrital.",
+    "determinar os certificados de garantia financeira de navios brasileiros.",
+    "encaminhar apurações ao órgão federal de meio ambiente.",
+    "coordenar a aplicação da legislação ambiental pelos Agentes da AM."
+   ],
+   "correta": 1,
+   "comentario": "Acompanhar e avaliar incidentes de poluição por óleo em sua jurisdição cabe aos Distritos.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 11, PDF 11"
+  },
+  {
+   "id": "leg011-23",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Sobre coisas ou bens afundados, associe o ato à autoridade.\n(1) Chefe do Estado-Maior da Armada\n(2) Diretor de Portos e Costas\n(3) Comandantes dos Distritos Navais\n\n( ) Autorizar a remoção de bens que não passaram ao domínio da União.\n( ) Autorizar a pesquisa de bens que não estejam sob domínio da União.\n( ) Autorizar a remoção de bens que já passaram ao domínio da União.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1",
+    "3 – 1 – 2",
+    "2 – 3 – 1",
+    "1 – 3 – 2",
+    "1 – 2 – 3"
+   ],
+   "correta": 0,
+   "comentario": "Art. 12, §§ 1º, I; 3º, II; e 5º, I.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 12, PDF 12–13"
+  },
+  {
+   "id": "leg011-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Autorizar pesquisas e investigações científicas na plataforma continental e em águas jurisdicionais compete ao:",
+   "afirmativas": [],
+   "opcoes": [
+    "Diretor de Hidrografia e Navegação.",
+    "Diretor-Geral de Navegação.",
+    "Chefe do Estado-Maior da Armada.",
+    "Diretor de Portos e Costas.",
+    "Comandante do Distrito Naval."
+   ],
+   "correta": 2,
+   "comentario": "O DHN acompanha e analisa os resultados; os Distritos fiscalizam.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 12, § 1º, III, PDF 12"
+  },
+  {
+   "id": "leg011-25",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio estrangeiro de pesquisa autorizado embarcará e desembarcará o observador brasileiro em portos nacionais. Quem o designa é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "Chefe do Estado-Maior da Armada.",
+    "Comandante do Distrito Naval.",
+    "Comandante de Operações Navais.",
+    "Diretor de Hidrografia e Navegação.",
+    "Diretor-Geral de Navegação."
+   ],
+   "correta": 4,
+   "comentario": "Embarque E desembarque em portos nacionais: DGN. Embarque OU desembarque em porto estrangeiro: CEMA.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 12, §§ 1º, V, e 2º, III, PDF 12–13"
+  },
+  {
+   "id": "leg011-26",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A função de Secretário-Executivo da Comissão Coordenadora para os Assuntos da IMO (CCA-IMO) é exercida pelo:",
+   "afirmativas": [],
+   "opcoes": [
+    "Chefe do Estado-Maior da Armada.",
+    "Diretor de Portos e Costas.",
+    "Secretário da CIRM.",
+    "Diretor-Geral de Navegação.",
+    "Comandante de Operações Navais."
+   ],
+   "correta": 3,
+   "comentario": "O CEMA coordena os órgãos nacionais na Comissão; o DGN é o Secretário-Executivo.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 12, § 2º, PDF 12"
+  },
+  {
+   "id": "leg011-27",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O Representante da AM para a Antártica e os Recursos do Mar é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "Diretor de Hidrografia e Navegação.",
+    "Diretor-Geral de Navegação.",
+    "Secretário da Comissão Interministerial para os Recursos do Mar.",
+    "Comandante de Operações Marítimas e Proteção da Amazônia Azul.",
+    "Chefe do Estado-Maior da Armada."
+   ],
+   "correta": 2,
+   "comentario": "Coordena também a atualização do Plano Nacional de Gerenciamento Costeiro.",
+   "fonte": "Portaria 37/MB/MD, Anexo, art. 13, PDF 14"
+  },
+  {
+   "id": "leg011-28",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "A Portaria 37/MB/MD revogou a Portaria que antes estruturava a Autoridade Marítima, a de nº:",
+   "afirmativas": [],
+   "opcoes": [
+    "37/MB, de 2012.",
+    "156/MB, de 2004.",
+    "97/MB, de 1999.",
+    "12/MB, de 2003.",
+    "285/MB, de 2020."
+   ],
+   "correta": 1,
+   "comentario": "As provas antigas citam a 156/MB; hoje vale a 37/MB/MD. A 285/MB/2020 é citada no ato de revogação.",
+   "fonte": "Portaria 37/MB/MD, art. 3º, PDF 1"
+  }
+ ]
+}

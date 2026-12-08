@@ -1,0 +1,374 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-04.1",
+ "titulo": "Manter o rumo, quebrar a guinada, curva de zigue-zague, índices de Nomoto e ponto pivô",
+ "fonte_geral": "Santos, A manobrabilidade do navio no século 21, Cap. 5 (PDF 74–85)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man041-01",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe a qualidade de manobra à sua definição e assinale a sequência correta.\n(1) Habilidade para manter o rumo\n(2) Capacidade para quebrar a guinada\n(3) Capacidade para executar um giro\n\n( ) Manter trajetória ou rumo, com timoneiro ou piloto automático, sem oscilações excessivas.\n( ) Habilidade de girar empregando especificamente todo o leme.\n( ) Resposta do casco que guina num sentido quando o leme vai para o oposto.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "2 – 3 – 1",
+    "2 – 1 – 3",
+    "3 – 2 – 1",
+    "3 – 1 – 2"
+   ],
+   "correta": 0,
+   "comentario": "Habilidade para manter o rumo: manter trajetória ou rumo, com timoneiro ou piloto automático, sem oscilações excessivas. Capacidade para quebrar a guinada: resposta do casco que guina num sentido quando o leme vai para o oposto. Capacidade para executar um giro: habilidade de girar empregando especificamente todo o leme.",
+   "fonte": "Santos, item 5.1, PDF 74–75"
+  },
+  {
+   "id": "man041-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Um bom timoneiro compensa o atraso de resposta do casco antecipando o leme (avanço de fase). Segundo a IMO, citada por Santos, esse avanço é da ordem de:",
+   "afirmativas": [],
+   "opcoes": [
+    "70º a 90º.",
+    "1º a 3º.",
+    "25º a 35º.",
+    "10º a 20º.",
+    "40º a 60º."
+   ],
+   "correta": 3,
+   "comentario": "A antecipação aumenta indiretamente a efetividade do leme.",
+   "fonte": "Santos, item 5.1, PDF 75"
+  },
+  {
+   "id": "man041-03",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Segundo o PNA, citado por Santos, a habilidade de mudar e manter a trajetória depende dos elementos abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "da força e do momento gerados pelo dispositivo de controle.",
+    "do comprimento do cabo de reboque empregado.",
+    "da resposta dinâmica do navio, com controles fixos.",
+    "da rapidez em identificar o erro de trajetória.",
+    "da magnitude e frequência dos distúrbios externos."
+   ],
+   "correta": 1,
+   "comentario": "Os cinco elementos incluem ainda o tempo de resposta para mover o leme.",
+   "fonte": "Santos, item 5.2, PDF 76"
+  },
+  {
+   "id": "man041-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "A curva de zigue-zague, desenvolvida em 1927 no Instituto de Pesquisas de Hamburgo, deve-se ao professor:",
+   "afirmativas": [],
+   "opcoes": [
+    "Abkowitz.",
+    "Bech.",
+    "Kempf.",
+    "Nomoto.",
+    "Dieudonné."
+   ],
+   "correta": 2,
+   "comentario": "Também chamada curva Z, de sobrepasso (overshoot) ou de Kempf.",
+   "fonte": "Santos, item 5.3, PDF 76"
+  },
+  {
+   "id": "man041-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Entre as manobras padrão, a que indica a capacidade do leme de gerar forças no casco para governar o navio é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "curva de giro de 360º.",
+    "curva de zigue-zague (Kempf).",
+    "manobra de pull-out.",
+    "espiral reversa (Bech).",
+    "espiral direta (Dieudonné)."
+   ],
+   "correta": 1,
+   "comentario": "Já caiu (2006, q32) e (2011, q1, afirmativa III).",
+   "fonte": "Santos, item 5.3, PDF 76"
+  },
+  {
+   "id": "man041-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Num zigue-zague 10/10 iniciado a boreste, o leme deve ser invertido para 10º a bombordo (segunda execução) quando:",
+   "afirmativas": [],
+   "opcoes": [
+    "a razão de guinada alcançar 10º por minuto.",
+    "o navio tiver percorrido 10 comprimentos.",
+    "tiverem decorrido 10 segundos da ordem.",
+    "a proa tiver variado 10º do rumo inicial.",
+    "a proa voltar ao rumo inicial."
+   ],
+   "correta": 3,
+   "comentario": "Zigue-zague ψ/δ: leme δ mantido até a variação de aproamento ψ.",
+   "fonte": "Santos, item 5.3, PDF 76"
+  },
+  {
+   "id": "man041-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "O ângulo de sobrepasso (overshoot) é o quanto o navio continua guinando no sentido ________ depois de o leme ser invertido; no seu valor máximo, a razão de guinada é ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "original; máxima",
+    "oposto; máxima",
+    "original; constante e diferente de zero",
+    "original; nula",
+    "oposto; nula"
+   ],
+   "correta": 3,
+   "comentario": "Sendo máximo do aproamento, a derivada no tempo é zero.",
+   "fonte": "Santos, item 5.3, PDF 77"
+  },
+  {
+   "id": "man041-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o tempo medido no zigue-zague à sua definição e assinale a sequência correta.\n(1) Alcance (reach)\n(2) Tempo para completar um ciclo\n(3) Tempo para quebrar a guinada\n\n( ) Da inversão do leme até a mudança de aproamento em relação à direção original.\n( ) Da primeira execução até a proa voltar ao rumo inicial após a segunda execução.\n( ) Da primeira execução até a proa voltar ao rumo inicial após a terceira execução.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 3 – 1",
+    "1 – 3 – 2",
+    "3 – 1 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Alcance (reach): da primeira execução até a proa voltar ao rumo inicial após a segunda execução. Tempo para completar um ciclo: da primeira execução até a proa voltar ao rumo inicial após a terceira execução. Tempo para quebrar a guinada: da inversão do leme até a mudança de aproamento em relação à direção original.",
+   "fonte": "Santos, item 5.3, PDF 76"
+  },
+  {
+   "id": "man041-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Santos justifica a preferência por iniciar o zigue-zague a boreste porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "o hélice de passo direito só permite o teste nesse bordo.",
+    "o leme é sempre mais eficiente quando carregado a BE.",
+    "na situação de roda a roda do RIPEAM a manobra é para BE.",
+    "o momento de Munk se anula nas guinadas para boreste.",
+    "a espiral direta precisa começar pelo bordo oposto."
+   ],
+   "correta": 2,
+   "comentario": "O primeiro overshoot nessa condição é o de maior interesse.",
+   "fonte": "Santos, item 5.3, PDF 77"
+  },
+  {
+   "id": "man041-10",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre as medidas de controle do zigue-zague, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O overshoot de aproamento aumenta com a velocidade e com a efetividade do leme.",
+    "O overshoot de aproamento diminui com o aumento da estabilidade.",
+    "O desvio lateral de trajetória aumenta com a efetividade do leme.",
+    "O tempo até a segunda execução mede diretamente a habilidade de mudar o rumo."
+   ],
+   "opcoes": [
+    "Apenas I, II e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas II é verdadeira."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: item 5.4. II – verdadeira: item 5.4. III – falsa: diminui com o aumento de estabilidade e de efetividade do leme. IV – verdadeira: item 5.4. (Já houve cobrança sobre essas medidas na prova de 2006, q46.)",
+   "fonte": "Santos, item 5.4, PDF 78"
+  },
+  {
+   "id": "man041-11",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O prático precisa avaliar quanto antecipar o leme para o timoneiro governar em um canal estreito. A medida do zigue-zague mais diretamente indicativa é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o alcance (reach) em segundos.",
+    "o ângulo de sobrepasso de aproamento.",
+    "a velocidade angular média do leme.",
+    "o tempo para completar um ciclo.",
+    "o tempo para a primeira execução."
+   ],
+   "correta": 1,
+   "comentario": "Mede a contramanobrabilidade. Assunto cobrado em 2006 (q46).",
+   "fonte": "Santos, item 5.4, PDF 78"
+  },
+  {
+   "id": "man041-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em 1957, Nomoto simplificou a análise do governo tratando o navio como um sistema de controle, com ênfase na relação entre:",
+   "afirmativas": [],
+   "opcoes": [
+    "o empuxo do hélice e a velocidade de avanço.",
+    "a resistência de ondas e o número de Froude.",
+    "o calado a ré e o diâmetro tático.",
+    "a estabilidade transversal e o ângulo de banda.",
+    "a ação do leme e a resposta em guinada."
+   ],
+   "correta": 4,
+   "comentario": "Sem considerar em detalhe as forças envolvidas.",
+   "fonte": "Santos, item 5.5, PDF 78"
+  },
+  {
+   "id": "man041-13",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o índice de Nomoto ao seu significado e assinale a sequência correta.\n(1) K'\n(2) T1' e T2'\n(3) T3'\n\n( ) Constantes de tempo ligadas à rapidez de resposta e à estabilidade.\n( ) Relaciona-se à razão de guinada final no giro em equilíbrio.\n( ) Contribuição da velocidade do leme ao iniciar ou quebrar a guinada.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "2 – 3 – 1",
+    "2 – 1 – 3",
+    "3 – 2 – 1",
+    "1 – 2 – 3"
+   ],
+   "correta": 2,
+   "comentario": "K': relaciona-se à razão de guinada final no giro em equilíbrio. T1' e T2': constantes de tempo ligadas à rapidez de resposta e à estabilidade. T3': contribuição da velocidade do leme ao iniciar ou quebrar a guinada.",
+   "fonte": "Santos, itens 5.5.1 a 5.5.3, PDF 80"
+  },
+  {
+   "id": "man041-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Se os índices de tempo T1' e T2' de um navio forem muito grandes, o navio:",
+   "afirmativas": [],
+   "opcoes": [
+    "atinge uma razão de guinada final necessariamente maior.",
+    "torna-se instável em linha reta com controles fixos.",
+    "demora a iniciar e a quebrar uma guinada.",
+    "responde de imediato a qualquer ordem de leme.",
+    "passa a ter diâmetro de giro necessariamente menor."
+   ],
+   "correta": 2,
+   "comentario": "Quanto maiores, maior o atraso para chegar à razão desejada.",
+   "fonte": "Santos, item 5.5.1, PDF 80"
+  },
+  {
+   "id": "man041-15",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre os índices de Nomoto.",
+   "afirmativas": [],
+   "opcoes": [
+    "T3' é, em geral, o índice dominante.",
+    "Muitos mercantes têm pequenos índices negativos para serem governáveis.",
+    "T1' é maior que T2'.",
+    "Para um navio estável, T1' e T2' são positivos.",
+    "Muita estabilidade em linha reta prejudica a resposta ao leme."
+   ],
+   "correta": 0,
+   "comentario": "Nomoto: nenhum navio tem T3' dominante; é pequeno, próximo de T2'.",
+   "fonte": "Santos, itens 5.5.1 e 5.5.3, PDF 80"
+  },
+  {
+   "id": "man041-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "No modelo de primeira ordem (T·ṙ' + r' = K'·δ), a constante de tempo T é obtida por:",
+   "afirmativas": [],
+   "opcoes": [
+    "T3' − T1' − T2'.",
+    "T1' + T2' − T3'.",
+    "T1' − T2' − T3'.",
+    "T1' + T2' + T3'.",
+    "T1' × T2' / T3'."
+   ],
+   "correta": 1,
+   "comentario": "Descreve o governo com apenas K' e T.",
+   "fonte": "Santos, item 5.8, PDF 85"
+  },
+  {
+   "id": "man041-17",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Comparando quatro navios, deseja-se o de melhor qualidade de governo: grande guinada final, obtida e quebrada rapidamente. Ele tem:",
+   "afirmativas": [],
+   "opcoes": [
+    "K grande e T pequeno.",
+    "K nulo e T pequeno.",
+    "K pequeno e T grande.",
+    "K pequeno e T pequeno.",
+    "K grande e T grande."
+   ],
+   "correta": 0,
+   "comentario": "K indica habilidade para girar; T pequeno, resposta rápida.",
+   "fonte": "Santos, item 5.8.1, PDF 85"
+  },
+  {
+   "id": "man041-18",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre K e T.",
+   "afirmativas": [],
+   "opcoes": [
+    "T pequeno favorece a manutenção do rumo.",
+    "K grande tende a resultar em menor diâmetro de giro.",
+    "Habilidade para girar difere de rapidez de resposta.",
+    "T altera o valor da razão de guinada final.",
+    "K grande leva a razão de guinada final alta."
+   ],
+   "correta": 3,
+   "comentario": "T não influi na razão final; atua no tempo para alcançá-la.",
+   "fonte": "Santos, item 5.8.1, PDF 85"
+  },
+  {
+   "id": "man041-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Nomoto verificou que, para um mesmo navio mercante em marcha avante, a posição do ponto pivô de guinada em relação ao comprimento (xc/L):",
+   "afirmativas": [],
+   "opcoes": [
+    "fica fixa no centro de gravidade, qualquer que seja o ângulo de leme usado.",
+    "varia fortemente com o ângulo de leme, de 0 a 1,0 a partir do centro de gravidade.",
+    "coincide sempre com a roda de proa enquanto o navio descreve o giro.",
+    "é praticamente constante, entre 0,05 e 0,10 a partir da perpendicular de ré.",
+    "é praticamente constante, entre 0,30 e 0,40 a partir do centro de gravidade."
+   ],
+   "correta": 4,
+   "comentario": "Mesmo com Kv e K' variando, a razão permanece constante.",
+   "fonte": "Santos, item 5.7, PDF 85"
+  },
+  {
+   "id": "man041-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Pela relação cinemática, em giro uniforme a distância do ponto pivô ao centro de gravidade é dada por (R = raio; β = ângulo de deriva):",
+   "afirmativas": [],
+   "opcoes": [
+    "β / R.",
+    "R · tg 2β.",
+    "R / sen β.",
+    "R · cos β.",
+    "R · sen β."
+   ],
+   "correta": 4,
+   "comentario": "xc = R sen β, válida em princípio com razão de guinada constante.",
+   "fonte": "Santos, item 5.7, PDF 84"
+  }
+ ]
+}

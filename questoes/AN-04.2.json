@@ -1,0 +1,469 @@
+{
+ "materia": "AN",
+ "sessao": "AN-04.2",
+ "titulo": "PIANC 235, Cap. 2: canais e estreitos que limitam o projeto e características por tipo de navio",
+ "fonte_geral": "PIANC Report 235, Cap. 2 Vessel characteristics (PDF 9–19)",
+ "cor": "#3D8BFF",
+ "questoes": [
+  {
+   "id": "an042-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Sobre a distribuição de portes da frota mundial, o relatório afirma que:",
+   "afirmativas": [],
+   "opcoes": [
+    "independe de canais e restrições naturais.",
+    "é uniforme em todas as classes de graneleiros.",
+    "apresenta degraus e lacunas ditados pela demanda.",
+    "é fixada por convenção da IMO para cada tipo.",
+    "cresce de forma suave e linear com o porte."
+   ],
+   "correta": 2,
+   "comentario": "Ex.: quase não há graneleiros entre 120.000 e 150.000 DWT.",
+   "fonte": "PIANC 235, item 2.1, PDF 9"
+  },
+  {
+   "id": "an042-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Pelas eclusas antigas do Panamá (Panamax), os limites de boca e calado (água doce tropical) são:",
+   "afirmativas": [],
+   "opcoes": [
+    "32,31 m e 15,24 m.",
+    "28,50 m e 10,00 m.",
+    "51,25 m e 12,04 m.",
+    "49,00 m e 13,00 m.",
+    "32,31 m e 12,04 m."
+   ],
+   "correta": 4,
+   "comentario": "LOA 289,6 m (294,43 m para passageiros e contêineres).",
+   "fonte": "PIANC 235, item 2.2.1, PDF 9"
+  },
+  {
+   "id": "an042-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o limite das novas eclusas (Neopanamax) ao seu valor e assinale a sequência correta.\n(1) Boca\n(2) Comprimento total (LOA)\n(3) Calado em água doce tropical\n\n( ) 51,25 m.\n( ) 15,24 m.\n( ) 370,33 m.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "2 – 3 – 1",
+    "1 – 2 – 3",
+    "3 – 1 – 2"
+   ],
+   "correta": 0,
+   "comentario": "Boca: 51,25 m. Comprimento total (LOA): 370,33 m. Calado em água doce tropical: 15,24 m.",
+   "fonte": "PIANC 235, item 2.2.1, PDF 9"
+  },
+  {
+   "id": "an042-04",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um navio com boca de 60 m pretende cruzar Suez. Pela regra do relatório, seu calado máximo é aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "18,5 m.",
+    "16,8 m.",
+    "20,1 m.",
+    "15,2 m.",
+    "13,0 m."
+   ],
+   "correta": 1,
+   "comentario": "Entre 50 e 77,5 m de boca: T = 1006 / boca = 16,8 m.",
+   "fonte": "PIANC 235, item 2.2.2, PDF 10"
+  },
+  {
+   "id": "an042-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre o Canal de Suez, conforme o relatório (2022).",
+   "afirmativas": [],
+   "opcoes": [
+    "O maior calado, 20,1 m, associa-se à boca de 50 m.",
+    "A maior boca, 77,5 m, associa-se ao calado de 13,0 m.",
+    "A altura é limitada a 68 m sob a ponte.",
+    "A travessia é feita por três eclusas em degraus.",
+    "O LOA é de 400 m, podendo ser maior com permissão."
+   ],
+   "correta": 3,
+   "comentario": "Suez não tem eclusas; as eclusas em degraus são do Panamá.",
+   "fonte": "PIANC 235, itens 2.2.1 e 2.2.2, PDF 9–10"
+  },
+  {
+   "id": "an042-06",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "O Estreito de Malaca tem profundidade mínima de ________; um petroleiro Malaccamax típico chega a calado de ________ e ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "18 m; 16,5 m; 300.000 DWT",
+    "20 m; 15,2 m; 300.000 DWT",
+    "25 m; 22,5 m; 200.000 DWT",
+    "30 m; 20,5 m; 150.000 DWT",
+    "25 m; 20,5 m; 300.000 DWT"
+   ],
+   "correta": 4,
+   "comentario": "Comprimento máximo 333 m e boca 60 m.",
+   "fonte": "PIANC 235, item 2.2.3, PDF 10"
+  },
+  {
+   "id": "an042-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os porta-contêineres, projetados para alta velocidade e rápida operação, caracterizam-se por:",
+   "afirmativas": [],
+   "opcoes": [
+    "boca independente da largura padrão do contêiner.",
+    "coeficiente de bloco alto e praticamente constante.",
+    "casco afilado e muitos contêineres acima do convés.",
+    "dimensões idênticas para uma mesma capacidade TEU.",
+    "casco muito prismático e baixa velocidade de cruzeiro."
+   ],
+   "correta": 2,
+   "comentario": "A boca é múltiplo da largura padrão do contêiner.",
+   "fonte": "PIANC 235, item 2.3.1, PDF 10"
+  },
+  {
+   "id": "an042-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os graneleiros e mineraleiros, projetados para maximizar a carga, têm:",
+   "afirmativas": [],
+   "opcoes": [
+    "casco afilado e cruzeiro em torno de 24 nós.",
+    "grandes áreas vélicas e casco de forte alquebramento.",
+    "propulsão azimutal e cruzeiro em torno de 20 nós.",
+    "casco trimarã e cruzeiro em torno de 30 nós.",
+    "casco mais prismático e cruzeiro em torno de 14 nós."
+   ],
+   "correta": 4,
+   "comentario": "Longos costados paralelos; velocidade é menos importante.",
+   "fonte": "PIANC 235, item 2.3.2, PDF 11"
+  },
+  {
+   "id": "an042-09",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre os graneleiros, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Os maiores chegam a cerca de 405.000 DWT.",
+    "Cerca de 60% têm menos de 65.000 DWT, muitos com guindastes próprios.",
+    "Os de mais de 65.000 DWT costumam ser geared (com guindastes).",
+    "Navios especializados ficam fora das tabelas de dimensões."
+   ],
+   "opcoes": [
+    "Apenas I e IV são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "I, II, III e IV são verdadeiras.",
+    "Apenas I, II e IV são verdadeiras.",
+    "Apenas II e IV são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "I – verdadeira: item 2.3.2. II – verdadeira: item 2.3.2. III – falsa: são ungeared (sem guindastes). IV – verdadeira: item 2.3.2.",
+   "fonte": "PIANC 235, item 2.3.2, PDF 11"
+  },
+  {
+   "id": "an042-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Para navios de cruzeiro, a passagem de classe Panamax para Post-Panamax ocorre em torno de:",
+   "afirmativas": [],
+   "opcoes": [
+    "230.000 GT.",
+    "95.000 GT.",
+    "45.000 GT.",
+    "150.000 GT.",
+    "65.000 GT."
+   ],
+   "correta": 1,
+   "comentario": "Todos acima disso têm boca maior que 32,26 m.",
+   "fonte": "PIANC 235, item 2.3.3, PDF 12"
+  },
+  {
+   "id": "an042-11",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre navios de cruzeiro.",
+   "afirmativas": [],
+   "opcoes": [
+    "Os grandes geralmente têm bow thrusters (impelidores de proa).",
+    "São descritos por GT em vez de DWT.",
+    "Os maiores já não conseguem transitar pelo Canal do Panamá.",
+    "Têm muitas portas no casco usadas no abastecimento.",
+    "Muitos têm duas medidas de boca, no cais e acima dele."
+   ],
+   "correta": 2,
+   "comentario": "Os maiores ainda transitam pelas Third Locks (boca limite 51,25 m).",
+   "fonte": "PIANC 235, item 2.3.3, PDF 12"
+  },
+  {
+   "id": "an042-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Quanto aos chemical tankers (navios químicos), o relatório informa que:",
+   "afirmativas": [],
+   "opcoes": [
+    "em sua maioria superam 100.000 DWT.",
+    "são pequenos, e nenhum passa de 50.000 DWT.",
+    "têm 80% da frota acima de 50.000 DWT.",
+    "são todos de gás liquefeito pressurizado.",
+    "chegam a 300.000 DWT, como os VLCC."
+   ],
+   "correta": 1,
+   "comentario": "80% têm menos de 5.000 DWT.",
+   "fonte": "PIANC 235, item 2.3.4, PDF 13"
+  },
+  {
+   "id": "an042-13",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um terminal receberá um petroleiro especial que transporta produto de densidade diferente da dos líquidos usuais. A dimensão que mais pode divergir do padrão do mesmo DWT é:",
+   "afirmativas": [],
+   "opcoes": [
+    "a boca.",
+    "o calado aéreo.",
+    "o pontal moldado.",
+    "o calado.",
+    "o comprimento total."
+   ],
+   "correta": 3,
+   "comentario": "Comprimento e boca dos petroleiros variam pouco para um mesmo DWT.",
+   "fonte": "PIANC 235, item 2.3.4, PDF 13"
+  },
+  {
+   "id": "an042-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O porte dos gas carriers (gaseiros) é expresso em:",
+   "afirmativas": [],
+   "opcoes": [
+    "unidades equivalentes a vinte pés.",
+    "capacidade de gás líquido em m³.",
+    "toneladas de deslocamento leve.",
+    "toneladas de porte bruto, apenas.",
+    "arqueação bruta, como nos cruzeiros."
+   ],
+   "correta": 1,
+   "comentario": "Item 2.3.5.",
+   "fonte": "PIANC 235, item 2.3.5, PDF 15"
+  },
+  {
+   "id": "an042-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o gaseiro à temperatura criogênica ou à característica.\n(1) LNG\n(2) LPG\n(3) Gaseiro pequeno, abaixo de cerca de 15.000 m³\n\n( ) Semipressurizado e refrigerado ou totalmente pressurizado\n( ) −161 ºC\n( ) −48 ºC",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 2 – 1",
+    "1 – 3 – 2",
+    "3 – 1 – 2",
+    "2 – 1 – 3",
+    "2 – 3 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Itens 2.3.5.1 e 2.3.5.2.",
+   "fonte": "PIANC 235, item 2.3.5, PDF 15–16"
+  },
+  {
+   "id": "an042-16",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "São características dos LNG carriers citadas no relatório, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "ter o casco como parte integrante do tanque de carga.",
+    "alcançar capacidades de até 266.000 m³.",
+    "ter projeto tipo Membrane, com tanques prismáticos.",
+    "concentrar-se entre 120.000 e 180.000 m³.",
+    "ter projeto tipo Moss, com tanques esféricos."
+   ],
+   "correta": 0,
+   "comentario": "Nesses navios o casco não faz parte do tanque.",
+   "fonte": "PIANC 235, item 2.3.5.1, PDF 15"
+  },
+  {
+   "id": "an042-17",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São características de navios RoRo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "costumar ter rampas próprias na popa.",
+    "ter ampla faixa de coeficiente de bloco.",
+    "ter grande alargamento (flare) na proa.",
+    "operar quase sempre no calado máximo de verão.",
+    "apresentar grande área exposta ao vento."
+   ],
+   "correta": 3,
+   "comentario": "São limitados por volume e raramente usam o calado de verão.",
+   "fonte": "PIANC 235, item 2.3.6, PDF 16"
+  },
+  {
+   "id": "an042-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O calado de navegação típico de um RoRo pode ser inferior ao calado de verão em cerca de:",
+   "afirmativas": [],
+   "opcoes": [
+    "10 a 15%.",
+    "25 a 35%.",
+    "1 a 3%.",
+    "40 a 50%.",
+    "2 a 5%."
+   ],
+   "correta": 0,
+   "comentario": "Os deslocamentos tabelados são P90 no calado de verão.",
+   "fonte": "PIANC 235, item 2.3.6, PDF 17"
+  },
+  {
+   "id": "an042-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre RoPax, o relatório não apresenta dados nas tabelas do Appendix A porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "são embarcações exclusivas de navegação interior.",
+    "há pouca consistência em dimensões e deslocamento.",
+    "a PIANC os trata como navios de guerra.",
+    "todos têm as mesmas dimensões padronizadas.",
+    "não há nenhum navio acima de 1.000 DWT."
+   ],
+   "correta": 1,
+   "comentario": "São muito variados; o belting (verdugo) lateral pode afetar as defensas.",
+   "fonte": "PIANC 235, item 2.3.6, PDF 17"
+  },
+  {
+   "id": "an042-20",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "No projeto de defensas para um terminal de ferries (balsas de passageiros), o relatório considera essencial:",
+   "afirmativas": [],
+   "opcoes": [
+    "ignorar o belting existente no costado.",
+    "adotar o envelope máximo dos porta-contêineres.",
+    "obter dados específicos com o operador da instalação.",
+    "considerar que todos são monocascos de aço.",
+    "usar a fórmula de deslocamento dos petroleiros."
+   ],
+   "correta": 2,
+   "comentario": "Dados confiáveis de casco são difíceis; belting é comum.",
+   "fonte": "PIANC 235, item 2.3.9, PDF 18"
+  },
+  {
+   "id": "an042-21",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre carga geral e refrigerada, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Os navios de carga geral vão até 55.000 DWT.",
+    "(   ) 98% dos de carga geral têm menos de 20.000 DWT.",
+    "(   ) Os refrigerados, em sua maioria, superam 22.000 DWT.",
+    "(   ) Os refrigerados assemelham-se a pequenos porta-contêineres com guindastes."
+   ],
+   "opcoes": [
+    "V – V – F – V",
+    "F – V – F – V",
+    "V – F – V – V",
+    "V – V – V – V",
+    "V – F – F – F"
+   ],
+   "correta": 0,
+   "comentario": "1ª V: item 2.3.7. 2ª V: item 2.3.7. 3ª F: vão até 22.000 DWT e a maioria está abaixo de 10.000. 4ª V: item 2.3.8.",
+   "fonte": "PIANC 235, itens 2.3.7 e 2.3.8, PDF 18"
+  },
+  {
+   "id": "an042-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Assinale o tipo de navio que ESTÁ coberto pelo relatório.",
+   "afirmativas": [],
+   "opcoes": [
+    "Navio de guerra (naval vessel).",
+    "Embarcação de propósito especial.",
+    "Embarcação de construção.",
+    "Gaseiro de gás natural liquefeito.",
+    "Embarcação offshore."
+   ],
+   "correta": 3,
+   "comentario": "LNG carriers estão cobertos; os demais citados em 2.3.12 não.",
+   "fonte": "PIANC 235, item 2.3.12, PDF 19"
+  },
+  {
+   "id": "an042-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre grandes iates, o relatório recomenda basear o projeto das instalações em:",
+   "afirmativas": [],
+   "opcoes": [
+    "fórmulas de deslocamento dos graneleiros de mesmo porte.",
+    "dados de embarcações de pesca de mesmo comprimento.",
+    "tabelas de navios de cruzeiro de arqueação equivalente.",
+    "um padrão rígido de dimensões válido para todos os iates.",
+    "parâmetros específicos acordados com o operador."
+   ],
+   "correta": 4,
+   "comentario": "Não seguem padrão de tamanho, propósito ou casco.",
+   "fonte": "PIANC 235, item 2.3.11, PDF 19"
+  },
+  {
+   "id": "an042-24",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o tipo de navio à informação sobre a frota (dados de 2020) e assinale a sequência correta.\n(1) Porta-contêineres\n(2) Graneleiros\n(3) Navios-tanque\n(4) Transportadores de veículos\n\n( ) Cerca de 12.300 em serviço.\n( ) Cerca de 16.000 em serviço.\n( ) Cerca de 2.200; o maior leva até 6.500 carros.\n( ) Mais de 5.300 em serviço; cerca de 60% Panamax ou menores.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 4 – 1",
+    "1 – 4 – 3 – 2",
+    "1 – 3 – 4 – 2",
+    "1 – 2 – 4 – 3",
+    "1 – 2 – 3 – 4"
+   ],
+   "correta": 0,
+   "comentario": "Porta-contêineres: mais de 5.300 em serviço; cerca de 60% Panamax ou menores. Graneleiros: cerca de 12.300 em serviço. Navios-tanque: cerca de 16.000 em serviço. Transportadores de veículos: cerca de 2.200; o maior leva até 6.500 carros.",
+   "fonte": "PIANC 235, itens 2.3.1 a 2.3.6, PDF 10–17"
+  },
+  {
+   "id": "an042-25",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A boca Panamax usual de porta-contêineres e cruzeiros citada no relatório é:",
+   "afirmativas": [],
+   "opcoes": [
+    "35,00 m.",
+    "48,20 m.",
+    "30,50 m.",
+    "51,25 m.",
+    "32,26 m."
+   ],
+   "correta": 4,
+   "comentario": "O limite das eclusas antigas é 32,31 m.",
+   "fonte": "PIANC 235, itens 2.3.1 e 2.3.3, PDF 10 e 12"
+  }
+ ]
+}

@@ -1,0 +1,343 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-03.1",
+ "titulo": "Estabilidade de movimento: tipos, hierarquia, índices de estabilidade e derivadas Yv e Nv",
+ "fonte_geral": "Santos, A manobrabilidade do navio no século 21, Cap. 4 (PDF 49–61)",
+ "cor": "#FF4D5E",
+ "questoes": [
+  {
+   "id": "man031-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Estabilidade com controles fixos é aquela em que o navio, após uma perturbação momentânea:",
+   "afirmativas": [],
+   "opcoes": [
+    "retorna à trajetória por ação manual do timoneiro.",
+    "volta à posição geográfica original usando impelidores.",
+    "mantém sua trajetória sem intervenção do timoneiro.",
+    "retorna ao rumo original por ação do piloto automático.",
+    "mantém o aproamento com correções contínuas de leme."
+   ],
+   "correta": 2,
+   "comentario": "Quando há intervenção, trata-se de controles móveis.",
+   "fonte": "Santos, item 4.1, PDF 49"
+  },
+  {
+   "id": "man031-02",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A classificação tradicional da estabilidade de movimento em quatro tipos foi definida em 1961 por:",
+   "afirmativas": [],
+   "opcoes": [
+    "Kempf e Norrbin.",
+    "Arentzen e Mandel.",
+    "Dieudonné e Bech.",
+    "Lyapunov e Lamb.",
+    "Abkowitz e Nomoto."
+   ],
+   "correta": 1,
+   "comentario": "Documento sobre projeto de submarinos.",
+   "fonte": "Santos, item 4.2, PDF 49"
+  },
+  {
+   "id": "man031-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada tipo de estabilidade ao que o navio preserva após a perturbação e assinale a sequência correta.\n(1) Em linha reta (dinâmica)\n(2) Direcional\n(3) Posicional\n\n( ) Retoma a trajetória reta mantendo o sentido original, com controle atuando.\n( ) Segue em linha reta, possivelmente em outra direção, com leme neutro.\n( ) Retorna à própria trajetória inicial em relação a um referencial inercial.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 2",
+    "3 – 2 – 1",
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Em linha reta (dinâmica): segue em linha reta, possivelmente em outra direção, com leme neutro. Direcional: retoma a trajetória reta mantendo o sentido original, com controle atuando. Posicional: retorna à própria trajetória inicial em relação a um referencial inercial.",
+   "fonte": "Santos, item 4.2, PDF 49–52"
+  },
+  {
+   "id": "man031-04",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Após uma rajada, com o piloto automático, o navio retoma o sentido original da trajetória, porém oscilando em torno dele até assentar. Isso caracteriza estabilidade:",
+   "afirmativas": [],
+   "opcoes": [
+    "direcional com índices complexos.",
+    "posicional com índices reais.",
+    "direcional com índices reais.",
+    "em linha reta com controles fixos.",
+    "em linha reta com controles móveis."
+   ],
+   "correta": 0,
+   "comentario": "Com índices reais a trajetória NÃO oscila durante a ação corretiva.",
+   "fonte": "Santos, itens 4.2.3 e 4.2.4, PDF 50–51"
+  },
+  {
+   "id": "man031-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Para alcançar estabilidade posicional no plano horizontal, o número de atuadores de controle deve ser no mínimo:",
+   "afirmativas": [],
+   "opcoes": [
+    "quatro.",
+    "três.",
+    "dois.",
+    "um.",
+    "seis."
+   ],
+   "correta": 1,
+   "comentario": "Atuadores ≥ graus de liberdade controlados (surge, sway, yaw).",
+   "fonte": "Santos, item 4.2.5, PDF 52"
+  },
+  {
+   "id": "man031-06",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre a hierarquia da estabilidade, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "A estabilidade em linha reta é a meta usual do projetista para a maioria dos navios com governo manual.",
+    "Um navio autopropelido com propulsão de popa e controles fixos possui estabilidade direcional.",
+    "O arrasto gerado pela forma da popa funciona como empenagem estabilizadora.",
+    "O momento de Munk é um dos momentos estabilizadores."
+   ],
+   "opcoes": [
+    "Apenas I é verdadeira.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: item 4.3. II – falsa: com controles fixos só é possível a estabilidade em linha reta. III – verdadeira: item 4.3. IV – falsa: é desestabilizador.",
+   "fonte": "Santos, item 4.3, PDF 53"
+  },
+  {
+   "id": "man031-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Um sistema que, submetido a pequenas perturbações, permanece numa pequena região em torno do equilíbrio é ________ estável; se retorna ao ponto de equilíbrio, é ________ estável.",
+   "afirmativas": [],
+   "opcoes": [
+    "globalmente; assintoticamente",
+    "localmente; globalmente",
+    "marginalmente; localmente",
+    "assintoticamente; localmente",
+    "localmente; assintoticamente"
+   ],
+   "correta": 4,
+   "comentario": "Item 4.4.",
+   "fonte": "Santos, item 4.4, PDF 53"
+  },
+  {
+   "id": "man031-08",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre as equações linearizadas usadas na análise de estabilidade.",
+   "afirmativas": [],
+   "opcoes": [
+    "Valem para grandes deflexões de leme e grandes ângulos de deriva.",
+    "Sway e yaw são acoplados e devem ser resolvidos juntos.",
+    "Partem do movimento em linha reta com velocidade constante.",
+    "Para configurações usuais, pode-se fazer Y de ṙ e N de v̇ aproximadamente nulos.",
+    "Surge pode ser resolvido separadamente."
+   ],
+   "correta": 0,
+   "comentario": "Só se aplicam a pequenas perturbações e pequenos desvios de leme.",
+   "fonte": "Santos, itens 4.5 e 4.6, PDF 54"
+  },
+  {
+   "id": "man031-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os valores σ das soluções das equações de sway e yaw são os índices de estabilidade. O navio é estável em linha reta quando:",
+   "afirmativas": [],
+   "opcoes": [
+    "um é negativo e o outro positivo.",
+    "o produto dos dois é negativo.",
+    "os dois são negativos.",
+    "os dois são positivos.",
+    "a soma dos dois é nula."
+   ],
+   "correta": 2,
+   "comentario": "Negativos: v' e r' tendem a zero com o tempo.",
+   "fonte": "Santos, itens 4.6 e 4.7, PDF 55–57"
+  },
+  {
+   "id": "man031-10",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio tem ambos os índices de estabilidade positivos. Com o leme mantido em zero após uma pequena perturbação, ele tende a:",
+   "afirmativas": [],
+   "opcoes": [
+    "descrever uma curva com razão de giro constante.",
+    "oscilar com amplitude decrescente até parar de guinar.",
+    "manter o aproamento original, apenas perdendo velocidade.",
+    "retornar exatamente à trajetória original.",
+    "assumir novo aproamento e seguir em linha reta."
+   ],
+   "correta": 0,
+   "comentario": "Velocidades de sway e yaw crescem e a linha reta nunca é obtida.",
+   "fonte": "Santos, item 4.6, PDF 55"
+  },
+  {
+   "id": "man031-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Pela equação linear de surge, a condição necessária e suficiente para estabilidade nesse movimento é o navio:",
+   "afirmativas": [],
+   "opcoes": [
+    "ter o leme a meio com razão de guinada nula.",
+    "ter massa adicional longitudinal nula.",
+    "ter o centro de pressão a meio-navio.",
+    "ter Nv' positivo.",
+    "ter suficiente velocidade avante."
+   ],
+   "correta": 4,
+   "comentario": "σ = Xu'/(Δ' − Xu̇'), negativo porque Xu' é resistência.",
+   "fonte": "Santos, item 4.6.1, PDF 57"
+  },
+  {
+   "id": "man031-12",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre estabilidade em linha reta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Termos não lineares têm forte influência na manobra dos mercantes.",
+    "A instabilidade em linha reta é sempre uma falha de projeto.",
+    "A forma do casco influencia decisivamente o tipo de estabilidade.",
+    "Muitos mercantes de grande porte precisam de instabilidade para manobrar.",
+    "A condição é que os dois autovalores sejam negativos."
+   ],
+   "correta": 1,
+   "comentario": "Pode não ser falha: muitos grandes mercantes necessitam dessa característica.",
+   "fonte": "Santos, item 4.7, PDF 57"
+  },
+  {
+   "id": "man031-13",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre os coeficientes A, B e C da equação característica, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A depende da massa adicional em sway e do momento de inércia adicional em yaw.",
+    "(   ) A e B são sempre positivos em navios usuais.",
+    "(   ) C é o discriminante da estabilidade: o navio é estável quando C > 0.",
+    "(   ) Os coeficientes de massa adicional que compõem A dependem da viscosidade."
+   ],
+   "opcoes": [
+    "V – V – F – F",
+    "V – F – V – V",
+    "V – V – V – F",
+    "V – V – F – V",
+    "F – V – V – V"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: item 4.7.1. 2ª V: itens 4.7.1 a 4.7.3. 3ª V: item 4.7.3. 4ª F: são reações potenciais à aceleração, independentes da viscosidade.",
+   "fonte": "Santos, itens 4.7.1 a 4.7.3, PDF 57–60"
+  },
+  {
+   "id": "man031-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na condição C > 0, interpretada como disputa de braços de alavanca, o navio é estável quando o centro de pressão das forças:",
+   "afirmativas": [],
+   "opcoes": [
+    "estabilizadoras está à frente do das desestabilizadoras.",
+    "estabilizadoras está a ré do leme.",
+    "desestabilizadoras coincide com o centro de gravidade.",
+    "desestabilizadoras está à frente do das estabilizadoras.",
+    "estabilizadoras coincide com o centro de gravidade."
+   ],
+   "correta": 0,
+   "comentario": "Item 4.7.3.",
+   "fonte": "Santos, item 4.7.3, PDF 60"
+  },
+  {
+   "id": "man031-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Para um r positivo ou v positivo, associe cada derivada ao comportamento das contribuições de proa e popa e assinale a sequência correta.\n(1) Yv\n(2) Nr\n(3) Yr\n\n( ) Somam-se, produzindo momento resistente à guinada.\n( ) Opõem-se, dando força pequena, de sinal incerto.\n( ) Somam-se, dando valor sempre negativo.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "3 – 1 – 2",
+    "1 – 2 – 3",
+    "2 – 3 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Yv: somam-se, dando valor sempre negativo. Nr: somam-se, produzindo momento resistente à guinada. Yr: opõem-se, dando força pequena, de sinal incerto.",
+   "fonte": "Santos, item 4.7.2, PDF 59–60"
+  },
+  {
+   "id": "man031-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em navios bem construídos, o centro de ação da força lateral devida à velocidade v fica:",
+   "afirmativas": [],
+   "opcoes": [
+    "exatamente na seção de meio-navio.",
+    "sobre a madre do leme.",
+    "no eixo do hélice.",
+    "à frente da seção de meio-navio.",
+    "a ré da seção de meio-navio."
+   ],
+   "correta": 3,
+   "comentario": "A contribuição da proa em Yv·v é maior que a da popa.",
+   "fonte": "Santos, item 4.7.2, PDF 59"
+  },
+  {
+   "id": "man031-17",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio tem 200 m de comprimento e 10 m de calado. Sua razão de aspecto efetiva, pela teoria do corpo duplo, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "20.",
+    "0,05.",
+    "0,20.",
+    "0,10.",
+    "0,50."
+   ],
+   "correta": 3,
+   "comentario": "α = 2T/L = 20/200 = 0,1; raramente supera 0,2.",
+   "fonte": "Santos, item 4.7.3.1, PDF 61"
+  },
+  {
+   "id": "man031-18",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A derivada Yv, dependência da força lateral em relação a uma pequena velocidade lateral, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "sempre positiva.",
+    "positiva se a popa dominar.",
+    "sempre negativa.",
+    "de sinal igual ao de Nv.",
+    "nula em casco simétrico."
+   ],
+   "correta": 2,
+   "comentario": "Yv = −(YL + YD).",
+   "fonte": "Santos, item 4.7.3.1, PDF 61"
+  }
+ ]
+}

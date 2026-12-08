@@ -1,0 +1,361 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-04.2",
+ "titulo": "Agulha giroscópica, desvio da giro e conversão de rumos",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 3 (itens 3.2.5 e 3.3)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar042-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "A agulha giroscópica é, essencialmente, um giroscópio:",
+   "afirmativas": [],
+   "opcoes": [
+    "pendular não amortecido, que descreve elipses em torno do meridiano.",
+    "magnético, cujo eixo se alinha com as linhas de força do campo terrestre.",
+    "busca-meridiano, cujo eixo de rotação permanece alinhado com os meridianos.",
+    "livre, cujo eixo permanece apontado para um ponto fixo do espaço.",
+    "busca-paralelo, cujo eixo de rotação permanece alinhado com os paralelos."
+   ],
+   "correta": 2,
+   "comentario": "O giroscópio livre não serve como agulha.",
+   "fonte": "Miguens v.1, item 3.3.1, PDF 99 e 103"
+  },
+  {
+   "id": "nar042-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada termo à sua definição e assinale a sequência correta.\n(1) Inércia giroscópica\n(2) Precessão\n(3) Deriva mecânica\n(4) Rotação aparente\n\n( ) Precessão indesejável por atrito nos mancais ou rotor desbalanceado.\n( ) Resultado da inércia do giroscópio e da rotação da Terra.\n( ) Tendência do eixo a manter a direção no espaço.\n( ) Movimento do eixo em plano perpendicular à força aplicada.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 4 – 3 – 1",
+    "4 – 2 – 1 – 3",
+    "3 – 4 – 2 – 1",
+    "3 – 4 – 1 – 2",
+    "4 – 1 – 2 – 3"
+   ],
+   "correta": 3,
+   "comentario": "Inércia giroscópica: tendência do eixo a manter a direção no espaço. Precessão: movimento do eixo em plano perpendicular à força aplicada. Deriva mecânica: precessão indesejável por atrito nos mancais ou rotor desbalanceado. Rotação aparente: resultado da inércia do giroscópio e da rotação da Terra.",
+   "fonte": "Miguens v.1, item 3.3.2, PDF 101–103"
+  },
+  {
+   "id": "nar042-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os dois principais fatores que afetam a inércia giroscópica são:",
+   "afirmativas": [],
+   "opcoes": [
+    "a velocidade de rotação e a velocidade do navio.",
+    "o peso do rotor e a latitude do lugar.",
+    "o atrito nos mancais e o desbalanceamento do rotor.",
+    "o peso do rotor e a velocidade de rotação.",
+    "o diâmetro dos anéis e a força de precessão."
+   ],
+   "correta": 3,
+   "comentario": "Quanto maiores peso e rotação, maior a rigidez no espaço.",
+   "fonte": "Miguens v.1, item 3.3.2, PDF 101"
+  },
+  {
+   "id": "nar042-04",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre o funcionamento da giroscópica, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "O giroscópio pendular não amortecido não serve como agulha, pois não se estabiliza no meridiano.",
+    "Com amortecimento, a ponta norte descreve uma espiral logarítmica convergente.",
+    "As agulhas alemãs usam dois giroscópios encerrados numa giroesfera.",
+    "As agulhas alemãs são as únicas que apresentam erro de amortecimento."
+   ],
+   "opcoes": [
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I e II são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "Apenas II e III são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: item 3.3.3. II – verdadeira: item 3.3.3. III – verdadeira: item 3.3.3. IV – falsa: nelas não há erro de amortecimento; só o de rumo e velocidade.",
+   "fonte": "Miguens v.1, item 3.3.3, PDF 103–105"
+  },
+  {
+   "id": "nar042-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Na agulha de balístico de mercúrio, devido ao sistema de amortecimento, no hemisfério Sul a ponta norte do eixo fica:",
+   "afirmativas": [],
+   "opcoes": [
+    "um pouco abaixada e a leste do meridiano.",
+    "um pouco elevada e a oeste do meridiano.",
+    "exatamente no meridiano e na horizontal.",
+    "um pouco elevada e a leste do meridiano.",
+    "um pouco abaixada e a oeste do meridiano."
+   ],
+   "correta": 4,
+   "comentario": "No hemisfério Norte é o contrário (elevada e a leste). O afastamento é compensado pelo corretor de latitude.",
+   "fonte": "Miguens v.1, item 3.3.3, PDF 105"
+  },
+  {
+   "id": "nar042-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um navio com agulha de balístico de mercúrio, sem dispositivo de orientação rápida, vai suspender. A giro deve ser ligada com antecedência aproximada de:",
+   "afirmativas": [],
+   "opcoes": [
+    "24 horas.",
+    "84 minutos.",
+    "5 horas.",
+    "86 minutos.",
+    "30 minutos."
+   ],
+   "correta": 2,
+   "comentario": "Três períodos de cerca de 86 minutos. Dispositivos modernos reduzem a orientação a 30 minutos.",
+   "fonte": "Miguens v.1, item 3.3.3, PDF 104–105"
+  },
+  {
+   "id": "nar042-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A força diretiva que mantém o eixo da giro alinhado com o meridiano deriva da velocidade tangencial de rotação da Terra e, por isso, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "proporcional à velocidade do navio.",
+    "máxima na latitude de 45º.",
+    "máxima no equador e nula nos polos.",
+    "constante em todas as latitudes.",
+    "nula no equador e máxima nos polos."
+   ],
+   "correta": 2,
+   "comentario": "Item 3.3.3.",
+   "fonte": "Miguens v.1, item 3.3.3, PDF 106"
+  },
+  {
+   "id": "nar042-08",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "O erro da giro deve ser continuamente verificado em latitudes de ________, e a agulha torna-se virtualmente inútil a cerca de ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "70º; 80º",
+    "70º; 85º",
+    "75º; 90º",
+    "60º; 80º",
+    "60º; 75º"
+   ],
+   "correta": 1,
+   "comentario": "Item 3.3.3. De 75º a 80º, a maioria apresenta grandes erros.",
+   "fonte": "Miguens v.1, item 3.3.3, PDF 106"
+  },
+  {
+   "id": "nar042-09",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre a agulha giroscópica.",
+   "afirmativas": [],
+   "opcoes": [
+    "É afetada por material magnético e por equipamentos elétricos próximos.",
+    "Seu sinal pode alimentar repetidoras, radar e piloto automático.",
+    "Pode ser usada em latitudes mais altas que a agulha magnética.",
+    "Exige fonte constante de energia e é sensível a flutuações.",
+    "Aponta na direção do meridiano verdadeiro."
+   ],
+   "correta": 0,
+   "comentario": "Não é afetada por material magnético nem equipamentos elétricos.",
+   "fonte": "Miguens v.1, item 3.3.4, PDF 106"
+  },
+  {
+   "id": "nar042-10",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre o desvio da giro (Dgi), coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) O Dgi é constante para todos os rumos.",
+    "(   ) Suas causas são as mesmas do desvio da agulha magnética.",
+    "(   ) O Dgi é E quando o zero da rosa fica a leste do meridiano verdadeiro.",
+    "(   ) Deve ser determinado com a maior frequência possível durante a navegação."
+   ],
+   "opcoes": [
+    "V – F – F – V",
+    "F – F – V – V",
+    "F – V – V – V",
+    "F – F – F – V",
+    "V – F – V – V"
+   ],
+   "correta": 4,
+   "comentario": "1ª V: item 3.3.6b. 2ª F: nada têm em comum. 3ª V: item 3.3.6b. 4ª V: item 3.3.6c.",
+   "fonte": "Miguens v.1, item 3.3.6, PDF 108–109"
+  },
+  {
+   "id": "nar042-11",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Atracado paralelo a um cais, o oficial compara o rumo da giro com o rumo do cais obtido na carta. Esse método para determinar o Dgi é considerado:",
+   "afirmativas": [],
+   "opcoes": [
+    "válido apenas para a agulha magnética.",
+    "exclusivo da navegação astronômica.",
+    "a redução do triângulo.",
+    "aproximado.",
+    "o mais preciso de todos."
+   ],
+   "correta": 3,
+   "comentario": "O alinhamento é o método simples e preciso; o do cais é aproximado.",
+   "fonte": "Miguens v.1, item 3.3.6d, PDF 109–110"
+  },
+  {
+   "id": "nar042-12",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "A marcação verdadeira de um alinhamento, obtida na carta, é 124,5º. No instante em que os pontos se enfiam, a repetidora indica 123º. O desvio da giro é:",
+   "afirmativas": [],
+   "opcoes": [
+    "2,5º W.",
+    "3º E.",
+    "1,5º W.",
+    "1,5º E.",
+    "0,5º E."
+   ],
+   "correta": 3,
+   "comentario": "Dgi = Mv − Mgi = +1,5º. Valor positivo: leste.",
+   "fonte": "Miguens v.1, item 3.3.6d, PDF 109–110"
+  },
+  {
+   "id": "nar042-13",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Pelo método da redução do triângulo, o navegante só consegue fazer as três linhas se cruzarem num ponto subtraindo 2º de todas as marcações. O desvio da giro é:",
+   "afirmativas": [],
+   "opcoes": [
+    "3º E.",
+    "2º W.",
+    "2º E.",
+    "nulo, pois as marcações foram corrigidas.",
+    "1º W."
+   ],
+   "correta": 1,
+   "comentario": "Correção subtraída: desvio W; somada: desvio E.",
+   "fonte": "Miguens v.1, item 3.3.8, PDF 111"
+  },
+  {
+   "id": "nar042-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Sobre o piloto automático (giro-piloto), assinale a opção correta.",
+   "afirmativas": [],
+   "opcoes": [
+    "Exige vigilância permanente, pois não reconhece navios em rumo de colisão.",
+    "Dispensa a determinação periódica da posição enquanto o rumo for mantido.",
+    "Compensa por si a corrente, mantendo o navio sobre a derrota planejada.",
+    "Corrige automaticamente o rumo quando há outro navio em rumo de colisão.",
+    "Pode ser usado apenas com a agulha magnética de governo."
+   ],
+   "correta": 0,
+   "comentario": "Item 3.3.7: uma corrente pode afastar o navio mesmo com o piloto funcionando bem.",
+   "fonte": "Miguens v.1, item 3.3.7, PDF 111"
+  },
+  {
+   "id": "nar042-15",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "facil",
+   "enunciado": "Em local de declinação 20º W, um navio governa no Rag 085º e o desvio nessa proa é 5º E. O rumo magnético e o rumo verdadeiro são:",
+   "afirmativas": [],
+   "opcoes": [
+    "080º e 060º.",
+    "090º e 070º.",
+    "090º e 075º.",
+    "080º e 100º.",
+    "090º e 110º."
+   ],
+   "correta": 1,
+   "comentario": "Rmg = 085 + 5 = 090º; Rv = 090 − 20 = 070º. E soma, W subtrai no sentido agulha → verdadeiro.",
+   "fonte": "Miguens v.1, item 3.2.5, PDF 86"
+  },
+  {
+   "id": "nar042-16",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para navegar no Rv 075º, em local de declinação 15º W e desvio 3º E nessa proa, o timoneiro deve governar no Rag:",
+   "afirmativas": [],
+   "opcoes": [
+    "057º.",
+    "063º.",
+    "087º.",
+    "090º.",
+    "093º."
+   ],
+   "correta": 2,
+   "comentario": "Rmg = 075 + 15 = 090º; Rag = 090 − 3 = 087º. Do verdadeiro para a agulha, invertem-se as operações.",
+   "fonte": "Miguens v.1, item 3.2.5a, PDF 87"
+  },
+  {
+   "id": "nar042-17",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "(Prova de 2012) Navio no Rv 045º, declinação 15º W e desvio 2º E. Logo após marcar um farolete na marcação polar 030º BE, ouve-se \"fora de giro\". Para manter a derrota pela agulha magnética de governo, ordena-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "058º.",
+    "075º.",
+    "032º.",
+    "030º.",
+    "060º."
+   ],
+   "correta": 0,
+   "comentario": "Rmg = 045 + 15 = 060º; Rag = 060 − 2 = 058º. A marcação polar é dado irrelevante. Já caiu (2012, q19).",
+   "fonte": "Miguens v.1, item 3.2.5a, PDF 86–87"
+  },
+  {
+   "id": "nar042-18",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "(Prova de 2011) Em 2011, a carta indica Rv 152,5º. Declinação em 2007: 16º 10' W, variação anual 5' W; desvio 2º E. O Rag em que se deve governar é:",
+   "afirmativas": [],
+   "opcoes": [
+    "171º.",
+    "154º.",
+    "169º.",
+    "138º.",
+    "167º."
+   ],
+   "correta": 4,
+   "comentario": "Declinação 2011 = 16º10' + 4 × 5' = 16º30' W. Rmg = 152,5 + 16,5 = 169º; Rag = 169 − 2 = 167º. Já caiu (2011, q30).",
+   "fonte": "Miguens v.1, item 3.2.5a, PDF 87–88"
+  },
+  {
+   "id": "nar042-19",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "No Rag 110º, o desvio é 2º E e a declinação, 20,5º W. Um farol é marcado em Mag 327º. A marcação verdadeira a traçar na carta é:",
+   "afirmativas": [],
+   "opcoes": [
+    "308,5º.",
+    "345,5º.",
+    "329º.",
+    "349,5º.",
+    "304,5º."
+   ],
+   "correta": 0,
+   "comentario": "Mmg = 327 + 2 = 329º; Mv = 329 − 20,5 = 308,5º.",
+   "fonte": "Miguens v.1, item 3.2.5b, PDF 90"
+  }
+ ]
+}

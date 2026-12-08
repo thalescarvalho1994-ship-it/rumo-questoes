@@ -1,0 +1,500 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-05.2",
+ "titulo": "Navegação estimada: regras, termos, triângulo de corrente, consistência do ponto e EDE",
+ "fonte_geral": "Miguens, Navegação: a Ciência e a Arte, v.1, Cap. 5 (PDF 156–173)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar052-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "No método convencional, o ponto estimado é obtido a partir de uma posição conhecida usando:",
+   "afirmativas": [],
+   "opcoes": [
+    "duas marcações simultâneas de pontos de terra.",
+    "rumo da agulha sem correção e distância no fundo.",
+    "rumo verdadeiro e distância percorrida na superfície.",
+    "rumo no fundo e velocidade no fundo.",
+    "distância radar e linha de igual profundidade."
+   ],
+   "correta": 2,
+   "comentario": "Não considera a corrente; considerando-a, tem-se a estimada corrigida.",
+   "fonte": "Miguens v.1, item 5.1, PDF 156"
+  },
+  {
+   "id": "nar052-02",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Pela regra dos três minutos, um navio a 14 nós percorre em 3 minutos:",
+   "afirmativas": [],
+   "opcoes": [
+    "700 jardas.",
+    "420 jardas.",
+    "4.200 jardas.",
+    "1.400 jardas.",
+    "1,4 milha."
+   ],
+   "correta": 3,
+   "comentario": "Distância em jardas = velocidade × 100.",
+   "fonte": "Miguens v.1, item 5.2, PDF 158"
+  },
+  {
+   "id": "nar052-03",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "facil",
+   "enunciado": "Um navio percorre 2,5 milhas em 10 minutos. Sua velocidade é:",
+   "afirmativas": [],
+   "opcoes": [
+    "25 nós.",
+    "4 nós.",
+    "15 nós.",
+    "12 nós.",
+    "18 nós."
+   ],
+   "correta": 2,
+   "comentario": "v = d/t = 2,5 / (1/6 h).",
+   "fonte": "Miguens v.1, item 5.2, PDF 157"
+  },
+  {
+   "id": "nar052-04",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Segundo as regras da navegação estimada, deve-se plotar um ponto estimado nas situações abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "a cada mudança de guarnição do timão.",
+    "no instante de uma posição determinada.",
+    "nas horas inteiras e nas meias horas.",
+    "a cada mudança de rumo ou de velocidade.",
+    "no instante em que se obtém uma só LDP."
+   ],
+   "correta": 0,
+   "comentario": "São seis regras; nenhuma trata da troca de timoneiro.",
+   "fonte": "Miguens v.1, item 5.3, PDF 158"
+  },
+  {
+   "id": "nar052-05",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a plotagem estimada, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Não se ajusta a plotagem estimada com uma única LDP.",
+    "Uma LDP cruzando a linha de rumo constitui posição determinada.",
+    "De cada posição determinada origina-se nova linha de rumo e nova estima.",
+    "O intervalo de plotagem depende da escala da carta e do tipo de navegação."
+   ],
+   "opcoes": [
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, III e IV são verdadeiras.",
+    "Apenas III e IV são verdadeiras.",
+    "Apenas I e IV são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "I – verdadeira: nota a. II – falsa: linha de rumo não é LDP. III – verdadeira: regra 6. IV – verdadeira: observação à regra 1.",
+   "fonte": "Miguens v.1, item 5.3, PDF 158–159"
+  },
+  {
+   "id": "nar052-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em navegação estimada, chama-se na prática de \"corrente\":",
+   "afirmativas": [],
+   "opcoes": [
+    "a resultante de todos os fatores que alteram o movimento do navio.",
+    "apenas o movimento da água provocado pela maré em águas restritas.",
+    "o efeito exclusivo do vento sobre as obras mortas do navio.",
+    "apenas o deslocamento da água por correntes marítimas oceânicas.",
+    "o erro cometido pelo timoneiro ao manter o rumo ordenado."
+   ],
+   "correta": 0,
+   "comentario": "Inclui vento, mar, mau governo, banda, trim, desvio de agulha etc.",
+   "fonte": "Miguens v.1, item 5.5, PDF 160"
+  },
+  {
+   "id": "nar052-07",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção que NÃO é fator da \"corrente\" listado por Miguens.",
+   "afirmativas": [],
+   "opcoes": [
+    "Altitude dos pontos de terra marcados.",
+    "Guinadas do timoneiro para manter o rumo.",
+    "Banda e trim do navio.",
+    "Pequenas diferenças de RPM entre os eixos.",
+    "Desvio da agulha mal determinado."
+   ],
+   "correta": 0,
+   "comentario": "A altitude afeta o segmento capaz, não a estima.",
+   "fonte": "Miguens v.1, item 5.5, PDF 159–160"
+  },
+  {
+   "id": "nar052-08",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o termo à definição e assinale a sequência correta.\n(1) Rumo na superfície\n(2) Rumo no fundo\n(3) Abatimento\n\n( ) Ângulo entre o rumo na superfície e o rumo no fundo.\n( ) Ângulo entre o N verdadeiro e a direção em que o navio governa.\n( ) Ângulo entre o N verdadeiro e o caminho efetivo sobre o fundo.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "3 – 1 – 2",
+    "1 – 3 – 2",
+    "2 – 1 – 3",
+    "1 – 2 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Rumo na superfície: ângulo entre o N verdadeiro e a direção em que o navio governa. Rumo no fundo: ângulo entre o N verdadeiro e o caminho efetivo sobre o fundo. Abatimento: ângulo entre o rumo na superfície e o rumo no fundo.",
+   "fonte": "Miguens v.1, item 5.6, PDF 160"
+  },
+  {
+   "id": "nar052-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O abatimento é contado para boreste ou bombordo a partir do:",
+   "afirmativas": [],
+   "opcoes": [
+    "norte da agulha.",
+    "rumo no fundo.",
+    "rumo da corrente.",
+    "rumo na superfície.",
+    "norte verdadeiro."
+   ],
+   "correta": 3,
+   "comentario": "Figura 5.7.",
+   "fonte": "Miguens v.1, item 5.6, PDF 160"
+  },
+  {
+   "id": "nar052-10",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Há ________ quando a distância percorrida no fundo é maior que a percorrida na superfície e ________ quando a velocidade no fundo é ________ que a do navio.",
+   "afirmativas": [],
+   "opcoes": [
+    "avanço; atraso; maior",
+    "caimento; atraso; menor",
+    "atraso; avanço; menor",
+    "avanço; caimento; maior",
+    "avanço; atraso; menor"
+   ],
+   "correta": 4,
+   "comentario": "Avanço/atraso e caimento são os componentes do efeito da corrente.",
+   "fonte": "Miguens v.1, item 5.6, PDF 161"
+  },
+  {
+   "id": "nar052-11",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o tipo de posição à sua construção e assinale a sequência correta.\n(1) Estimada\n(2) Estimada corrigida\n(3) Carteada\n\n( ) Previsão da posição que o navio ocupará em hora futura.\n( ) Rumo no fundo e distância em relação ao fundo.\n( ) Rumo do navio e distância em relação à superfície.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3",
+    "3 – 2 – 1",
+    "2 – 3 – 1",
+    "2 – 1 – 3",
+    "1 – 3 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Estimada: rumo do navio e distância em relação à superfície. Estimada corrigida: rumo no fundo e distância em relação ao fundo. Carteada: previsão da posição que o navio ocupará em hora futura.",
+   "fonte": "Miguens v.1, item 5.6, PDF 161"
+  },
+  {
+   "id": "nar052-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "No triângulo de corrente, o vetor corrente é definido por:",
+   "afirmativas": [],
+   "opcoes": [
+    "marcação do ponto observado e distância navegada.",
+    "direção para onde flui a corrente e sua velocidade.",
+    "rumo verdadeiro e velocidade na superfície.",
+    "rumo no fundo e velocidade em relação ao fundo.",
+    "direção de onde vem a corrente e sua velocidade."
+   ],
+   "correta": 1,
+   "comentario": "Corrente: para onde flui.",
+   "fonte": "Miguens v.1, item 5.7, PDF 162"
+  },
+  {
+   "id": "nar052-13",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Às 0800 o navio está em posição observada e governa no rumo 090º a 10 nós. Às 1000, a posição observada fica 3 milhas ao norte da estimada. A corrente é:",
+   "afirmativas": [],
+   "opcoes": [
+    "090º, 1,5 nó.",
+    "000º, 3,0 nós.",
+    "270º, 3,0 nós.",
+    "180º, 1,5 nó.",
+    "000º, 1,5 nó."
+   ],
+   "correta": 4,
+   "comentario": "Vetor da estimada para a observada: 3 M em 2 h, para o norte.",
+   "fonte": "Miguens v.1, item 5.8.a, PDF 164"
+  },
+  {
+   "id": "nar052-14",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Rumo na superfície 000º, velocidade 8 nós, em corrente de rumo 090º e 6 nós. O rumo e a velocidade no fundo são, aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "045º e 7 nós.",
+    "037º e 10 nós.",
+    "323º e 10 nós.",
+    "037º e 14 nós.",
+    "053º e 10 nós."
+   ],
+   "correta": 1,
+   "comentario": "Soma vetorial: √(8² + 6²) = 10; arctan(6/8) ≈ 37º.",
+   "fonte": "Miguens v.1, item 5.8.b, PDF 164–165"
+  },
+  {
+   "id": "nar052-15",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Deseja-se rumo no fundo 000º; a velocidade na superfície é 5 nós e a corrente é de rumo 090º, 3 nós. O rumo a governar e a velocidade no fundo são, aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "307º e 4 nós.",
+    "037º e 4 nós.",
+    "323º e 4 nós.",
+    "323º e 5,8 nós.",
+    "329º e 8 nós."
+   ],
+   "correta": 2,
+   "comentario": "Aproa-se contra a corrente: arcsen(3/5) ≈ 37º a W; vel = 4.",
+   "fonte": "Miguens v.1, item 5.8.d, PDF 165–166"
+  },
+  {
+   "id": "nar052-16",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para estar às 1600 no ponto de embarque do prático, 12 milhas ao norte da posição das 1500, com corrente de rumo 180º e 2 nós, o navio deve governar em:",
+   "afirmativas": [],
+   "opcoes": [
+    "000º a 10 nós.",
+    "010º a 12 nós.",
+    "000º a 12 nós.",
+    "180º a 14 nós.",
+    "000º a 14 nós."
+   ],
+   "correta": 4,
+   "comentario": "Vel. no fundo 12 nós; contra 2 nós de corrente.",
+   "fonte": "Miguens v.1, item 5.8.c, PDF 165"
+  },
+  {
+   "id": "nar052-17",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Um navio deve vencer 60 milhas contra corrente de 3 nós, mantendo 15 nós na superfície. A duração e a distância registrada pelo odômetro de superfície são:",
+   "afirmativas": [],
+   "opcoes": [
+    "5 h e 75 milhas.",
+    "4 h e 75 milhas.",
+    "3,3 h e 50 milhas.",
+    "4 h e 60 milhas.",
+    "5 h e 60 milhas."
+   ],
+   "correta": 0,
+   "comentario": "Vel. no fundo 12 nós: 5 h; na água, 15 × 5 = 75 M. Já caiu no mesmo formato (2012, q25).",
+   "fonte": "Miguens v.1, itens 5.6 e 5.8, PDF 160–165"
+  },
+  {
+   "id": "nar052-18",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Posição observada às 0800; rumo 120º, 7 nós; corrente de rumo 030º, 1 nó. A posição estimada corrigida das 1000 obtém-se aplicando à estimada um vetor de:",
+   "afirmativas": [],
+   "opcoes": [
+    "1 milha na direção 120º.",
+    "14 milhas na direção 030º.",
+    "2 milhas na direção 210º.",
+    "2 milhas na direção 030º.",
+    "1 milha na direção 030º."
+   ],
+   "correta": 3,
+   "comentario": "Corrente referente a todo o período da estima (2 h).",
+   "fonte": "Miguens v.1, item 5.8.e, PDF 166"
+  },
+  {
+   "id": "nar052-19",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O navio navegou 25 milhas desde a última posição observada. Pela regra empírica, a consistência do ponto estimado é um círculo de raio:",
+   "afirmativas": [],
+   "opcoes": [
+    "3,7 milhas.",
+    "2,5 milhas.",
+    "5,0 milhas.",
+    "0,25 milha.",
+    "1,25 milha."
+   ],
+   "correta": 1,
+   "comentario": "0,1 (10%) da distância percorrida.",
+   "fonte": "Miguens v.1, item 5.9, PDF 167"
+  },
+  {
+   "id": "nar052-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Entre os termos do raio de consistência do ponto estimado estão os erros prováveis:",
+   "afirmativas": [],
+   "opcoes": [
+    "na altitude e no ângulo horizontal.",
+    "na marcação e na distância radar.",
+    "no rumo e na distância percorrida.",
+    "na declinação e na escala da carta.",
+    "na profundidade e na altura da maré."
+   ],
+   "correta": 2,
+   "comentario": "Além do efeito da corrente.",
+   "fonte": "Miguens v.1, item 5.9, PDF 167"
+  },
+  {
+   "id": "nar052-21",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O Equipamento de Derrota Estimada (EDE) recebe, essencialmente:",
+   "afirmativas": [],
+   "opcoes": [
+    "rumo da giroscópica e velocidade do odômetro.",
+    "rumo da agulha magnética e hora do cronômetro.",
+    "direção do vento e velocidade da corrente.",
+    "posição do GPS e profundidade do ecobatímetro.",
+    "marcações visuais e distâncias do radar."
+   ],
+   "correta": 0,
+   "comentario": "A velocidade pode ainda ser inserida manualmente (dummy log).",
+   "fonte": "Miguens v.1, item 5.10, PDF 167"
+  },
+  {
+   "id": "nar052-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O EDE faz a estima com a mesma limitação do processo gráfico, isto é:",
+   "afirmativas": [],
+   "opcoes": [
+    "não informa latitude nem longitude.",
+    "não aceita entrada manual de velocidade.",
+    "não permite plotar movimentos de alvos.",
+    "só opera em navegação em águas restritas.",
+    "não considera o efeito da corrente."
+   ],
+   "correta": 4,
+   "comentario": "Seus instrumentos só informam o movimento sobre a água.",
+   "fonte": "Miguens v.1, item 5.10.f, PDF 172"
+  },
+  {
+   "id": "nar052-23",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o componente ou escala do EDE.\n(1) Decompositor/analisador (DRA)\n(2) Traçador de derrotas (DRT)\n(3) Escala de emergência\n\n( ) Transforma rumo e distância em componentes N–S e E–W.\n( ) 200 jardas por polegada, usada para homem ao mar.\n( ) Plota graficamente o movimento do navio através da água.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "1 – 3 – 2",
+    "3 – 2 – 1",
+    "1 – 2 – 3",
+    "3 – 1 – 2"
+   ],
+   "correta": 1,
+   "comentario": "Itens 5.10.b e c.",
+   "fonte": "Miguens v.1, item 5.10, PDF 168–170"
+  },
+  {
+   "id": "nar052-24",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "No analisador do EDE: distância N–S = d·cos R e apartamento = d·sen R. Para d = 40 M e R = 150º, o navio se deslocou aproximadamente:",
+   "afirmativas": [],
+   "opcoes": [
+    "20 M para N e 34,6 M para E.",
+    "34,6 M para S e 20 M para W.",
+    "20 M para S e 34,6 M para E.",
+    "34,6 M para N e 20 M para W.",
+    "34,6 M para S e 20 M para E."
+   ],
+   "correta": 4,
+   "comentario": "cos 150º = −0,866; sen 150º = 0,5.",
+   "fonte": "Miguens v.1, item 5.10.b, PDF 169"
+  },
+  {
+   "id": "nar052-25",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Na latitude média de 60º, um apartamento de 30 milhas corresponde a uma diferença de longitude de:",
+   "afirmativas": [],
+   "opcoes": [
+    "30'.",
+    "52'.",
+    "15'.",
+    "60'.",
+    "26'."
+   ],
+   "correta": 3,
+   "comentario": "Δλ = ap · sec φm = 30 × 2.",
+   "fonte": "Miguens v.1, item 5.10.b, PDF 169"
+  },
+  {
+   "id": "nar052-26",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Quer-se usar o transferidor universal para plotar rumos e marcações verdadeiras. Ele NÃO pode ser empregado em cartas:",
+   "afirmativas": [],
+   "opcoes": [
+    "fixadas à mesa de plotagem do EDE.",
+    "em papel vegetal de plotagem geográfica.",
+    "de grande escala, em navegação costeira.",
+    "Lambert ou gnomônica, de meridianos convergentes.",
+    "de Mercator, de meridianos retos e paralelos."
+   ],
+   "correta": 3,
+   "comentario": "Exige meridianos retos e paralelos.",
+   "fonte": "Miguens v.1, item 5.10.d, PDF 171"
+  },
+  {
+   "id": "nar052-27",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Sobre a importância da navegação estimada, Miguens afirma que ela:",
+   "afirmativas": [],
+   "opcoes": [
+    "deve ser mantida mesmo quando há outros métodos.",
+    "pode ser abandonada quando há GPS ou radar.",
+    "depende de boas condições de visibilidade.",
+    "só tem valor na navegação astronômica oceânica.",
+    "depende de informações de fontes externas."
+   ],
+   "correta": 0,
+   "comentario": "Independe de meios exteriores ao navio.",
+   "fonte": "Miguens v.1, item 5.1, PDF 156"
+  }
+ ]
+}

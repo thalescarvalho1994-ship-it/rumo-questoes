@@ -1,0 +1,513 @@
+{
+ "materia": "NAR",
+ "sessao": "NAR-01.2",
+ "titulo": "SOLAS Cap. V, Regras 19 a 35: equipamentos por arqueação, LRIT, VDR, visibilidade, praticagem, governo, mensagens de perigo, socorro e derrota",
+ "fonte_geral": "SOLAS Consolidada 2020, Cap. V, Regras 19–35 (PDF 224–239)",
+ "cor": "#2EE87A",
+ "questoes": [
+  {
+   "id": "nar012-01",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Devem ser dotados por TODOS os navios, independentemente do porte (Regra 19.2.1), os itens abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "ecobatímetro.",
+    "meio de tomar marcações em 360º.",
+    "receptor GNSS ou de radionavegação terrestre.",
+    "cartas e publicações náuticas.",
+    "agulha magnética padrão compensada."
+   ],
+   "correta": 0,
+   "comentario": "O ecobatímetro é exigido a partir de 300 AB e em navios de passageiros.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.1 e 19.2.3, PDF 224–226"
+  },
+  {
+   "id": "nar012-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o equipamento à arqueação bruta (AB) a partir da qual é exigido de navios de carga e assinale a sequência correta.\n(1) Lâmpada de sinalização diurna\n(2) Radar de 9 GHz\n(3) Agulha giroscópica\n(4) Segundo radar (3 GHz ou 9 GHz)\n\n( ) 500 AB.\n( ) 3.000 AB.\n( ) 150 AB.\n( ) 300 AB.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 4 – 2",
+    "3 – 2 – 1 – 4",
+    "1 – 2 – 3 – 4",
+    "3 – 4 – 1 – 2",
+    "2 – 4 – 3 – 1"
+   ],
+   "correta": 3,
+   "comentario": "Lâmpada de sinalização diurna: 150 AB. Radar de 9 GHz: 300 AB. Agulha giroscópica: 500 AB. Segundo radar (3 GHz ou 9 GHz): 3.000 AB.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19, PDF 225–227"
+  },
+  {
+   "id": "nar012-03",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o equipamento à arqueação bruta mínima e assinale a sequência correta.\n(1) Indicador de razão de guinada\n(2) ARPA para pelo menos 20 alvos\n(3) Indicadores de leme, rotações e passo\n\n( ) 50.000 AB.\n( ) 500 AB.\n( ) 10.000 AB.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 2 – 3",
+    "3 – 1 – 2",
+    "2 – 1 – 3",
+    "2 – 3 – 1",
+    "1 – 3 – 2"
+   ],
+   "correta": 4,
+   "comentario": "Indicador de razão de guinada: 50.000 AB. ARPA para pelo menos 20 alvos: 10.000 AB. Indicadores de leme, rotações e passo: 500 AB.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2, PDF 227"
+  },
+  {
+   "id": "nar012-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A exigência de meios para indicar velocidade e distância sobre o fundo, nas direções avante e transversal, aplica-se a navios a partir de:",
+   "afirmativas": [],
+   "opcoes": [
+    "3.000 AB.",
+    "500 AB.",
+    "300 AB.",
+    "50.000 AB.",
+    "10.000 AB."
+   ],
+   "correta": 3,
+   "comentario": "A partir de 300 AB exige-se velocidade e distância na água.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.9, PDF 228"
+  },
+  {
+   "id": "nar012-05",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Pela Regra 19.2.4, devem ter AIS os navios de:",
+   "afirmativas": [],
+   "opcoes": [
+    "3.000 AB ou mais em viagem internacional e os de passageiros de mais de 500 AB.",
+    "300 AB ou mais em viagem internacional, carga de 500 AB ou mais fora dela e todos os de passageiros.",
+    "300 AB ou mais em qualquer viagem, excluídos os navios de passageiros de pequeno porte.",
+    "500 AB ou mais em viagem internacional, carga de 300 AB ou mais fora dela e todos os de passageiros.",
+    "150 AB ou mais em viagem internacional e os petroleiros de qualquer porte."
+   ],
+   "correta": 1,
+   "comentario": "Texto da Regra 19.2.4.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.4, PDF 226"
+  },
+  {
+   "id": "nar012-06",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre o AIS.",
+   "afirmativas": [],
+   "opcoes": [
+    "Troca dados com instalações em terra.",
+    "Recebe automaticamente informações de navios similarmente equipados.",
+    "Pode ser desligado livremente pelo oficial para reduzir o tráfego de dados.",
+    "Fornece identidade, tipo, posição, rumo, velocidade e situação de navegação.",
+    "Monitora e acompanha navios."
+   ],
+   "correta": 2,
+   "comentario": "Deve permanecer em operação, salvo proteção prevista em acordos, regras ou normas internacionais.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.4, PDF 226–227"
+  },
+  {
+   "id": "nar012-07",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O sistema de alarme de quarto de navegação (BNWAS) deve estar em operação:",
+   "afirmativas": [],
+   "opcoes": [
+    "somente em visibilidade restrita.",
+    "inclusive com o navio atracado.",
+    "somente no período noturno.",
+    "sempre que o navio estiver em viagem no mar.",
+    "apenas com o piloto automático desligado."
+   ],
+   "correta": 3,
+   "comentario": "Regra 19.2.2.3.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.2.3, PDF 225"
+  },
+  {
+   "id": "nar012-08",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "dificil",
+   "enunciado": "Um petroleiro de 3.500 AB, construído em 2015 e em viagem internacional, quanto ao ECDIS:",
+   "afirmativas": [],
+   "opcoes": [
+    "não precisa dele, pois o limite para qualquer carga é 50.000 AB.",
+    "deve tê-lo, pois são exigidos de petroleiros de 3.000 AB ou mais.",
+    "não precisa dele, pois o limite para petroleiros é 10.000 AB.",
+    "pode substituí-lo por boias virtuais e GPS.",
+    "só precisaria se construído antes de julho de 2012."
+   ],
+   "correta": 1,
+   "comentario": "Passageiros: 500 AB; petroleiros novos: 3.000 AB.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.10, PDF 228"
+  },
+  {
+   "id": "nar012-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Pela Regra 19.2.6, em navios de 500 AB ou mais, a falha de um equipamento não deve reduzir a capacidade de atender às funções de:",
+   "afirmativas": [],
+   "opcoes": [
+    "velocidade, AIS e radiogoniometria.",
+    "radar, AIS e ecobatímetro.",
+    "proa, marcações e cartas náuticas.",
+    "giro, piloto automático e leme.",
+    "VDR, BNWAS e lâmpada diurna."
+   ],
+   "correta": 2,
+   "comentario": "Itens 2.1.1, 2.1.2 e 2.1.4.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19.2.6, PDF 227"
+  },
+  {
+   "id": "nar012-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A informação LRIT transmitida automaticamente compreende:",
+   "afirmativas": [],
+   "opcoes": [
+    "posição, rumo, velocidade e calado.",
+    "identidade, posição e data/hora da posição.",
+    "identidade, carga e porto de destino.",
+    "tripulação, passageiros e carga perigosa.",
+    "identidade, MMSI e dimensões do navio."
+   ],
+   "correta": 1,
+   "comentario": "Regra 19-1.5.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19-1.5, PDF 230"
+  },
+  {
+   "id": "nar012-11",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um Governo pode receber informação LRIT de navios de outras bandeiras que não pretendem entrar em seus portos quando navegam até a distância, de sua costa, de:",
+   "afirmativas": [],
+   "opcoes": [
+    "1.000 milhas náuticas.",
+    "12 milhas náuticas.",
+    "2.000 milhas náuticas.",
+    "200 milhas náuticas.",
+    "500 milhas náuticas."
+   ],
+   "correta": 0,
+   "comentario": "Respeitadas as restrições da regra.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 19-1.8.1.3, PDF 230"
+  },
+  {
+   "id": "nar012-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O VDR destina-se principalmente a:",
+   "afirmativas": [],
+   "opcoes": [
+    "auxiliar nas investigações de acidentes.",
+    "permitir ao VTS governar o navio.",
+    "substituir o diário de bordo do navio.",
+    "transmitir a posição em tempo real a terra.",
+    "controlar a fadiga da equipe de passadiço."
+   ],
+   "correta": 0,
+   "comentario": "Navios que não são de passageiros: 3.000 AB ou mais construídos a partir de julho de 2002.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 20, PDF 231"
+  },
+  {
+   "id": "nar012-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Todos os navios devem levar exemplar atualizado do Manual IAMSAR:",
+   "afirmativas": [],
+   "opcoes": [
+    "Volume I.",
+    "Volumes I e II.",
+    "Volume III.",
+    "Volume II.",
+    "em qualquer um dos volumes."
+   ],
+   "correta": 2,
+   "comentario": "O Código Internacional de Sinais é exigido de quem deve ter rádio.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 21, PDF 232"
+  },
+  {
+   "id": "nar012-14",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "medio",
+   "enunciado": "Para navios de 55 m ou mais, a vista da superfície do mar à vante, do posto de manobra, não pode ficar obstruída por mais de:",
+   "afirmativas": [],
+   "opcoes": [
+    "quatro comprimentos do navio, sem limite em metros.",
+    "dois comprimentos do navio ou 500 m, o que for maior.",
+    "dois comprimentos do navio ou 500 m, o que for menor.",
+    "três comprimentos do navio ou 800 m, o que for menor.",
+    "um comprimento do navio ou 250 m, o que for menor."
+   ],
+   "correta": 2,
+   "comentario": "Até 10º para cada bordo, em qualquer calado, trim e carga no convés.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 22.1.1, PDF 232"
+  },
+  {
+   "id": "nar012-15",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe o limite de visibilidade do passadiço ao valor e assinale a sequência correta.\n(1) Setor cego individual fora da casaria, avante do través\n(2) Soma dos setores cegos\n(3) Setor claro entre setores cegos\n(4) Campo horizontal a partir do posto de manobra\n\n( ) No mínimo 225º.\n( ) No máximo 20º.\n( ) No mínimo 5º.\n( ) No máximo 10º.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3 – 4",
+    "4 – 2 – 3 – 1",
+    "2 – 4 – 3 – 1",
+    "3 – 1 – 2 – 4",
+    "1 – 2 – 4 – 3"
+   ],
+   "correta": 1,
+   "comentario": "Setor cego individual fora da casaria, avante do través: no máximo 10º. Soma dos setores cegos: no máximo 20º. Setor claro entre setores cegos: no mínimo 5º. Campo horizontal a partir do posto de manobra: no mínimo 225º.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 22.1, PDF 232"
+  },
+  {
+   "id": "nar012-16",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Do posto principal de governo, o campo horizontal vai da proa até pelo menos ________ por bordo; as janelas frontais inclinam-se, com o topo para fora, entre ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "45º; 10º e 25º",
+    "60º; 10º e 25º",
+    "22,5º; 10º e 25º",
+    "60º; 5º e 15º",
+    "90º; 15º e 30º"
+   ],
+   "correta": 1,
+   "comentario": "Janelas polarizadas ou escurecidas são proibidas.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 22.1, PDF 232"
+  },
+  {
+   "id": "nar012-17",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "A distância do nível do mar ao acesso do navio é de 11 m. Para o embarque do prático, deve-se usar:",
+   "afirmativas": [],
+   "opcoes": [
+    "arranjo combinado, com escada de portaló apontando para ré.",
+    "escada de prático simples, com 11 m de subida.",
+    "arranjo combinado, com escada de portaló apontando para vante.",
+    "um guincho mecânico de praticagem com cesta.",
+    "duas escadas de prático emendadas entre si."
+   ],
+   "correta": 0,
+   "comentario": "Escada de prático sozinha: 1,5 a 9 m; guinchos mecânicos são proibidos.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 23.3 e 23.6, PDF 233–234"
+  },
+  {
+   "id": "nar012-18",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre o equipamento de transferência de prático.",
+   "afirmativas": [],
+   "opcoes": [
+    "A escada deve ficar livre de descargas do navio.",
+    "Deve haver boia salva-vidas com luz de acendimento automático.",
+    "Os man-ropes têm de 28 a 32 mm de diâmetro.",
+    "A operação é supervisionada por oficial com comunicação com o passadiço.",
+    "Portas no costado usadas para esse fim devem abrir para fora."
+   ],
+   "correta": 4,
+   "comentario": "Portas no costado não devem abrir para fora.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 23, PDF 233–234"
+  },
+  {
+   "id": "nar012-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em áreas de tráfego intenso, com piloto automático em uso, a mudança para governo manual deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "aguardar a chegada do prático.",
+    "poder ser feita imediatamente.",
+    "ser feita apenas pelo comandante.",
+    "ser autorizada pelo VTS.",
+    "ser feita em até cinco minutos."
+   ],
+   "correta": 1,
+   "comentario": "Deve haver timoneiro qualificado disponível sem demora; troca por ou sob supervisão de oficial responsável.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 24, PDF 234"
+  },
+  {
+   "id": "nar012-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Onde a navegação exigir cuidado especial, quanto às unidades de força da máquina do leme, o navio deve:",
+   "afirmativas": [],
+   "opcoes": [
+    "alternar as unidades a cada mudança de rumo.",
+    "manter apenas uma, poupando a outra para emergência.",
+    "desligar o sistema de controle remoto.",
+    "manter mais de uma em operação, se puderem operar juntas.",
+    "usar somente o governo de emergência na casa do leme."
+   ],
+   "correta": 3,
+   "comentario": "Regra 25.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 25, PDF 235"
+  },
+  {
+   "id": "nar012-21",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "A máquina do leme deve ser testada nas ________ anteriores à partida, e os exercícios de governo de emergência devem ocorrer pelo menos a cada ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "6 horas; seis meses",
+    "24 horas; três meses",
+    "48 horas; dois meses",
+    "12 horas; um mês",
+    "12 horas; três meses"
+   ],
+   "correta": 4,
+   "comentario": "Navios de viagens curtas regulares podem testar semanalmente.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 26, PDF 235"
+  },
+  {
+   "id": "nar012-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O relatório diário à companhia (Regra 28) é exigido de navios de:",
+   "afirmativas": [],
+   "opcoes": [
+    "500 AB ou mais em viagens internacionais de mais de 48 horas.",
+    "3.000 AB ou mais em viagens de qualquer duração.",
+    "500 AB ou mais em cabotagem de mais de 96 horas.",
+    "qualquer porte em viagens internacionais de mais de 12 horas.",
+    "300 AB ou mais em viagens internacionais de mais de 24 horas."
+   ],
+   "correta": 0,
+   "comentario": "Contém posição, rumo e velocidade e condições que afetem a viagem.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 28.2, PDF 236"
+  },
+  {
+   "id": "nar012-23",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Obrigam o comandante a enviar mensagem de perigo (Regra 31), EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "casco abandonado (derelict) perigoso.",
+    "ciclone tropical encontrado.",
+    "formação severa de gelo na superestrutura.",
+    "gelo perigoso encontrado na derrota.",
+    "vento força 7 para o qual não houve aviso."
+   ],
+   "correta": 4,
+   "comentario": "Para vento, o limite é força 10 ou mais sem aviso recebido.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 31, PDF 236"
+  },
+  {
+   "id": "nar012-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Após informar um ciclone tropical, é desejável que o navio transmita novas observações de hora em hora, ou em intervalos não superiores a:",
+   "afirmativas": [],
+   "opcoes": [
+    "2 horas.",
+    "6 horas.",
+    "3 horas.",
+    "4 horas.",
+    "12 horas."
+   ],
+   "correta": 2,
+   "comentario": "Enquanto o navio permanecer sob a influência da tempestade.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 32.3, PDF 237"
+  },
+  {
+   "id": "nar012-25",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre a obrigação de socorro (Regra 33).",
+   "afirmativas": [],
+   "opcoes": [
+    "A obrigação depende da nacionalidade das pessoas em perigo.",
+    "Quem não puder prestar socorro registra o motivo no diário.",
+    "O comandante é liberado ao saber que o auxílio já não é necessário.",
+    "Os resgatados devem ser tratados com humanidade.",
+    "O navio em perigo pode requisitar navios que responderam ao alerta."
+   ],
+   "correta": 0,
+   "comentario": "A obrigação independe de nacionalidade, condição ou circunstâncias.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 33, PDF 238"
+  },
+  {
+   "id": "nar012-26",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "O plano de viagem (Regra 34) deve identificar uma derrota que atenda aos itens abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "considere as medidas de proteção ambiental.",
+    "antecipe perigos conhecidos e mau tempo.",
+    "minimize obrigatoriamente o consumo de combustível.",
+    "considere os sistemas de roteamento pertinentes.",
+    "assegure espaço suficiente para a passagem segura."
+   ],
+   "correta": 2,
+   "comentario": "Combustível não está na lista.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 34, PDF 239"
+  },
+  {
+   "id": "nar012-27",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "O afretador ordena que o comandante mantenha a derrota apesar de ele julgá-la insegura. Pela Regra 34-1, o afretador:",
+   "afirmativas": [],
+   "opcoes": [
+    "só pode ser contrariado com autorização da Administração.",
+    "pode impor a derrota, por responder pelos custos da viagem.",
+    "pode substituir o julgamento do comandante pelo da companhia.",
+    "não pode impedir a decisão que o comandante julgue necessária.",
+    "pode impor a derrota se houver prático a bordo."
+   ],
+   "correta": 3,
+   "comentario": "Master's discretion: segurança da vida e proteção do meio marinho.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 34-1, PDF 239"
+  },
+  {
+   "id": "nar012-28",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Quanto aos sinais internacionais de socorro, a Regra 35 proíbe:",
+   "afirmativas": [],
+   "opcoes": [
+    "usá-los sem prévia autorização da autoridade SAR.",
+    "usá-los em águas interiores, ainda que haja pessoas em perigo.",
+    "repeti-los depois que um navio acusar o recebimento.",
+    "usar sinais pirotécnicos durante o período diurno.",
+    "usá-los para outro fim e usar sinais que com eles se confundam."
+   ],
+   "correta": 4,
+   "comentario": "Misuse of distress signals.",
+   "fonte": "SOLAS (ed. 2020), Cap. V, Regra 35, PDF 239"
+  }
+ ]
+}

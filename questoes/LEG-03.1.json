@@ -1,0 +1,540 @@
+{
+ "materia": "LEG",
+ "sessao": "LEG-03.1",
+ "titulo": "RLESTA (1ª metade): pessoal, navegação, praticagem, disposições sobre infrações e arts. 11 a 19",
+ "fonte_geral": "Decreto 2.596/1998 (RLESTA), arts. 1º a 19 e Anexo I (PDF 1–5 e 7–9)",
+ "cor": "#FFD23F",
+ "questoes": [
+  {
+   "id": "leg031-01",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o RLESTA, os Práticos constituem, entre os aquaviários, o:",
+   "afirmativas": [],
+   "opcoes": [
+    "1º Grupo, na condição de marítimos tripulantes.",
+    "4º Grupo, de profissionais não-tripulantes.",
+    "5º Grupo, de aquaviários não-tripulantes.",
+    "5º Grupo, na condição de tripulantes.",
+    "6º Grupo, de aquaviários não-tripulantes."
+   ],
+   "correta": 2,
+   "comentario": "São o 5º Grupo: aquaviários não-tripulantes que prestam serviços de praticagem embarcados. O 4º é o dos Mergulhadores, o 6º o dos Agentes de Manobra e Docagem e o 1º o dos Marítimos. Tema já caiu (2008, q. 62).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 1º, V, PDF 1"
+  },
+  {
+   "id": "leg031-02",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe o grupo de aquaviários à sua caracterização e assinale a sequência correta.\n(1) Marítimos\n(2) Fluviários\n(3) Mergulhadores\n(4) Agentes de Manobra e Docagem\n\n( ) Operam em mar aberto, apoio marítimo, apoio portuário e em baías e enseadas abrigadas.\n( ) Manobram navios nas fainas em diques, estaleiros e carreiras.\n( ) Tripulantes ou não, certificados para serviços subaquáticos eventuais a bordo.\n( ) Operam em lagos, rios e no apoio portuário fluvial.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 4 – 3 – 2",
+    "3 – 2 – 1 – 4",
+    "4 – 1 – 3 – 2",
+    "2 – 3 – 1 – 4",
+    "3 – 4 – 1 – 2"
+   ],
+   "correta": 0,
+   "comentario": "Marítimos: operam em mar aberto, apoio marítimo, apoio portuário e em baías e enseadas abrigadas. Fluviários: operam em lagos, rios e no apoio portuário fluvial. Mergulhadores: tripulantes ou não, certificados para serviços subaquáticos eventuais a bordo. Agentes de Manobra e Docagem: manobram navios nas fainas em diques, estaleiros e carreiras.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 1º, PDF 1–2"
+  },
+  {
+   "id": "leg031-03",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "dificil",
+   "enunciado": "Os Marítimos operam, na navegação interior, em canais, lagoas, baías, angras, enseadas e áreas marítimas abrigadas; já a navegação interior nos ________ cabe aos ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "lagos e rios; Fluviários",
+    "rios e canais; Marítimos",
+    "baías e angras; Fluviários",
+    "lagos e rios; Pescadores",
+    "canais e lagoas; Fluviários"
+   ],
+   "correta": 0,
+   "comentario": "Art. 1º, I e II: lagos e rios são dos Fluviários (2º Grupo). Canais, lagoas, baías e angras estão no 1º Grupo (Marítimos).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 1º, I e II, PDF 1"
+  },
+  {
+   "id": "leg031-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "De acordo com o art. 2º do RLESTA, os Amadores constituem:",
+   "afirmativas": [],
+   "opcoes": [
+    "o 7º Grupo de aquaviários.",
+    "uma seção do 1º Grupo (Marítimos).",
+    "um único grupo, com categorias próprias.",
+    "dois grupos: vela e motor.",
+    "uma categoria do 3º Grupo."
+   ],
+   "correta": 2,
+   "comentario": "Os Amadores formam um grupo único e separado dos seis grupos de aquaviários, com as categorias do item II do Anexo I.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 2º, PDF 2"
+  },
+  {
+   "id": "leg031-05",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "São categorias de Amadores previstas no Anexo I do RLESTA, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Mestre-Amador.",
+    "Motonauta.",
+    "Piloto-Amador.",
+    "Veleiro.",
+    "Capitão-Amador."
+   ],
+   "correta": 2,
+   "comentario": "As categorias são Capitão-Amador, Mestre-Amador, Arrais-Amador, Motonauta e Veleiro. Não existe Piloto-Amador.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), Anexo I, II, PDF 9–10"
+  },
+  {
+   "id": "leg031-06",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "No Anexo I do RLESTA, o Grupo de Práticos é composto pelas categorias:",
+   "afirmativas": [],
+   "opcoes": [
+    "Prático e Praticante de Prático.",
+    "Prático e Mestre de Lancha.",
+    "Prático e Atalaia.",
+    "Prático, apenas.",
+    "Prático e Agente de Manobra."
+   ],
+   "correta": 0,
+   "comentario": "Siglas PRT e PRP. O Agente de Manobra e Docagem (AMD) forma grupo próprio; lancha e atalaia são elementos do serviço, não categorias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), Anexo I, I, e, PDF 9"
+  },
+  {
+   "id": "leg031-07",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Assinale a opção INCORRETA sobre a classificação da navegação no RLESTA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Longo curso é a navegação entre portos brasileiros e estrangeiros.",
+    "Apoio portuário é a realizada exclusivamente em portos e terminais.",
+    "A cabotagem pode usar a via marítima e as vias interiores.",
+    "O apoio marítimo é uma das divisões da navegação interior.",
+    "Mar aberto são águas marítimas consideradas desabrigadas."
+   ],
+   "correta": 3,
+   "comentario": "Longo curso, cabotagem e apoio marítimo são divisões da navegação de mar aberto, não da interior.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 3º, PDF 2"
+  },
+  {
+   "id": "leg031-08",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Uma embarcação transporta carga entre dois portos brasileiros, percorrendo um trecho pelo mar e outro por um rio. Segundo o RLESTA, trata-se de navegação de:",
+   "afirmativas": [],
+   "opcoes": [
+    "interior.",
+    "apoio marítimo.",
+    "apoio portuário.",
+    "longo curso.",
+    "cabotagem."
+   ],
+   "correta": 4,
+   "comentario": "A cabotagem liga portos ou pontos do território brasileiro pela via marítima ou por esta e as vias navegáveis interiores.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 3º, I, b, PDF 2"
+  },
+  {
+   "id": "leg031-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O apoio logístico a embarcações e instalações que atuam na pesquisa e lavra de minerais e hidrocarbonetos, em águas territoriais nacionais e na Zona Econômica Exclusiva, é classificado como:",
+   "afirmativas": [],
+   "opcoes": [
+    "apoio marítimo.",
+    "cabotagem.",
+    "longo curso.",
+    "navegação interior.",
+    "apoio portuário."
+   ],
+   "correta": 0,
+   "comentario": "É o apoio marítimo, uma das divisões do mar aberto. O apoio portuário restringe-se a portos e terminais.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 3º, I, c, PDF 2"
+  },
+  {
+   "id": "leg031-10",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "medio",
+   "enunciado": "Sobre atribuições da autoridade marítima nos arts. 4º e 5º do RLESTA, analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Cabe a ela estabelecer os requisitos de homologação das Estações de Manutenção de Equipamentos de Salvatagem.",
+    "Ela pode delegar competência para realizar vistorias a entidades especializadas públicas, vedada a delegação a privadas.",
+    "As entidades delegadas podem atuar em nome do Governo brasileiro em prevenção da poluição ambiental."
+   ],
+   "opcoes": [
+    "Apenas I e II são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "I, II e III são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas I é verdadeira."
+   ],
+   "correta": 1,
+   "comentario": "I – verdadeira: art. 4º. II – falsa: as entidades podem ser públicas ou privadas. III – verdadeira: art. 5º.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 4º e 5º, PDF 2"
+  },
+  {
+   "id": "leg031-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "facil",
+   "enunciado": "Na redação vigente do art. 6º do RLESTA, o serviço de praticagem é constituído de:",
+   "afirmativas": [],
+   "opcoes": [
+    "prático, lancha de prático e atalaia.",
+    "prático, lancha de prático e estação de rádio.",
+    "prático, atalaia e rebocador de apoio.",
+    "prático, empresa de praticagem e atalaia.",
+    "prático, praticante e lancha de prático."
+   ],
+   "correta": 0,
+   "comentario": "Redação dada pelo Decreto 7.860/2012. Tema já caiu (2008, q. 62).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 6º, PDF 2"
+  },
+  {
+   "id": "leg031-12",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O Decreto 7.860/2012 deu nova redação ao art. 6º do RLESTA. Em relação ao texto anterior, é correto afirmar que a nova redação:",
+   "afirmativas": [],
+   "opcoes": [
+    "atribuiu ao armador a fixação do preço sem acordo.",
+    "suprimiu as regras sobre remuneração e fixação de preço.",
+    "passou a exigir preço único para o conjunto dos elementos.",
+    "manteve a livre negociação do preço entre as partes.",
+    "incluiu a atalaia, antes ausente, como elemento do serviço."
+   ],
+   "correta": 1,
+   "comentario": "O texto anterior (tachado) tratava de livre negociação do preço e de fixação pela autoridade marítima sem acordo; o texto vigente apenas diz do que o serviço é constituído. A atalaia já constava antes.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 6º (redação tachada e vigente), PDF 2"
+  },
+  {
+   "id": "leg031-13",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Segundo o art. 7º, constitui infração às regras do tráfego aquaviário a inobservância de preceito do Regulamento, de normas complementares da autoridade marítima e de:",
+   "afirmativas": [],
+   "opcoes": [
+    "costume marítimo consagrado nos portos nacionais.",
+    "resolução da IMO, ainda que não ratificada pelo Brasil.",
+    "regulamento portuário aprovado pela autoridade portuária.",
+    "qualquer recomendação internacional sobre navegação.",
+    "ato ou resolução internacional ratificado pelo Brasil."
+   ],
+   "correta": 4,
+   "comentario": "Só vale o ato ou resolução internacional ratificado pelo Brasil.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 7º, PDF 2"
+  },
+  {
+   "id": "leg031-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "A prerrogativa de estabelecer o valor da multa e o período de suspensão do Certificado de Habilitação, respeitados os limites do Regulamento, é do:",
+   "afirmativas": [],
+   "opcoes": [
+    "juízo federal competente.",
+    "representante da autoridade marítima.",
+    "Comandante da Marinha, por portaria.",
+    "Comandante da embarcação.",
+    "Tribunal Marítimo."
+   ],
+   "correta": 1,
+   "comentario": "Art. 7º, § 1º. Os valores de multa são limitados pelo Anexo II.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 7º, § 1º, PDF 2"
+  },
+  {
+   "id": "leg031-15",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "medio",
+   "enunciado": "Podem ser autores materiais de infração, para efeito do RLESTA, todos os abaixo, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "o agente de manobra e docagem.",
+    "o construtor de obra às margens das águas.",
+    "o proprietário, armador ou preposto.",
+    "o agente marítimo da embarcação.",
+    "o prático."
+   ],
+   "correta": 3,
+   "comentario": "O agente marítimo não consta da lista do art. 7º, § 3º. A lista inclui também o tripulante, quem constrói ou altera a embarcação e o pesquisador ou explorador de jazida.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 7º, § 3º, PDF 3"
+  },
+  {
+   "id": "leg031-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "A pena de suspensão do Certificado de Habilitação, prevista no capítulo de infrações, NÃO poderá ser aplicada a:",
+   "afirmativas": [],
+   "opcoes": [
+    "tripulante embarcado em navio mercante.",
+    "dono de obra feita às margens das águas.",
+    "pescador embarcado em barco de pesca.",
+    "amador embarcado conduzindo lancha.",
+    "prático em faina de praticagem."
+   ],
+   "correta": 1,
+   "comentario": "A suspensão só se aplica ao aquaviário ou amador embarcados e ao prático.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 8º, PDF 3"
+  },
+  {
+   "id": "leg031-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Além de no momento em que for praticada e por inquérito administrativo, a infração e seu autor material serão constatados:",
+   "afirmativas": [],
+   "opcoes": [
+    "por inquérito policial militar.",
+    "mediante apuração.",
+    "por denúncia formal de terceiro.",
+    "por perícia de sociedade classificadora.",
+    "por decisão do Tribunal Marítimo."
+   ],
+   "correta": 1,
+   "comentario": "O art. 9º prevê três formas: no momento em que a infração for praticada, mediante apuração e por inquérito administrativo.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 9º, PDF 3"
+  },
+  {
+   "id": "leg031-18",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "Reincidência é a repetição da prática da ________ infração em um período igual ou inferior a ________ meses.",
+   "afirmativas": [],
+   "opcoes": [
+    "mesma; seis",
+    "mesma; vinte e quatro",
+    "qualquer; vinte e quatro",
+    "qualquer; doze",
+    "mesma; doze"
+   ],
+   "correta": 4,
+   "comentario": "Exige a mesma infração e prazo de até doze meses.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 10, PDF 3"
+  },
+  {
+   "id": "leg031-19",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um infrator pratica pela segunda vez, em oito meses, uma infração punida com multa do grupo D, cujo artigo não prevê regra própria de reincidência. O valor máximo aplicável é:",
+   "afirmativas": [],
+   "opcoes": [
+    "R$ 4.800,00.",
+    "R$ 6.400,00.",
+    "R$ 1.600,00.",
+    "R$ 3.200,00.",
+    "R$ 4.400,00."
+   ],
+   "correta": 3,
+   "comentario": "O teto do grupo D é R$ 1.600,00; na primeira reincidência a penalidade é multiplicada por dois: R$ 3.200,00. A multiplicação por três só viria na repetição seguinte.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 10 e Anexo II, PDF 3 e 10"
+  },
+  {
+   "id": "leg031-20",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Conduzir embarcação ou contratar tripulante sem habilitação para operá-la sujeita o infrator a:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo G.",
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo D.",
+    "multa do grupo E ou suspensão até doze meses.",
+    "multa do grupo E."
+   ],
+   "correta": 4,
+   "comentario": "O art. 11 prevê apenas multa do grupo E, sem alternativa de suspensão.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 11, PDF 3"
+  },
+  {
+   "id": "leg031-21",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Sobre a documentação de habilitação e controle de saúde, associe a infração à penalidade e assinale a sequência correta.\n(1) Não possuir\n(2) Não portar\n(3) Portar desatualizada\n\n( ) Multa do grupo A ou suspensão até trinta dias.\n( ) Multa do grupo D.\n( ) Multa do grupo B ou suspensão até sessenta dias.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 1 – 3",
+    "1 – 3 – 2",
+    "3 – 1 – 2",
+    "3 – 2 – 1",
+    "2 – 3 – 1"
+   ],
+   "correta": 2,
+   "comentario": "Não possuir: multa do grupo D. Não portar: multa do grupo B ou suspensão até sessenta dias. Portar desatualizada: multa do grupo A ou suspensão até trinta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 12, PDF 3"
+  },
+  {
+   "id": "leg031-22",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "nivel": "dificil",
+   "enunciado": "Um navio é flagrado com três tripulantes a menos do que exige o Cartão de Tripulação de Segurança. Sem reincidência, a multa máxima será de:",
+   "afirmativas": [],
+   "opcoes": [
+    "R$ 200,00.",
+    "R$ 600,00.",
+    "R$ 2.400,00.",
+    "R$ 4.800,00.",
+    "R$ 1.200,00."
+   ],
+   "correta": 1,
+   "comentario": "Art. 13, III: grupo A (até R$ 200,00) multiplicada pelo número de faltas: 3 × 200 = R$ 600,00. Alternativamente cabe suspensão até doze meses.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 13, III, e Anexo II, PDF 4 e 10"
+  },
+  {
+   "id": "leg031-23",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "Não portar o Cartão de Tripulação de Segurança sujeita o infrator a multa do grupo B ou suspensão do Certificado de Habilitação até:",
+   "afirmativas": [],
+   "opcoes": [
+    "trinta dias.",
+    "doze meses.",
+    "noventa dias.",
+    "cento e vinte dias.",
+    "sessenta dias."
+   ],
+   "correta": 3,
+   "comentario": "É uma exceção: nos demais casos de 'não portar' o limite costuma ser de trinta ou sessenta dias. Doze meses vale para a falta de tripulantes.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 13, II, PDF 4"
+  },
+  {
+   "id": "leg031-24",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Em inspeção, constata-se que o navio possui o Rol de Equipagem, mas em desacordo com o Cartão de Tripulação de Segurança. A penalidade prevista é:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo A ou suspensão até doze meses.",
+    "multa do grupo B ou suspensão até trinta dias.",
+    "multa do grupo C ou suspensão até trinta dias.",
+    "multa do grupo D.",
+    "multa do grupo D ou suspensão até sessenta dias."
+   ],
+   "correta": 2,
+   "comentario": "Art. 14, II. Não possuir o Rol é grupo D; não portá-lo é grupo B ou suspensão até trinta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 14, PDF 4"
+  },
+  {
+   "id": "leg031-25",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "dificil",
+   "enunciado": "Quanto à dotação de itens e equipamentos de bordo, assinale a opção INCORRETA.",
+   "afirmativas": [],
+   "opcoes": [
+    "Dotação incompleta: multa do grupo B ou suspensão até sessenta dias.",
+    "Item da dotação inoperante: multa do grupo C ou suspensão até trinta dias.",
+    "Item da dotação com validade vencida: multa do grupo C ou suspensão até trinta dias.",
+    "Item da dotação em mau estado: multa do grupo C ou suspensão até trinta dias.",
+    "Sem a dotação regulamentar: multa do grupo D ou suspensão até sessenta dias."
+   ],
+   "correta": 0,
+   "comentario": "Dotação incompleta é grupo C ou suspensão até trinta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 15, PDF 4"
+  },
+  {
+   "id": "leg031-26",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Deixar de inscrever ou de registrar a embarcação é infração punida com:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo C ou suspensão até trinta dias.",
+    "multa do grupo B.",
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo D.",
+    "multa do grupo E."
+   ],
+   "correta": 3,
+   "comentario": "Art. 16, I: só multa D. Já não portar o documento de registro ou inscrição é grupo C ou suspensão até trinta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 16, PDF 4"
+  },
+  {
+   "id": "leg031-27",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Sobre marcações no casco, associe a infração à penalidade e assinale a sequência correta.\n(1) Marcas de borda livre em desacordo com o certificado\n(2) Deixar de marcar as marcas de borda livre\n(3) Deixar de efetuar outras marcações previstas\n\n( ) Multa do grupo C ou suspensão até trinta dias.\n( ) Multa do grupo A ou suspensão até trinta dias.\n( ) Multa do grupo D ou suspensão até sessenta dias.",
+   "afirmativas": [],
+   "opcoes": [
+    "1 – 3 – 2",
+    "1 – 2 – 3",
+    "3 – 1 – 2",
+    "2 – 1 – 3",
+    "2 – 3 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Marcas de borda livre em desacordo com o certificado: multa do grupo D ou suspensão até sessenta dias. Deixar de marcar as marcas de borda livre: multa do grupo C ou suspensão até trinta dias. Deixar de efetuar outras marcações previstas: multa do grupo A ou suspensão até trinta dias. Marcar em desacordo é punido com mais rigor (D) do que deixar de marcar (C). Nome e porto de inscrição ausentes: grupo C.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 17, PDF 4–5"
+  },
+  {
+   "id": "leg031-28",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um armador altera características da embarcação em desacordo com as normas. A penalidade é:",
+   "afirmativas": [],
+   "opcoes": [
+    "multa do grupo C ou suspensão até trinta dias.",
+    "multa do grupo D ou suspensão até sessenta dias.",
+    "multa do grupo E.",
+    "multa do grupo E e demolição.",
+    "multa do grupo G."
+   ],
+   "correta": 2,
+   "comentario": "Art. 18, I. Operar heliponto em desacordo com as normas, no mesmo artigo, é grupo D ou suspensão até sessenta dias.",
+   "fonte": "Decreto 2.596/1998 (RLESTA), art. 18, PDF 5"
+  },
+  {
+   "id": "leg031-29",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "dificil",
+   "enunciado": "Sobre certificados e documentos equivalentes da embarcação, classifique cada afirmativa como verdadeira (V) ou falsa (F) e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) Não possuir certificado exigido sujeita a multa do grupo D ou suspensão até sessenta dias.",
+    "(   ) Não portar os certificados exigidos sujeita a multa do grupo C ou suspensão até trinta dias.",
+    "(   ) Certificado com validade vencida é punido com a mesma severidade de não possuí-lo.",
+    "(   ) Operar heliponto em desacordo com as normas sujeita apenas a multa do grupo E."
+   ],
+   "opcoes": [
+    "V – F – F – V",
+    "V – V – V – F",
+    "F – V – V – F",
+    "V – V – F – F",
+    "V – F – F – F"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: art. 19, I. 2ª V: art. 19, II. 3ª F: vencido é grupo C ou até trinta dias; não possuir é grupo D ou até sessenta. 4ª F: é grupo D ou suspensão até sessenta dias (art. 18, II).",
+   "fonte": "Decreto 2.596/1998 (RLESTA), arts. 18 e 19, PDF 5"
+  }
+ ]
+}
