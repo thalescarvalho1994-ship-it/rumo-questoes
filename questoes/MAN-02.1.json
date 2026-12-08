@@ -1,0 +1,1021 @@
+{
+ "materia": "MAN",
+ "sessao": "MAN-02.1",
+ "titulo": "A asa-casco do navio",
+ "fonte_geral": "Santos, A manobrabilidade do navio no século 21, Cap. 3, itens 3.1 a 3.3 (PDF 28–34)",
+ "questoes": [
+  {
+   "id": "man021-01",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Segundo a introdução do Cap. 3, David A. Taylor, Willian Durant e Jerome C. Hunsaker, pioneiros em ________, começaram suas carreiras como ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "aerodinâmica / oficiais de náutica",
+    "aerodinâmica / matemáticos",
+    "aerodinâmica / arquitetos navais",
+    "hidrodinâmica / pilotos de aviões",
+    "arquitetura naval / engenheiros aeronáuticos"
+   ],
+   "correta": 2,
+   "comentario": "Certa: os três eram pioneiros em aerodinâmica e começaram como arquitetos navais — no início do século XX, a aviação nasceu de princípios empíricos da arquitetura naval. As demais trocam a área ou a profissão de origem.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, introdução, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-02",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "enunciado": "De acordo com o livro “A manobrabilidade do navio no século 21” (Santos), analise as afirmativas abaixo e assinale a opção correta:",
+   "afirmativas": [
+    "A comunidade de arquitetura naval dos EUA esteve envolvida, no início da Primeira Guerra Mundial, na criação da Naca (National Advisory Committee for Aeronautics), hoje Nasa.",
+    "O centro de pesquisa da Naca foi criado nos moldes das instalações experimentais da Marinha, o David Taylor Research Center (DTRC).",
+    "Em 1911, George H. Bryan definiu as equações de movimento em seis graus de liberdade para um navio de superfície.",
+    "Na década de 1930, a transferência de conhecimento da área naval para a aeronáutica foi irrevogavelmente revertida.",
+    "Bryan foi o primeiro a usar as derivadas hidrodinâmicas, aplicadas a submarinos."
+   ],
+   "opcoes": [
+    "Todas as afirmativas são verdadeiras.",
+    "Apenas as afirmativas I), III) e V) são verdadeiras.",
+    "Apenas as afirmativas I) e IV) são verdadeiras.",
+    "Apenas as afirmativas I), II) e IV) são verdadeiras.",
+    "Apenas as afirmativas II), III) e IV) são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "III é falsa: Bryan (1911) definiu as equações em seis graus de liberdade para uma AERONAVE, não para um navio. V é falsa: Bryan usou pela primeira vez as derivadas AERONÁUTICAS; as derivadas hidrodinâmicas vieram depois, com Weinblum (1937). I, II e IV estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-03",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.1, nas equações de Bryan (1911) a estabilidade de movimento era determinada:",
+   "afirmativas": [],
+   "opcoes": [
+    "pela curva de zigue-zague, comparando o primeiro e o segundo overshoot",
+    "por provas de mar em escala real, sem modelo matemático",
+    "com base em pequenas perturbações sobre uma condição de equilíbrio inicial, verificando se o resultado dessa perturbação aumenta ou diminui com o tempo",
+    "por ensaios em túnel de vento com o modelo preso, sem perturbação",
+    "com base em grandes perturbações, até o corpo perder o equilíbrio"
+   ],
+   "correta": 2,
+   "comentario": "Certa: pequena perturbação na condição de equilíbrio; se o efeito cresce com o tempo, o sistema é instável; se diminui, é estável. As outras citam métodos que o texto não atribui a Bryan (o zigue-zague é de Kempf).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-04",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "enunciado": "Segundo o item 3.1, os resultados teóricos e experimentais para aerofólios, dirigíveis e aeronaves de asa fixa desenvolvidos pelos pesquisadores abaixo foram empregados no desenvolvimento hidrodinâmico de navios e submarinos, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "Theodore von Kármán",
+    "Hilda M. Lyon",
+    "Martin Abkowitz",
+    "Albert Betz",
+    "Ludwig Prandtl"
+   ],
+   "correta": 2,
+   "comentario": "Certa (a que NÃO está na lista): Abkowitz é citado depois, em 1964, pela série de Taylor nos seis graus de liberdade. A lista do livro é Prandtl, von Kármán, Max M. Munk, Hilda M. Lyon e Albert Betz.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-05",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Em ________, George Weinblum, na ________, formulou e desenvolveu um modelo matemático para analisar a manobrabilidade do navio com o conceito de derivadas hidrodinâmicas, similar ao já empregado na indústria ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "1937 / Alemanha / aeronáutica",
+    "1911 / Inglaterra / aeronáutica",
+    "1937 / Suécia / naval",
+    "1964 / EUA / aeronáutica",
+    "1922 / Alemanha / automobilística"
+   ],
+   "correta": 0,
+   "comentario": "Certa: Weinblum, 1937, Alemanha, modelo similar ao da aeronáutica. 1911 é Bryan; 1922 é Munk; 1964 é Abkowitz (EUA, MIT).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-06",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "enunciado": "Sobre as derivadas hidrodinâmicas, conforme o item 3.1, identifique se as afirmativas são verdadeiras (V) ou falsas (F) e assinale a sequência correta:",
+   "afirmativas": [
+    "(   ) Permitem que as forças hidrodinâmicas no casco sejam representadas por uma função definida por uma série de potências.",
+    "(   ) Inicialmente foram empregadas para fins de simulação e não relacionavam claramente sua relação com a física do problema.",
+    "(   ) Ainda hoje o significado físico de cada termo da série não pode ser entendido; elas servem apenas para simulação.",
+    "(   ) Informam como será o comportamento do navio em função das forças hidrodinâmicas que agem sobre ele."
+   ],
+   "opcoes": [
+    "V – V – F – V",
+    "F – V – V – V",
+    "V – F – F – V",
+    "V – V – V – F",
+    "F – F – V – V"
+   ],
+   "correta": 0,
+   "comentario": "A 3ª é falsa: o livro diz que ATUALMENTE o significado físico de cada termo da série pode ser entendido. As outras três estão no texto: série de potências; uso inicial só para simulação; informam como o navio vai se comportar.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-07",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Em ________, o professor Martin Abkowitz, do ________, aplicou expansões da série de Taylor às forças hidrodinâmicas nos ________ graus de liberdade, o que constituiu o início de análises ________ em múltiplos graus de liberdade.",
+   "afirmativas": [],
+   "opcoes": [
+    "1954 / MIT / três / lineares",
+    "1964 / MIT / três / não lineares",
+    "1937 / MIT / seis / não lineares",
+    "1964 / MIT / seis / não lineares",
+    "1964 / SSPA / seis / lineares"
+   ],
+   "correta": 3,
+   "comentario": "Certa: 1964, MIT, seis graus de liberdade, início das análises não lineares. SSPA é de Norrbin; 1937 é Weinblum; três GL e lineares contrariam o texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-08",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o resumo histórico do item 3.1, nos anos 1980 priorizou-se:",
+   "afirmativas": [],
+   "opcoes": [
+    "considerar o navio uma asa de baixa razão de aspecto (low aspect ratio wing), como nos trabalhos de Obokata",
+    "usar apenas derivadas lineares, como no modelo de Weinblum",
+    "abandonar a teoria de asas e voltar ao método empírico",
+    "realizar provas de mar com diferentes cascos para validar modelos baseados em séries de Taylor",
+    "ensaiar navios em túnel de vento, como Bryan fazia com aeronaves"
+   ],
+   "correta": 0,
+   "comentario": "Certa: anos 1980 = navio como asa de baixa razão de aspecto (Obokata), com interpretação física mais apropriada. As provas de mar para validar os modelos de Abkowitz são dos anos 1970. As demais não estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-09",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente o fundamento que o livro pede para ter sempre em mente no Cap. 3: o casco do navio é uma ________ em movimento, submetido a um ângulo de ataque (ângulo de ________), e o leme é o seu ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "hélice / deriva / flape",
+    "asa / banda / estabilizador",
+    "asa / guinada / aileron",
+    "asa / deriva / flape",
+    "quilha / deriva / flape"
+   ],
+   "correta": 3,
+   "comentario": "Certa: casco = asa; ângulo de ataque = ângulo de deriva; leme = flape. É a frase-chave do capítulo. Guinada e banda não são o ângulo de ataque do casco.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Na abordagem dos anos 1980 (item 3.1), os princípios empregados para explicar as forças no casco foram:",
+   "afirmativas": [],
+   "opcoes": [
+    "a teoria da quantidade de movimento (momentum theory) do hélice aplicada ao casco",
+    "o escoamento cruzado (cross flow), junto com as forças de sustentação e arrasto de um casco representado como asa de baixa razão de aspecto, cuja teoria (de Jones) já era aplicada na aeronáutica desde 1950",
+    "a teoria das faixas (strip theory) do movimento em ondas",
+    "apenas a série de Taylor linear, sem interpretação física",
+    "a equação de Kutta-Joukowski, sem considerar o arrasto"
+   ],
+   "correta": 1,
+   "comentario": "Certa: cross flow + sustentação e arrasto de asa de baixa razão de aspecto (teoria de Jones, na aeronáutica desde 1950). As outras opções citam teorias que o item não usa ou deixam o arrasto de fora.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.1, PDF 28 (p. 35)"
+  },
+  {
+   "id": "man021-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2, as forças hidrodinâmicas mais importantes em manobra, geradas no casco em movimento avante com um ângulo de ataque ou de deriva β, são:",
+   "afirmativas": [],
+   "opcoes": [
+    "a força de massa adicional e o amortecimento de ondas",
+    "o empuxo do hélice e a resistência friccional",
+    "a força do leme e a força do vento",
+    "a força de Coriolis e a força centrífuga",
+    "a força de sustentação e a força de arrasto"
+   ],
+   "correta": 4,
+   "comentario": "Certa: sustentação e arrasto (figura 15). Empuxo e leme aparecem na figura, mas não são as forças do casco; Coriolis e centrífuga são forças de inércia (Cap. 2); massa adicional e vento são outros assuntos.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-12",
+   "bloco": 1,
+   "tipo": "Associação",
+   "enunciado": "Associe as grandezas da asa (coluna ALFA) às do navio (coluna BRAVO), conforme o item 3.2, e assinale a opção correta. Um item da coluna BRAVO fica sem correspondência.\n\nALFA: 1) Envergadura   2) Corda   3) Razão de espessura   4) Forma da seção média\n\nBRAVO: (   ) Comprimento do navio   (   ) Calado   (   ) Plano de flutuação a meio calado   (   ) Boca ÷ comprimento   (   ) Ângulo de deriva",
+   "afirmativas": [],
+   "opcoes": [
+    "(2) (1) (3) (4) (–)",
+    "(2) (4) (1) (–) (3)",
+    "(1) (2) (3) (–) (4)",
+    "(1) (2) (4) (3) (–)",
+    "(2) (1) (4) (3) (–)"
+   ],
+   "correta": 4,
+   "comentario": "Certa: envergadura ↔ calado; corda ↔ comprimento; razão de espessura ↔ boca/comprimento; seção média ↔ plano de flutuação a meio calado. O ângulo de deriva não é dimensão da asa: é o ângulo de ataque.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2, PDF 29 (p. 36), figura 16"
+  },
+  {
+   "id": "man021-13",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "enunciado": "Sobre o navio considerado como uma asa (item 3.2), assinale a opção INCORRETA:",
+   "afirmativas": [],
+   "opcoes": [
+    "O ângulo de enflechamento (sweep angle) é, em geral, levemente negativo.",
+    "A força de sustentação é obtida de uma só vez para o casco inteiro, com um único ângulo de deriva, igual para todas as seções.",
+    "Cada seção x presencia um ângulo de deriva β(x), com seu próprio valor de sustentação e de arrasto.",
+    "A razão de aspecto (envergadura/corda) do navio é muito baixa.",
+    "O navio é uma asa com área muito grande."
+   ],
+   "correta": 1,
+   "comentario": "Errada (resposta): o livro diz que a sustentação é obtida EM CADA SEÇÃO transversal ao longo do comprimento, e cada seção tem seu β(x). As outras quatro estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2, PDF 29 (p. 36), figuras 16 e 17"
+  },
+  {
+   "id": "man021-14",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Pelas expressões do item 3.2, as componentes LONGITUDINAL e LATERAL da sustentação L(x) numa seção x dependem, respectivamente, de:",
+   "afirmativas": [],
+   "opcoes": [
+    "sen β(x) e cos β(x)",
+    "sen β(x) e sen β(x)",
+    "tan β(x) e sen β(x)",
+    "cos β(x) e sen β(x)",
+    "cos β(x) e cos β(x)"
+   ],
+   "correta": 0,
+   "comentario": "Certa: XL(x) usa sen β e YL(x) usa cos β — a sustentação é perpendicular à velocidade, então é quase toda lateral. Para o arrasto é o contrário: XD(x) usa cos β e YD(x) usa sen β.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-15",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "enunciado": "Sobre a força de arrasto da asa-casco (item 3.2.1), analise as afirmativas e assinale a opção correta:",
+   "afirmativas": [
+    "O arrasto atua como força que se opõe ao movimento do navio.",
+    "O arrasto pode ser decomposto em resistência friccional, amortecimento potencial e descolamento de vórtices.",
+    "O amortecimento potencial é também conhecido como força de pressão devida ao arrasto, ou arrasto de forma.",
+    "A força de fricção é gerada fora da camada-limite, pela ação das ondas sobre o casco.",
+    "O arrasto por descolamento de vórtices surge pelo descolamento da camada-limite ou por vorticidades geradas em contornos íngremes."
+   ],
+   "opcoes": [
+    "Apenas as afirmativas I), II), III) e V) são verdadeiras.",
+    "Apenas as afirmativas I), II) e IV) são verdadeiras.",
+    "Todas as afirmativas são verdadeiras.",
+    "Apenas as afirmativas I) e V) são verdadeiras.",
+    "Apenas as afirmativas II), III) e IV) são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "IV é falsa: a força de fricção é gerada quando o fluido viscoso interage com o casco e fica CONTIDA DENTRO da camada-limite (boundary layer); não tem relação com ondas. As demais estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-16",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2.1, o amortecimento potencial (arrasto de forma) aparece porque, num fluido real, quando um corpo passa:",
+   "afirmativas": [],
+   "opcoes": [
+    "o fluido acelera junto ao casco e reduz a resistência",
+    "a pressão aumenta na frente do corpo e diminui atrás dele, resultando numa força que se opõe ao movimento",
+    "a pressão diminui na frente do corpo e aumenta atrás dele, empurrando-o para vante",
+    "a pressão fica igual na frente e atrás, e só o atrito se opõe ao movimento",
+    "as ondas irradiadas pela proa criam uma força lateral"
+   ],
+   "correta": 1,
+   "comentario": "Certa: pressão maior na frente e menor atrás → força contra o movimento. As outras invertem o efeito, eliminam a diferença de pressão ou confundem com ondas.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-17",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "enunciado": "Pela teoria do corpo duplo (item 3.2.1), o navio passa a ter uma razão de aspecto efetiva igual a duas vezes o calado dividido pelo comprimento. Para um navio com L = 200 m e T = 10 m, essa razão de aspecto efetiva vale:",
+   "afirmativas": [],
+   "opcoes": [
+    "0,05",
+    "0,20",
+    "20",
+    "0,10",
+    "0,025"
+   ],
+   "correta": 3,
+   "comentario": "Razão de aspecto efetiva = 2T/L = (2 × 10) ÷ 200 = 0,10. Quem esquece o 2 acha 0,05; quem inverte (L/2T) acha 20.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-18",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Para avaliar o arrasto do casco como asa, em números de Froude abaixo de ________, a influência da irradiação de ondas pode ser desprezada e a superfície livre da água pode ser considerada uma base plana sólida (________).",
+   "afirmativas": [],
+   "opcoes": [
+    "0,35 / sea bed",
+    "0,50 / ground board",
+    "0,25 / ground board",
+    "0,30 / free surface",
+    "0,15 / ground board"
+   ],
+   "correta": 2,
+   "comentario": "Certa: Fn < 0,25 e superfície livre como base plana sólida (ground board). Com isso se usa a teoria do corpo duplo. Os outros valores não estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-19",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "A concepção física do corpo duplicado foi preconcebida por William Froude, em 1875 (item 3.2.1). Segundo o livro, Froude sugeriu:",
+   "afirmativas": [],
+   "opcoes": [
+    "obter o arrasto induzido somando as resistências de duas placas planas",
+    "estimar o squat comparando os calados com o navio parado e em movimento",
+    "medir a sustentação do casco por meio de um modelo preso num túnel de vento",
+    "obter a resistência total do navio e subtrair a resistência medida com o navio hipoteticamente se movendo debaixo de uma lâmina de gelo rígido, sem ondas irradiadas, para isolar a resistência de ondas",
+    "calcular o momento de Munk a partir da imagem espelhada do casco"
+   ],
+   "correta": 3,
+   "comentario": "Certa: a lâmina de gelo rígido elimina as ondas; a diferença entre as resistências isola a resistência de ondas. As outras opções não são o que o livro atribui a Froude neste item.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-20",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "enunciado": "Sobre o escoamento em torno de um corpo (item 3.2.1, figura 18), assinale a opção INCORRETA:",
+   "afirmativas": [],
+   "opcoes": [
+    "No escoamento potencial, o fluido fica mais lento nas duas extremidades do corpo e mais rápido no meio.",
+    "Em cada extremidade, a pressão é maior que a média, atingindo num ponto a pressão de estagnação.",
+    "Em escoamento real, a distribuição de pressões fica idêntica à do escoamento potencial, pois atrito e descolamento não a alteram.",
+    "Em escoamento real, a distribuição de pressões é alterada, para ré, pelas forças friccionais e pelo descolamento, ou não, da camada-limite.",
+    "Na teoria potencial, um corpo profundamente submerso teria resistência zero (paradoxo de d'Alembert)."
+   ],
+   "correta": 2,
+   "comentario": "Errada (resposta): o livro diz que no escoamento real a distribuição de pressões É ALTERADA para ré pelas forças friccionais e pelo descolamento. As demais estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-21",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "enunciado": "Sobre o sistema primário de ondas do corpo duplo (item 3.2.1), identifique se as afirmativas são verdadeiras (V) ou falsas (F) e assinale a sequência correta:",
+   "afirmativas": [
+    "(   ) Tem cristas nas extremidades e uma onda longa ao longo do meio.",
+    "(   ) A forma do sistema primário de ondas muda com a velocidade do navio.",
+    "(   ) A escala vertical (altura da onda) depende quadraticamente da velocidade.",
+    "(   ) As componentes dessa distribuição de pressão fazem parte da resistência de ondas."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "F – F – V – V",
+    "V – F – F – F",
+    "F – V – V – F",
+    "V – V – V – F"
+   ],
+   "correta": 0,
+   "comentario": "2ª falsa: a FORMA do sistema primário é independente da velocidade (máximos, mínimos e passagens pelo zero não mudam). 4ª falsa: essas componentes NÃO fazem parte da resistência de ondas; estão ligadas ao arrasto de forma. 1ª e 3ª estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-22",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2.1, o modelo do corpo duplo é atualmente conhecido também como:",
+   "afirmativas": [],
+   "opcoes": [
+    "modelo de alta velocidade, usado para navios de planeio",
+    "teoria das faixas (strip theory)",
+    "modelo de baixa velocidade, no qual as forças das ondas irradiadas pelo casco são desprezíveis na geração do arrasto da asa-casco",
+    "modelo de Abkowitz",
+    "modelo de águas rasas"
+   ],
+   "correta": 2,
+   "comentario": "Certa: corpo duplo = modelo de baixa velocidade (ondas irradiadas desprezíveis). Por isso vale para Fn < 0,25. As outras opções não são nomes que o livro dá a esse modelo.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-23",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. A teoria empregada para descrever a sustentação em torno do casco é a teoria da ________. A sustentação referida é a adquirida no plano ________ do navio, e não no plano ________, como seria no caso de um avião ou de um casco de planeio.",
+   "afirmativas": [],
+   "opcoes": [
+    "circulação / vertical / horizontal",
+    "quantidade de movimento / horizontal / vertical",
+    "camada-limite / horizontal / transversal",
+    "circulação / horizontal / vertical",
+    "circulação / transversal / longitudinal"
+   ],
+   "correta": 3,
+   "comentario": "Certa: teoria da circulação; sustentação no plano HORIZONTAL do navio (não no vertical, como no avião). A troca horizontal/vertical é a pegadinha.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-24",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Pela equação de Kutta-Joukowski citada no item 3.2.2, a força de sustentação L em torno do casco é dada por (ρ = densidade, Γ = circulação, V = velocidade):",
+   "afirmativas": [],
+   "opcoes": [
+    "L = ρ·Γ ÷ V",
+    "L = ρ·Γ·V",
+    "L = ½·ρ·Γ·V²",
+    "L = ½·ρ·V",
+    "L = Γ·V²"
+   ],
+   "correta": 1,
+   "comentario": "Certa: L = ρΓV (Kutta-Joukowski). A forma ½ρV²SC_L é outra maneira de escrever a sustentação, mas não é a equação de Kutta-Joukowski.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-25",
+   "bloco": 1,
+   "tipo": "Cálculo",
+   "enunciado": "Pela equação de Kutta-Joukowski (L = ρ·Γ·V), mantidas a densidade e a circulação Γ, se a velocidade incidente V cair pela metade, a sustentação:",
+   "afirmativas": [],
+   "opcoes": [
+    "cai a um quarto",
+    "dobra",
+    "cai a cerca de 70%",
+    "não muda",
+    "cai pela metade"
+   ],
+   "correta": 4,
+   "comentario": "Com ρ e Γ fixos, L é proporcional a V: V ÷ 2 → L ÷ 2. A pegadinha é responder um quarto (pensando em V²), mas nesta equação, com Γ fixo, V entra na primeira potência.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 30 (p. 37) – cálculo de aplicação da fórmula"
+  },
+  {
+   "id": "man021-26",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "enunciado": "Na teoria de circulação (item 3.2.2), que é potencial, o casco do navio é representado:",
+   "afirmativas": [],
+   "opcoes": [
+    "por uma distribuição de massa adicional ao longo do comprimento",
+    "por uma condição de contorno dada por um artifício matemático conhecido como vórtice livre (free vortex), que gera uma componente de circulação Γ em torno do casco",
+    "por uma fonte e um sumidouro na proa e na popa",
+    "apenas pelo corpo duplo, sem vórtices",
+    "por uma placa plana sem espessura, sem circulação"
+   ],
+   "correta": 1,
+   "comentario": "Certa: impor vórtices livres que representem o contorno altera o escoamento, gera circulação Γ, e a circulação gera a sustentação L. As outras opções não estão no item.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 30 (p. 37)"
+  },
+  {
+   "id": "man021-27",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "enunciado": "Sobre a sustentação da asa-casco (item 3.2.2, figuras 20 a 22), analise as afirmativas e assinale a opção correta:",
+   "afirmativas": [
+    "Usa-se a distribuição elíptica de sustentação de Prandtl para uma asa sem perdas por arrasto cruzado ou induzido, isto é, com escoamento 2D.",
+    "No navio, a condição de escoamento 2D é satisfeita com o emprego da teoria do corpo duplo.",
+    "Na distribuição elíptica de Prandtl, a sustentação é máxima nas extremidades da asa.",
+    "A intensidade dos vórtices ortogonais é calculada pela lei de Biot-Savart.",
+    "A teoria que permite explicar racionalmente muitos movimentos da manobra foi desenvolvida por Lanchester, em 1908."
+   ],
+   "opcoes": [
+    "Apenas as afirmativas II), III) e IV) são verdadeiras.",
+    "Apenas as afirmativas I), II) e III) são verdadeiras.",
+    "Apenas as afirmativas I), III) e V) são verdadeiras.",
+    "Apenas as afirmativas I), II), IV) e V) são verdadeiras.",
+    "Todas as afirmativas são verdadeiras."
+   ],
+   "correta": 3,
+   "comentario": "III é falsa: na distribuição elíptica de Prandtl a sustentação é ZERO nas extremidades. As demais estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 30–31 (p. 37–38)"
+  },
+  {
+   "id": "man021-28",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "enunciado": "Na ponte, um oficial comenta: “A razão de aspecto do casco é muito baixa; então a sustentação do casco deve ser bem menor que a do leme”. Segundo o item 3.2.2, a resposta correta é:",
+   "afirmativas": [],
+   "opcoes": [
+    "Não: a sustentação do casco só aparece em águas rasas",
+    "Não: a área do casco é muito maior (os lemes têm cerca de 1% da área do casco), então a sustentação do casco cria forças e momentos muito maiores; o leme gera forças de controle, como um flape",
+    "Sim: o casco só gera arrasto, nunca sustentação",
+    "Sim: a sustentação do leme é sempre maior, porque ele tem razão de aspecto maior",
+    "Não: o casco e o leme geram exatamente a mesma força, porque têm o mesmo ângulo de ataque"
+   ],
+   "correta": 1,
+   "comentario": "Certa: o livro admite que se poderia pensar assim, mas a área perfilada do casco é muito maior que a dos lemes (cerca de 1%), e as forças principais do movimento vêm da asa-casco; o leme é o flape.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 32 (p. 39)"
+  },
+  {
+   "id": "man021-29",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. A referência inicial da Naca usada em projetos de navios, para mostrar a dependência da sustentação e do arrasto da asa-casco em função da velocidade e do ângulo de deriva, foi o trabalho de ________, publicado em ________, sobre três asas simétricas de ________ razão de aspecto com perfis retangulares. As funções adaptadas ao casco ficaram conhecidas como ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "Lanchester / 1908 / baixa / “fórmula de Lanchester”",
+    "George W. Jones Jr. / 1937 / alta / “fórmula de Jones”",
+    "George W. Jones Jr. / 1952 / baixa / “fórmula de Jones”",
+    "George W. Jones Jr. / 1952 / alta / “lei de Biot-Savart”",
+    "Max Munk / 1922 / alta / “fórmula de Munk”"
+   ],
+   "correta": 2,
+   "comentario": "Certa: George W. Jones Jr., 22/09/1952, três asas simétricas de BAIXA razão de aspecto, perfis retangulares → “fórmula de Jones”. Munk (1922) é o momento; Lanchester (1908) é a teoria dos vórtices.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 32 (p. 39)"
+  },
+  {
+   "id": "man021-30",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2.3, o momento de Munk, observado pela primeira vez em 1922 por Max Munk, surge porque:",
+   "afirmativas": [],
+   "opcoes": [
+    "o leme cria um momento que alinha o casco com o escoamento",
+    "as ondas irradiadas pela proa empurram a proa para dentro da curva",
+    "em fluido real, o atrito na camada-limite gira o corpo para reduzir o ângulo de ataque",
+    "em fluido ideal, um corpo tridimensional alongado, com ângulo de ataque, experimenta um momento puro que tende a aumentar esse ângulo de ataque, devido à mudança na direção do fluido",
+    "a força centrífuga atua no centro de gravidade durante a guinada"
+   ],
+   "correta": 3,
+   "comentario": "Certa: momento puro, em fluido IDEAL, que tende a AUMENTAR o ângulo de ataque. As outras falam de atrito, leme, ondas ou força centrífuga, que não são a origem do momento de Munk.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 32 (p. 39)"
+  },
+  {
+   "id": "man021-31",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "enunciado": "Sobre o momento de Munk (item 3.2.3), analise as afirmativas e assinale a opção correta:",
+   "afirmativas": [
+    "É composto de forças iguais e opostas; por isso não há força resultante no corpo.",
+    "Qualquer forma tridimensional que não seja uma esfera gera um momento quando num meio invíscido.",
+    "O paradoxo de d'Alembert prevê soma de forças igual a zero e, necessariamente, momento igual a zero.",
+    "É sempre desestabilizador: age para girar o corpo no sentido perpendicular ao escoamento incidente.",
+    "No navio, no plano horizontal, ajuda a manter o ângulo de aproamento ψ."
+   ],
+   "opcoes": [
+    "Apenas as afirmativas I), II) e IV) são verdadeiras.",
+    "Apenas as afirmativas I), III) e IV) são verdadeiras.",
+    "Apenas as afirmativas I), II), III) e IV) são verdadeiras.",
+    "Todas as afirmativas são verdadeiras.",
+    "Apenas as afirmativas II), IV) e V) são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "III é falsa: o paradoxo de d'Alembert prevê soma de forças igual a zero, mas NÃO necessariamente momento zero. V é falsa: no navio, o Munk é desestabilizador para a manutenção do aproamento ψ. I, II e IV estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 32 (p. 39)"
+  },
+  {
+   "id": "man021-32",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Pelas aproximações mostradas na figura 24 (item 3.2.3), o momento de Munk e o momento devido ao arrasto viscoso são proporcionais, respectivamente, a:",
+   "afirmativas": [],
+   "opcoes": [
+    "sen 2β e sen β·|sen β|",
+    "tan β e sen β",
+    "sen 2β e cos 2β",
+    "sen β·|sen β| e sen 2β",
+    "cos β e sen²β"
+   ],
+   "correta": 0,
+   "comentario": "Certa: N(Munk) ∝ sen 2β; N(viscoso) ∝ sen β·|sen β|. A troca das duas é a pegadinha.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 32 (p. 39), figura 24"
+  },
+  {
+   "id": "man021-33",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "enunciado": "Usando as proporcionalidades do item 3.2.3 — momento de Munk ∝ sen 2β e momento viscoso ∝ sen β·|sen β| —, entre 0° e 90° de ângulo de deriva, os valores máximos ocorrem, respectivamente, em:",
+   "afirmativas": [],
+   "opcoes": [
+    "45° e 45°",
+    "90° e 90°",
+    "90° e 45°",
+    "0° e 90°",
+    "45° e 90°"
+   ],
+   "correta": 4,
+   "comentario": "sen 2β é máximo quando 2β = 90°, isto é, β = 45°. sen β·|sen β| cresce até β = 90° (vale 1). Por isso o Munk pesa mais em ângulos médios, e o arrasto viscoso em ângulos grandes (figura 24).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 32 (p. 39) – cálculo a partir das fórmulas"
+  },
+  {
+   "id": "man021-34",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "enunciado": "Sobre o momento de Munk e o momento viscoso (item 3.2.3), identifique se as afirmativas são verdadeiras (V) ou falsas (F) e assinale a sequência correta:",
+   "afirmativas": [
+    "(   ) A dependência angular entre o momento de Munk e o momento da geração de vorticidade foi verificada inicialmente por Horace Lamb, da Universidade de Cambridge.",
+    "(   ) As aproximações em sen 2β e sen β·|sen β| foram definidas pelo professor Odd Faltinsen, nos anos 1980.",
+    "(   ) Em fluido real, a geração de vorticidades altera a distribuição de forças laterais ao longo do casco.",
+    "(   ) O momento de Munk foi observado pela primeira vez por Lanchester, em 1908."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "F – V – V – V",
+    "V – V – V – F",
+    "V – V – F – V",
+    "F – F – V – F"
+   ],
+   "correta": 2,
+   "comentario": "4ª falsa: o momento de Munk foi observado pela primeira vez por Max MUNK, em 1922 (Lanchester, 1908, é a teoria dos vórtices). As outras estão no texto; o livro atribui as aproximações da figura 24 a Odd Faltinsen, anos 1980.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 32 (p. 39)"
+  },
+  {
+   "id": "man021-35",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2.3 (figura 25), a resultante do momento de Munk:",
+   "afirmativas": [],
+   "opcoes": [
+    "é aplicada no centro de gravidade e anula o momento da sustentação",
+    "é aplicada na proa e reduz o ângulo de deriva",
+    "só aparece quando o navio está parado",
+    "é aplicada no leme e se opõe ao momento da sustentação",
+    "é aplicada no centro do navio e se soma à resultante do momento da sustentação (sustentação × distância entre o centro de pressão e o centro do navio)"
+   ],
+   "correta": 4,
+   "comentario": "Certa: aplicada no centro do navio, somando-se ao momento da sustentação. As outras dizem que se opõe, anula ou reduz o ângulo, o contrário do que o livro afirma (Munk é desestabilizador).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 33 (p. 40)"
+  },
+  {
+   "id": "man021-36",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "enunciado": "Um navio vai a rumo e sofre uma pequena perturbação que lhe dá um ângulo de deriva. Considerando apenas o momento de Munk descrito no item 3.2.3, ele tende a:",
+   "afirmativas": [],
+   "opcoes": [
+    "gerar uma força lateral resultante para boreste",
+    "atuar só em águas rasas",
+    "reduzir o ângulo de deriva e devolver o navio ao rumo",
+    "aumentar o ângulo de deriva, pois é sempre desestabilizador",
+    "não atuar, porque o fluido real não tem momento de Munk"
+   ],
+   "correta": 3,
+   "comentario": "Certa: “a ação do momento de Munk é sempre um momento desestabilizador que tende a aumentar o ângulo de deriva”. Ele é um momento puro: não tem força resultante.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.3, PDF 33 (p. 40)"
+  },
+  {
+   "id": "man021-37",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Quando o navio está parado ou em velocidade muito ________, ou o ângulo de deriva não é ________, o efeito predominante das forças hidrodinâmicas sobre o casco é o da força de ________. O princípio usado nessas condições é o do arrasto ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "baixa / grande / sustentação / cruzado",
+    "alta / pequeno / arrasto / de forma",
+    "baixa / pequeno / arrasto / cruzado",
+    "baixa / pequeno / sustentação / induzido",
+    "alta / grande / sustentação / induzido"
+   ],
+   "correta": 2,
+   "comentario": "Certa: parado, muito devagar ou com β grande → predomina o ARRASTO e se usa o princípio do arrasto cruzado (cross flow drag).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.4, PDF 33 (p. 40)"
+  },
+  {
+   "id": "man021-38",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "enunciado": "Sobre o princípio do arrasto cruzado (item 3.2.4), analise as afirmativas e assinale a opção correta:",
+   "afirmativas": [
+    "Assume que o arrasto é somente função da velocidade lateral do fluido.",
+    "Os coeficientes de arrasto transversal do escoamento podem ser usados para calcular as forças de sway e de yaw.",
+    "A força lateral seria devida aos efeitos de separação na distribuição de pressões ao longo de cada seção transversal.",
+    "É o princípio mais adequado para o navio em alta velocidade e com pequeno ângulo de deriva.",
+    "Na figura 27, dois vórtices gerados numa seção com coeficiente de forma próximo de 1 seriam os responsáveis pela força lateral nessa seção."
+   ],
+   "opcoes": [
+    "Apenas as afirmativas II), III) e IV) são verdadeiras.",
+    "Apenas as afirmativas I), II), III) e V) são verdadeiras.",
+    "Apenas as afirmativas I) e III) são verdadeiras.",
+    "Todas as afirmativas são verdadeiras.",
+    "Apenas as afirmativas I), II) e IV) são verdadeiras."
+   ],
+   "correta": 1,
+   "comentario": "IV é falsa: o arrasto cruzado descreve o navio parado, muito devagar ou com β grande — não o navio em alta velocidade com β pequeno. As demais estão no texto (figuras 26 e 27).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.4, PDF 33 (p. 40)"
+  },
+  {
+   "id": "man021-39",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "enunciado": "Um navio, parado e sem seguimento, é empurrado de lado por dois rebocadores na atracação. Segundo o item 3.2.4, a força hidrodinâmica que predomina no casco é:",
+   "afirmativas": [],
+   "opcoes": [
+    "apenas o momento de Munk",
+    "a resistência de ondas do sistema primário",
+    "a força de sustentação gerada pela circulação em torno do casco",
+    "a força do leme, que funciona como flape",
+    "a força de arrasto, descrita pelo princípio do arrasto cruzado"
+   ],
+   "correta": 4,
+   "comentario": "Certa: parado ou muito devagar, predomina o arrasto, e usa-se o arrasto cruzado: o arrasto depende só da velocidade lateral. A sustentação precisa de velocidade avante; o leme quase não atua sem fluxo.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.4, PDF 33 (p. 40)"
+  },
+  {
+   "id": "man021-40",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2.5 (figura 28), das três componentes de interesse da força no leme:",
+   "afirmativas": [],
+   "opcoes": [
+    "a força normal atua na direção x, ao longo do eixo do navio",
+    "sustentação e arrasto atuam ambos na direção y",
+    "a sustentação L é normal à direção do movimento, o arrasto D é paralelo à direção do movimento e a força normal atua na direção y, perpendicular ao eixo x do navio",
+    "a sustentação L é paralela à direção do movimento e o arrasto D é normal a ela",
+    "o arrasto D é perpendicular ao eixo x do navio"
+   ],
+   "correta": 2,
+   "comentario": "Certa: L ⊥ movimento; D ∥ movimento; força normal em y. Ideia parecida já caiu em 2012 q46 (Crenshaw): o arrasto é a componente paralela ao escoamento livre relativo.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 33 (p. 40)"
+  },
+  {
+   "id": "man021-41",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Pelas expressões do item 3.2.5, sem interação entre o navio e o leme, o momento de controle do leme N_δδ é dado por (x_r = posição do leme em relação à origem):",
+   "afirmativas": [],
+   "opcoes": [
+    "N_δδ = (X_δδ)·x_r",
+    "N_δδ = (Y_δδ) ÷ x_r",
+    "N_δδ = (L + D)·x_r",
+    "N_δδ = (Y_δδ)·x_r",
+    "N_δδ = L·x_r"
+   ],
+   "correta": 3,
+   "comentario": "Certa: o momento é a força lateral de controle Y_δδ vezes o braço x_r. X_δδ é a força longitudinal (arrasto do leme).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-42",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "enunciado": "Sobre as convenções de sinal das forças do leme (item 3.2.5), identifique se as afirmativas são verdadeiras (V) ou falsas (F) e assinale a sequência correta:",
+   "afirmativas": [
+    "(   ) Os sinais de L, D e β devem ser sempre considerados positivos.",
+    "(   ) x_r deve ser negativo se o leme estiver a ré da origem do navio.",
+    "(   ) Com δ negativo (leme a BE), Y_δδ será negativo.",
+    "(   ) Com δ positivo (leme a BB), Y_δδ será negativo.",
+    "(   ) X_δδ será sempre negativo, porque D·cos β é sempre maior que L·sen β."
+   ],
+   "opcoes": [
+    "V – F – V – F – V",
+    "V – V – V – F – V",
+    "F – V – V – F – F",
+    "V – V – F – V – V",
+    "V – V – V – V – F"
+   ],
+   "correta": 1,
+   "comentario": "4ª falsa: δ positivo = leme a BB → Y_δδ POSITIVO (δ negativo = leme a BE → Y_δδ negativo). As demais estão no texto: L, D e β sempre positivos; x_r negativo se o leme está a ré da origem; X_δδ sempre negativo porque D·cos β > L·sen β.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-43",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "enunciado": "Pelo item 3.2.5, o ângulo de ataque do leme é α = δ − β + ε. Um navio está com δ = 20° de leme, ângulo de deriva β = 6° no bordo de ataque do leme e influência de endireitamento ε = 2°. O ângulo de ataque do leme vale:",
+   "afirmativas": [],
+   "opcoes": [
+    "12°",
+    "16°",
+    "24°",
+    "20°",
+    "28°"
+   ],
+   "correta": 1,
+   "comentario": "α = 20 − 6 + 2 = 16°. Pegadinha: achar que α = δ = 20°. Esse erro já caiu em 2011 q7-II (Crenshaw): o ângulo real de ataque do leme NÃO é igual ao ângulo do leme.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-44",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Pela expressão α = δ − β + ε (item 3.2.5), o livro conclui que:",
+   "afirmativas": [],
+   "opcoes": [
+    "a influência de endireitamento ε anula o ângulo de deriva",
+    "o ângulo de ataque do leme é sempre igual ao ângulo de leme δ",
+    "o ângulo de ataque do leme aumenta com a guinada, e é ele que faz o navio guinar",
+    "o ângulo de deriva β não influencia o leme",
+    "o ângulo de ataque do leme diminui assim que o navio começa a guinar, mostrando que a força do leme é de controle, e não a força que faz o navio guinar"
+   ],
+   "correta": 4,
+   "comentario": "Certa: quando o navio guina, β cresce e α = δ − β + ε diminui — prova de que o leme só controla. As outras contrariam a fórmula ou o texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-45",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "enunciado": "Sobre o escoamento no leme e a interação leme-casco (item 3.2.5), assinale a opção INCORRETA:",
+   "afirmativas": [],
+   "opcoes": [
+    "Por causa da forte interação entre leme e casco, a força do leme é menor do que a das equações, e o centro de pressões se desloca para ré.",
+    "Por estar na região de esteira, o leme recebe, ao longo da altura, um campo de velocidades diferentes em magnitude e direção.",
+    "A viscosidade impede qualquer aumento de pressão no bordo de fuga, introduzindo o arrasto de vórtices (eddy drag), ou arrasto de forma.",
+    "A velocidade do escoamento no leme é diferente da do navio, porque a presença do navio reduz a velocidade do escoamento.",
+    "Na descarga do propulsor, a velocidade no leme é maior que a do navio."
+   ],
+   "correta": 0,
+   "comentario": "Errada (resposta): o livro diz o contrário — a força do leme será MAIOR que a das equações, levando o centro de pressões mais para VANTE, podendo nem ficar sobre o leme. As demais estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-46",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Sobre o estol do leme, o item 3.2.5 afirma que:",
+   "afirmativas": [],
+   "opcoes": [
+    "o estol aumenta a força de controle do leme",
+    "perto da popa, os valores de estol, cavitação e aeração são sempre conhecidos sem instrumentação",
+    "o estol só ocorre com o leme longe da popa",
+    "a direção da força no estol é sempre igual à da sustentação antes do estol",
+    "a teoria apresentada não considera a direção da força causada pela separação da camada-limite quando o leme estola, que não pode ser prevista com precisão"
+   ],
+   "correta": 4,
+   "comentario": "Certa: a direção da força no estol não pode ser prevista com precisão. E, com o leme bem perto da popa, os valores de estol, cavitação e aeração são DESCONHECIDOS sem instrumentação especial, porque casco e apêndices influenciam o escoamento.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-47",
+   "bloco": 2,
+   "tipo": "Conceito",
+   "enunciado": "Segundo o item 3.2.5, a influência de endireitamento ε:",
+   "afirmativas": [],
+   "opcoes": [
+    "tende a reduzir o ângulo de ataque do leme",
+    "tende a aumentar o ângulo de ataque do leme",
+    "inverte o sentido da força normal do leme",
+    "aumenta a velocidade do escoamento no leme",
+    "anula o ângulo de deriva do casco"
+   ],
+   "correta": 1,
+   "comentario": "Certa: “existe uma influência de endireitamento, ε, que tende a aumentar o ângulo de ataque do leme” — por isso ε entra somando na fórmula α = δ − β + ε.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-48",
+   "bloco": 2,
+   "tipo": "Caso prático",
+   "enunciado": "Na ponte, o comandante explica ao praticante: “Quem faz o navio guinar é o momento gerado pela força do leme”. Segundo o início do item 3.3, o correto é:",
+   "afirmativas": [],
+   "opcoes": [
+    "está certo, mas só em águas rasas",
+    "é um erro: quem faz o navio guinar é o hélice",
+    "é um erro: quem faz o navio guinar é o momento de Munk sozinho, sem ângulo de deriva",
+    "está certo: o momento do leme é a principal força de guinada",
+    "é um erro comum: o leme age como flape, fazendo o navio se orientar com um ângulo de ataque; é a hidrodinâmica do escoamento no casco que faz o navio guinar, e o efeito do leme é indireto"
+   ],
+   "correta": 4,
+   "comentario": "Certa: o livro chama isso de “erro comum”. O leme induz um pequeno ângulo de deriva, e a asa-casco gera a força que faz o navio guinar. O Munk precisa de ângulo de ataque para existir.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.3, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-49",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Segundo o item 3.3, a guinada começa pela ação da força de controle decorrente da ________ gerada no leme, que induz no casco um pequeno ângulo de ________ no sentido da guinada desejada. O leme também é uma asa, mas com razão de aspecto muito ________ do que a do casco.",
+   "afirmativas": [],
+   "opcoes": [
+    "sustentação / deriva / menor",
+    "sustentação / deriva / maior",
+    "sustentação / banda / menor",
+    "arrasto / deriva / maior",
+    "empuxo / ataque / igual"
+   ],
+   "correta": 1,
+   "comentario": "Certa: sustentação no leme → pequeno ângulo de deriva no casco; razão de aspecto do leme muito MAIOR que a do casco. A troca maior/menor é a pegadinha.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.3, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-50",
+   "bloco": 2,
+   "tipo": "Associação",
+   "enunciado": "Associe os autores (coluna ALFA) às contribuições (coluna BRAVO) citadas no Cap. 3 e assinale a opção correta:\n\nALFA: 1) Lanchester (1908)   2) Max Munk (1922)   3) William Froude (1875)   4) George W. Jones Jr. (1952)   5) George Weinblum (1937)\n\nBRAVO: (   ) Corpo duplo: navio sob lâmina de gelo rígido   (   ) Momento puro que tende a aumentar o ângulo de ataque   (   ) Teoria que explica racionalmente a sustentação por vórtices   (   ) Três asas simétricas de baixa razão de aspecto   (   ) Modelo de manobrabilidade com derivadas hidrodinâmicas",
+   "afirmativas": [],
+   "opcoes": [
+    "(3) (2) (1) (4) (5)",
+    "(3) (1) (2) (4) (5)",
+    "(2) (3) (1) (4) (5)",
+    "(3) (2) (1) (5) (4)",
+    "(1) (2) (3) (4) (5)"
+   ],
+   "correta": 0,
+   "comentario": "Froude (1875) – corpo duplo; Munk (1922) – momento de Munk; Lanchester (1908) – teoria dos vórtices; Jones (1952) – asas de baixa razão de aspecto; Weinblum (1937) – derivadas hidrodinâmicas.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, itens 3.1, 3.2.1, 3.2.2 e 3.2.3, PDF 28–32 (p. 35–39)"
+  },
+  {
+   "id": "man021-51",
+   "bloco": 2,
+   "tipo": "INCORRETA",
+   "enunciado": "Revisão da asa-casco (itens 3.2 a 3.2.4). Assinale a opção INCORRETA:",
+   "afirmativas": [],
+   "opcoes": [
+    "A sustentação do casco é a do plano horizontal do navio.",
+    "O momento de Munk aparece mesmo num fluido ideal.",
+    "Os lemes têm cerca de 1% da área do casco.",
+    "Com o navio em velocidade muito baixa ou com grande ângulo de deriva, predomina a sustentação gerada pela circulação.",
+    "Pela teoria do corpo duplo, a razão de aspecto efetiva do navio é 2T/L."
+   ],
+   "correta": 3,
+   "comentario": "Errada (resposta): em baixa velocidade ou β grande predomina o ARRASTO (princípio do arrasto cruzado), não a sustentação. As demais estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, itens 3.2.1 a 3.2.4, PDF 29–33 (p. 36–40)"
+  },
+  {
+   "id": "man021-52",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "enunciado": "Pela teoria do corpo duplo (razão de aspecto efetiva = 2T/L), compare o navio A (L = 250 m, T = 10 m) com o navio B (L = 150 m, T = 9 m). Assinale a opção correta:",
+   "afirmativas": [],
+   "opcoes": [
+    "A = B = 0,10, pois a razão de aspecto do navio é constante",
+    "A = 12,5 e B = 8,3; A tem maior razão de aspecto efetiva",
+    "A = 0,04 e B = 0,06; B tem maior razão de aspecto efetiva",
+    "A = 0,08 e B = 0,12; A tem maior razão de aspecto efetiva",
+    "A = 0,08 e B = 0,12; B tem maior razão de aspecto efetiva"
+   ],
+   "correta": 4,
+   "comentario": "A: 2 × 10 ÷ 250 = 0,08. B: 2 × 9 ÷ 150 = 0,12. B, mais curto e de calado relativo maior, tem razão de aspecto maior. Quem esquece o 2 acha 0,04 e 0,06; quem inverte acha 12,5 e 8,3.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.1, PDF 29 (p. 36) – cálculo de aplicação"
+  },
+  {
+   "id": "man021-53",
+   "bloco": 2,
+   "tipo": "Cálculo",
+   "enunciado": "Com o leme todo carregado (δ = 35°), o navio já guina com ângulo de deriva β = 10° no bordo de ataque do leme, e a influência de endireitamento é ε = 3°. Pela fórmula do item 3.2.5, o ângulo de ataque do leme é:",
+   "afirmativas": [],
+   "opcoes": [
+    "28°",
+    "22°",
+    "48°",
+    "42°",
+    "35°"
+   ],
+   "correta": 0,
+   "comentario": "α = δ − β + ε = 35 − 10 + 3 = 28°. Mesmo com 35° de leme, o leme “vê” só 28°: o ângulo de ataque cai quando o navio começa a guinar.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.5, PDF 34 (p. 41)"
+  },
+  {
+   "id": "man021-54",
+   "bloco": 2,
+   "tipo": "V ou F",
+   "enunciado": "Sobre a ferramenta matemática do Cap. 3 (início do item 3.2), identifique se as afirmativas são verdadeiras (V) ou falsas (F) e assinale a sequência correta:",
+   "afirmativas": [
+    "(   ) A ferramenta matemática para determinar as derivadas hidrodinâmicas é a expansão em série de Taylor.",
+    "(   ) Usa-se a série de Taylor porque a função das forças e momentos envolve muitos parâmetros de movimento e orientação.",
+    "(   ) A técnica só passou a ser aplicada ao navio a partir de 1980, com Obokata.",
+    "(   ) Com as derivadas hidrodinâmicas, o comportamento do navio deixa de ser algo que só poderia ser conhecido na prática ou pela “arte”."
+   ],
+   "opcoes": [
+    "V – V – V – F",
+    "F – V – V – V",
+    "V – F – F – V",
+    "V – V – F – F",
+    "V – V – F – V"
+   ],
+   "correta": 4,
+   "comentario": "3ª falsa: a série de Taylor era difundida na aeronáutica e passou a ser aplicada ao navio no INÍCIO DO SÉCULO PASSADO, não só a partir de 1980. As outras estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, PDF 29 (p. 36)"
+  },
+  {
+   "id": "man021-55",
+   "bloco": 2,
+   "tipo": "Afirmativas",
+   "enunciado": "Sobre os experimentos da Naca citados no item 3.2.2, analise as afirmativas e assinale a opção correta:",
+   "afirmativas": [
+    "Os resultados da série de experimentos com aerofólios da Naca, da década de 1930, são usados universalmente para analisar a sustentação e o arrasto do casco, de seções de pá de hélice, de lemes e de perfis de tubulões.",
+    "O trabalho de Jones (1952) foi usado para mostrar a dependência da sustentação e do arrasto da asa-casco em função da velocidade e do ângulo de deriva.",
+    "A grande série de experimentos com aerofólios foi feita na Europa, por Prandtl, na década de 1930.",
+    "As funções de dependência dos coeficientes de sustentação das asas Naca, adaptadas ao casco, ficaram conhecidas como “fórmula de Jones”."
+   ],
+   "opcoes": [
+    "Todas as afirmativas são verdadeiras.",
+    "Apenas as afirmativas I) e III) são verdadeiras.",
+    "Apenas as afirmativas I), II) e IV) são verdadeiras.",
+    "Apenas as afirmativas I), II) e III) são verdadeiras.",
+    "Apenas as afirmativas II), III) e IV) são verdadeiras."
+   ],
+   "correta": 2,
+   "comentario": "III é falsa: a grande série de experimentos com aerofólios foi feita nos EUA, pela Naca (atual Nasa), na década de 1930 — não na Europa por Prandtl. As demais estão no texto.",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 32 (p. 39)"
+  },
+  {
+   "id": "man021-56",
+   "bloco": 2,
+   "tipo": "Lacunas",
+   "enunciado": "Assinale a opção que completa corretamente as lacunas. Para representar a distribuição elíptica de sustentação de Prandtl, com sustentação zero nas extremidades, usam-se linhas de vorticidade ________ que geram ________ de sustentação, ou sustentação para baixo; a intensidade desses vórtices vai caracterizar o arrasto ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "ortogonais / perda / 2D",
+    "paralelas / perda / friccional",
+    "paralelas / ganho / 3D",
+    "ortogonais / ganho / de ondas",
+    "ortogonais / perda / de ondas"
+   ],
+   "correta": 0,
+   "comentario": "Certa: vórtices ortogonais, que geram perda de sustentação (ou sustentação para baixo), e cuja intensidade caracteriza o arrasto 2D (figura 21).",
+   "fonte": "Santos, A manobrabilidade do navio no século 21, Cap. 3, item 3.2.2, PDF 31 (p. 38)"
+  }
+ ]
+}
