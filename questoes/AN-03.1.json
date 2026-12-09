@@ -13,18 +13,339 @@
    "enunciado": "Quanto ao fim a que se destinam, os navios se classificam nos grupos a seguir, EXCETO:",
    "afirmativas": [],
    "opcoes": [
-    "de serviços especiais.",
-    "de guerra.",
     "de recreio.",
+    "de cabotagem.",
+    "de guerra.",
     "hidroceanográficos.",
-    "de cabotagem."
+    "de serviços especiais."
    ],
-   "correta": 4,
+   "correta": 1,
    "comentario": "Cabotagem é classificação dos mercantes quanto às águas em que navegam. O quinto grupo é o dos mercantes.",
    "fonte": "Arte Naval v.1, art. 3.1, PDF 123"
   },
   {
    "id": "an031-02",
+   "bloco": 1,
+   "tipo": "Lacunas",
+   "nivel": "medio",
+   "enunciado": "O navio que serve de base a determinada classe de navios, com oficinas, sobressalentes, suprimentos e alojamentos, é o ________, classificado como navio ________.",
+   "afirmativas": [],
+   "opcoes": [
+    "tênder; de combate",
+    "transporte; de combate",
+    "monitor; auxiliar",
+    "tênder; auxiliar",
+    "rebocador; auxiliar"
+   ],
+   "correta": 3,
+   "comentario": "Art. 3.2.",
+   "fonte": "Arte Naval v.1, art. 3.2, PDF 124"
+  },
+  {
+   "id": "an031-03",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre os navios-aeródromos (NAe), coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A superestrutura lateral chamada Ilha fica, em geral, a boreste.",
+    "(   ) O convés em ângulo permite o pouso a 8–10 graus para boreste da linha de centro.",
+    "(   ) Nas operações aéreas, busca-se vento aparente no convés de cerca de 30 nós.",
+    "(   ) A proteção de couraça supera a de encouraçados e cruzadores."
+   ],
+   "opcoes": [
+    "V – V – V – V",
+    "V – F – V – V",
+    "V – F – F – F",
+    "V – F – V – F",
+    "F – F – V – F"
+   ],
+   "correta": 3,
+   "comentario": "1ª V: art. 3.3. 2ª F: o ângulo é para BOMBORDO. 3ª V: art. 3.3. 4ª F: é bem menor que a deles.",
+   "fonte": "Arte Naval v.1, art. 3.3, PDF 126–127"
+  },
+  {
+   "id": "an031-04",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "O precursor dos porta-aviões, com convés grande e safo para decolagem e pouso de aviões de roda, concluído em 1918, foi:",
+   "afirmativas": [],
+   "opcoes": [
+    "o francês Charles De Gaulle.",
+    "o americano Birmingham.",
+    "o inglês Argus.",
+    "o americano Pennsylvania.",
+    "o americano North Carolina."
+   ],
+   "correta": 2,
+   "comentario": "O Birmingham teve a primeira decolagem (1910); o North Carolina foi o primeiro a usar catapulta (1916).",
+   "fonte": "Arte Naval v.1, art. 3.3b, PDF 128"
+  },
+  {
+   "id": "an031-05",
+   "bloco": 1,
+   "tipo": "INCORRETA",
+   "nivel": "medio",
+   "enunciado": "Assinale a opção INCORRETA sobre os submarinos.",
+   "afirmativas": [],
+   "opcoes": [
+    "Operam predominantemente abaixo da superfície, com mobilidade tridimensional.",
+    "SSN são submarinos nucleares de ataque e SSBN, lançadores de mísseis estratégicos.",
+    "Os convencionais têm elevada velocidade de cruzeiro, acima de 20 nós.",
+    "No casco duplo, o espaço entre os cascos recebe lastro e óleo combustível.",
+    "O casco resistente tem seção circular ou quase circular."
+   ],
+   "correta": 2,
+   "comentario": "A velocidade de cruzeiro dos convencionais é reduzida (menor que 8 nós).",
+   "fonte": "Arte Naval v.1, art. 3.5, PDF 130–131"
+  },
+  {
+   "id": "an031-06",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um submarino na superfície vai imergir. A manobra correta nos tanques de lastro é:",
+   "afirmativas": [],
+   "opcoes": [
+    "abrir a saída inferior e bombear água por cima com os suspiros fechados.",
+    "fechar os suspiros e injetar ar por cima, admitindo água pela saída inferior.",
+    "abrir os suspiros para a água entrar por cima e o ar sair pela parte inferior.",
+    "esvaziar os tanques de compensação, mantendo os suspiros sempre fechados.",
+    "abrir os suspiros, deixando o ar sair por cima e a água entrar por baixo."
+   ],
+   "correta": 4,
+   "comentario": "A injeção de ar com suspiros fechados é a manobra de volta à superfície.",
+   "fonte": "Arte Naval v.1, art. 3.5c, PDF 131"
+  },
+  {
+   "id": "an031-07",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada leme ou tanque do submarino à sua função e assinale a sequência correta.\n(1) Leme vertical\n(2) Leme horizontal de vante\n(3) Leme horizontal de ré\n(4) Tanques de compensação\n\n( ) Controlar a inclinação do casco.\n( ) Controlar a profundidade.\n( ) Manter flutuabilidade neutra e controlar trim e banda.\n( ) Controlar o rumo.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 4 – 1",
+    "2 – 4 – 3 – 1",
+    "2 – 3 – 1 – 4",
+    "4 – 3 – 2 – 1",
+    "3 – 2 – 4 – 1"
+   ],
+   "correta": 4,
+   "comentario": "Leme vertical: controlar o rumo. Leme horizontal de vante: controlar a profundidade. Leme horizontal de ré: controlar a inclinação do casco. Tanques de compensação: manter flutuabilidade neutra e controlar trim e banda.",
+   "fonte": "Arte Naval v.1, art. 3.5c, PDF 131–132"
+  },
+  {
+   "id": "an031-08",
+   "bloco": 1,
+   "tipo": "Afirmativas",
+   "nivel": "dificil",
+   "enunciado": "Sobre a propulsão independente do ar (AIP), analise as afirmativas e assinale a opção correta.",
+   "afirmativas": [
+    "Pode usar motor Stirling de circuito fechado ou células de combustível.",
+    "Torna o submarino definitivamente independente do esnórquel.",
+    "É empregada sobretudo perto da área do objetivo.",
+    "Transforma o submarino em um submarino de propulsão nuclear."
+   ],
+   "opcoes": [
+    "Apenas I e III são verdadeiras.",
+    "Apenas III é verdadeira.",
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas I é verdadeira.",
+    "Apenas II e III são verdadeiras."
+   ],
+   "correta": 0,
+   "comentario": "I – verdadeira: art. 3.5b. II – falsa: a autonomia do AIP é limitada a algumas semanas. III – verdadeira: art. 3.5d. IV – falsa: continua sendo um submarino convencional.",
+   "fonte": "Arte Naval v.1, art. 3.5, PDF 131 e 135"
+  },
+  {
+   "id": "an031-09",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Até a Segunda Guerra Mundial, a base da classificação em cruzadores pesados e ligeiros era:",
+   "afirmativas": [],
+   "opcoes": [
+    "o raio de ação sem reabastecimento.",
+    "o calibre dos canhões principais.",
+    "a velocidade máxima de serviço.",
+    "o deslocamento em plena carga.",
+    "a espessura da couraça lateral."
+   ],
+   "correta": 1,
+   "comentario": "Pesados: canhões de mais de 6 polegadas.",
+   "fonte": "Arte Naval v.1, art. 3.6b, PDF 138"
+  },
+  {
+   "id": "an031-10",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Os navios de guerra mais numerosos do mundo, velozes, de grande mobilidade, pequena autonomia e pequena proteção estrutural são os:",
+   "afirmativas": [],
+   "opcoes": [
+    "cruzadores.",
+    "navios-aeródromos.",
+    "contratorpedeiros.",
+    "navios-patrulha oceânicos.",
+    "encouraçados."
+   ],
+   "correta": 2,
+   "comentario": "Art. 3.7.",
+   "fonte": "Arte Naval v.1, art. 3.7, PDF 140"
+  },
+  {
+   "id": "an031-11",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "Em comparação com os contratorpedeiros, as fragatas em geral têm:",
+   "afirmativas": [],
+   "opcoes": [
+    "menor deslocamento, velocidade e armamento, embora isso varie entre Marinhas.",
+    "maior deslocamento e velocidade, porém menor quantidade de armamento.",
+    "menor deslocamento e maior velocidade, o que é regra em todas as Marinhas.",
+    "maior autonomia, maior couraça e emprego restrito à guerra antiaérea.",
+    "o mesmo porte, diferindo apenas por não operarem com helicópteros."
+   ],
+   "correta": 0,
+   "comentario": "Art. 3.8.",
+   "fonte": "Arte Naval v.1, art. 3.8, PDF 143"
+  },
+  {
+   "id": "an031-12",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "medio",
+   "enunciado": "Associe cada modalidade de operação anfíbia à descrição e assinale a sequência correta.\n(1) Assalto anfíbio\n(2) Incursão anfíbia\n(3) Demonstração anfíbia\n\n( ) Desembarque para estabelecer firmemente uma força em terra.\n( ) Aproximação sem o efetivo desembarque de tropas.\n( ) Penetração rápida ou ocupação temporária, com retirada planejada.",
+   "afirmativas": [],
+   "opcoes": [
+    "2 – 3 – 1",
+    "1 – 3 – 2",
+    "1 – 2 – 3",
+    "3 – 1 – 2",
+    "3 – 2 – 1"
+   ],
+   "correta": 1,
+   "comentario": "A quarta modalidade é a retirada anfíbia.",
+   "fonte": "Arte Naval v.1, art. 3.10a, PDF 146–147"
+  },
+  {
+   "id": "an031-13",
+   "bloco": 1,
+   "tipo": "EXCETO",
+   "nivel": "dificil",
+   "enunciado": "São características típicas de navios e embarcações de desembarque que abicam, EXCETO:",
+   "afirmativas": [],
+   "opcoes": [
+    "âncora na popa para auxiliar na retração.",
+    "quilha profunda para reduzir o balanço.",
+    "hélices acima da quilha.",
+    "fundo chato para não adernar.",
+    "lemes voltados para vante ou de flanco."
+   ],
+   "correta": 1,
+   "comentario": "Têm pequeno calado e fundo chato.",
+   "fonte": "Arte Naval v.1, art. 3.10c, PDF 148"
+  },
+  {
+   "id": "an031-14",
+   "bloco": 1,
+   "tipo": "Associação",
+   "nivel": "dificil",
+   "enunciado": "Associe cada sigla ao navio de desembarque e assinale a sequência correta.\n(1) NDAA\n(2) NDCC\n(3) NDD\n(4) NDC\n\n( ) Cria um porto flutuante alagando lastro e abrindo portas na popa.\n( ) O maior da guerra anfíbia, de 15.000 a 40.000 t.\n( ) Provê comando e controle à Força anfíbia.\n( ) Encalha na praia e desembarca viaturas por rampa.",
+   "afirmativas": [],
+   "opcoes": [
+    "3 – 1 – 4 – 2",
+    "3 – 2 – 4 – 1",
+    "3 – 1 – 2 – 4",
+    "2 – 4 – 3 – 1",
+    "4 – 1 – 3 – 2"
+   ],
+   "correta": 0,
+   "comentario": "NDAA: o maior da guerra anfíbia, de 15.000 a 40.000 t. NDCC: encalha na praia e desembarca viaturas por rampa. NDD: cria um porto flutuante alagando lastro e abrindo portas na popa. NDC: provê comando e controle à Força anfíbia.",
+   "fonte": "Arte Naval v.1, art. 3.10.1 a 3.10.4, PDF 148–150"
+  },
+  {
+   "id": "an031-15",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "dificil",
+   "enunciado": "A embarcação de desembarque de cerca de 12 m, sem fundo chato e por isso não transportada em convés doca, é a:",
+   "afirmativas": [],
+   "opcoes": [
+    "EDCG.",
+    "EDCA.",
+    "EDGR.",
+    "EDVM.",
+    "EDVP."
+   ],
+   "correta": 4,
+   "comentario": "Art. 3.10.10.",
+   "fonte": "Arte Naval v.1, art. 3.10.10, PDF 153"
+  },
+  {
+   "id": "an031-16",
+   "bloco": 1,
+   "tipo": "Caso prático",
+   "nivel": "medio",
+   "enunciado": "Um canal minado precisa ser aberto com máxima eficiência, detectando, investigando e neutralizando cada mina, mesmo que leve mais tempo. O meio indicado é o:",
+   "afirmativas": [],
+   "opcoes": [
+    "caça-submarinos.",
+    "navio de salvamento de submarinos.",
+    "navio-varredor.",
+    "navio caça-minas.",
+    "navio mineiro."
+   ],
+   "correta": 3,
+   "comentario": "O varredor faz varredura acústica, magnética ou mecânica; o caça-minas detecta e neutraliza mina a mina.",
+   "fonte": "Arte Naval v.1, art. 3.11.2, PDF 156"
+  },
+  {
+   "id": "an031-17",
+   "bloco": 1,
+   "tipo": "Conceito",
+   "nivel": "medio",
+   "enunciado": "O navio de guerra mais antigo do mundo em operação, segundo o texto, é:",
+   "afirmativas": [],
+   "opcoes": [
+    "o Monitor Parnaíba.",
+    "o NDCC Matoso Maia.",
+    "o NAe Minas Gerais.",
+    "o NSS Felinto Perry.",
+    "o encouraçado Missouri."
+   ],
+   "correta": 0,
+   "comentario": "Incorporado em 1937 e modernizado.",
+   "fonte": "Arte Naval v.1, art. 3.14.2, PDF 157–158"
+  },
+  {
+   "id": "an031-18",
+   "bloco": 1,
+   "tipo": "V ou F",
+   "nivel": "medio",
+   "enunciado": "Sobre encouraçados, coloque V ou F e assinale a sequência correta.",
+   "afirmativas": [
+    "(   ) A espessura máxima da couraça deve ser aproximadamente igual ao calibre dos canhões de navios semelhantes.",
+    "(   ) O peso da couraça pode atingir 40% do peso total do navio.",
+    "(   ) Cóferdãs protegem contra explosões submarinas e podem conter óleo, água ou ficar vazios.",
+    "(   ) O Minas Gerais e o São Paulo foram construídos nos Estados Unidos para o Brasil."
+   ],
+   "opcoes": [
+    "V – F – V – F",
+    "V – V – F – F",
+    "V – V – V – F",
+    "F – F – V – F",
+    "V – V – V – V"
+   ],
+   "correta": 2,
+   "comentario": "1ª V: art. 3.17d. 2ª V: art. 3.17d. 3ª V: art. 3.17d. 4ª F: foram construídos pela Inglaterra (1910).",
+   "fonte": "Arte Naval v.1, art. 3.17, PDF 161–163"
+  },
+  {
+   "id": "an031-19",
    "bloco": 1,
    "tipo": "EXCETO",
    "nivel": "facil",
@@ -32,144 +353,144 @@
    "afirmativas": [],
    "opcoes": [
     "varredura de campos minados.",
-    "apoio à sinalização náutica.",
     "produção de informações de segurança da navegação.",
-    "coleta de dados para a carta náutica.",
-    "apoio ao Programa Antártico."
+    "apoio ao Programa Antártico.",
+    "apoio à sinalização náutica.",
+    "coleta de dados para a carta náutica."
    ],
    "correta": 0,
    "comentario": "Varredura de minas é de navio-varredor.",
    "fonte": "Arte Naval v.1, art. 3.18, PDF 165"
   },
   {
-   "id": "an031-03",
-   "bloco": 1,
+   "id": "an031-20",
+   "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
    "enunciado": "Pela SOLAS 1974, citada no texto, é navio de passageiros o que transporta:",
    "afirmativas": [],
    "opcoes": [
+    "mais de 50 passageiros.",
     "mais de 15 passageiros.",
-    "mais de 36 passageiros.",
     "12 passageiros ou mais.",
     "mais de 12 passageiros.",
-    "mais de 50 passageiros."
+    "mais de 36 passageiros."
    ],
    "correta": 3,
    "comentario": "Mais de 12; cargueiros podem levar no máximo 12.",
    "fonte": "Arte Naval v.1, art. 3.19a, PDF 166"
   },
   {
-   "id": "an031-04",
-   "bloco": 1,
+   "id": "an031-21",
+   "bloco": 2,
    "tipo": "Associação",
    "nivel": "medio",
-   "enunciado": "Associe cada tipo de navio mercante à característica e assinale a sequência correta.\n(1) LASH\n(2) Ro/Ro\n(3) Graneleiro\n(4) Full container\n\n( ) Convés único e tanques laterais elevados e inferiores para lastro.\n( ) Carga em caixas-módulos padronizadas.\n( ) Embarca veículos por rampas nos bordos e na popa.\n( ) Transporta barcaças ou batelões modulares.",
+   "enunciado": "Associe cada tipo de navio mercante à característica e assinale a sequência correta.\n(1) LASH\n(2) Ro/Ro\n(3) Graneleiro\n(4) Full container\n\n( ) Transporta barcaças ou batelões modulares.\n( ) Embarca veículos por rampas nos bordos e na popa.\n( ) Carga em caixas-módulos padronizadas.\n( ) Convés único e tanques laterais elevados e inferiores para lastro.",
    "afirmativas": [],
    "opcoes": [
-    "2 – 1 – 3 – 4",
-    "3 – 2 – 1 – 4",
+    "4 – 1 – 2 – 3",
+    "1 – 2 – 4 – 3",
+    "4 – 3 – 1 – 2",
     "3 – 1 – 4 – 2",
-    "3 – 4 – 2 – 1",
     "2 – 4 – 1 – 3"
    ],
-   "correta": 3,
+   "correta": 1,
    "comentario": "LASH: transporta barcaças ou batelões modulares. Ro/Ro: embarca veículos por rampas nos bordos e na popa. Graneleiro: convés único e tanques laterais elevados e inferiores para lastro. Full container: carga em caixas-módulos padronizadas.",
    "fonte": "Arte Naval v.1, art. 3.19a, PDF 167–168"
   },
   {
-   "id": "an031-05",
-   "bloco": 1,
+   "id": "an031-22",
+   "bloco": 2,
    "tipo": "EXCETO",
    "nivel": "medio",
    "enunciado": "Incluem-se na classificação de navios-tanques, EXCETO os:",
    "afirmativas": [],
    "opcoes": [
-    "graneleiros de minério.",
-    "petroleiros de derivados.",
-    "gaseiros de GNL.",
     "petroleiros de óleo cru.",
-    "navios químicos."
+    "graneleiros de minério.",
+    "navios químicos.",
+    "gaseiros de GNL.",
+    "petroleiros de derivados."
    ],
-   "correta": 0,
+   "correta": 1,
    "comentario": "Navio-tanque transporta granel LÍQUIDO.",
    "fonte": "Arte Naval v.1, art. 3.19a, PDF 168–169"
   },
   {
-   "id": "an031-06",
-   "bloco": 1,
+   "id": "an031-23",
+   "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "medio",
    "enunciado": "Um navio transporta carga entre portos brasileiros e de outro país do Mercosul, ao amparo de acordo preferencial. Segundo o texto, trata-se de navio de:",
    "afirmativas": [],
    "opcoes": [
-    "longo curso.",
     "grande cabotagem.",
     "navegação de apoio portuário.",
     "navegação interior.",
+    "longo curso.",
     "apoio marítimo."
    ],
-   "correta": 1,
+   "correta": 0,
    "comentario": "Na União Europeia e EUA fala-se em Short Sea Shipping.",
    "fonte": "Arte Naval v.1, art. 3.19b, PDF 169"
   },
   {
-   "id": "an031-07",
-   "bloco": 1,
+   "id": "an031-24",
+   "bloco": 2,
    "tipo": "INCORRETA",
    "nivel": "medio",
    "enunciado": "Assinale a opção INCORRETA sobre navios mercantes.",
    "afirmativas": [],
    "opcoes": [
+    "Há geralmente quatro ou cinco porões, chegando a sete nos maiores.",
     "Os contêineres padronizados têm 8 x 8 pés de seção e 20 ou 40 pés.",
-    "Cargueiros modernos tendem a ter mais porões e escotilhas.",
     "Navios mistos caíram em desuso, restando os ferries de passageiros.",
     "Cargueiros distinguem-se dos de passageiros por superestruturas altas.",
-    "Há geralmente quatro ou cinco porões, chegando a sete nos maiores."
+    "Cargueiros modernos tendem a ter mais porões e escotilhas."
    ],
    "correta": 3,
    "comentario": "Cargueiros têm formas baixas e PEQUENAS superestruturas.",
    "fonte": "Arte Naval v.1, art. 3.19, PDF 167–170"
   },
   {
-   "id": "an031-08",
-   "bloco": 1,
+   "id": "an031-25",
+   "bloco": 2,
    "tipo": "Associação",
    "nivel": "medio",
-   "enunciado": "Associe cada embarcação de serviço ou sem propulsão ao seu emprego e assinale a sequência correta.\n(1) Cábrea\n(2) Lameiro\n(3) Pontão de amarração\n(4) Alvarenga\n\n( ) Transporta a lama das dragagens, com portas no fundo.\n( ) Pontão com aparelho para manobrar grandes pesos.\n( ) Dispõe de gaviete na proa para suspender boias.\n( ) Embarcação de fundo chato para transbordo de carga.",
+   "enunciado": "Associe cada embarcação de serviço ou sem propulsão ao seu emprego e assinale a sequência correta.\n(1) Cábrea\n(2) Lameiro\n(3) Pontão de amarração\n(4) Alvarenga\n\n( ) Dispõe de gaviete na proa para suspender boias.\n( ) Embarcação de fundo chato para transbordo de carga.\n( ) Transporta a lama das dragagens, com portas no fundo.\n( ) Pontão com aparelho para manobrar grandes pesos.",
    "afirmativas": [],
    "opcoes": [
-    "2 – 4 – 1 – 3",
-    "3 – 1 – 4 – 2",
-    "2 – 1 – 3 – 4",
+    "1 – 3 – 2 – 4",
+    "4 – 2 – 3 – 1",
     "3 – 4 – 2 – 1",
-    "4 – 2 – 3 – 1"
+    "2 – 1 – 3 – 4",
+    "3 – 1 – 4 – 2"
    ],
    "correta": 2,
    "comentario": "Cábrea: pontão com aparelho para manobrar grandes pesos. Lameiro: transporta a lama das dragagens, com portas no fundo. Pontão de amarração: dispõe de gaviete na proa para suspender boias. Alvarenga: embarcação de fundo chato para transbordo de carga.",
    "fonte": "Arte Naval v.1, arts. 3.21 e 3.30, PDF 187"
   },
   {
-   "id": "an031-09",
-   "bloco": 1,
+   "id": "an031-26",
+   "bloco": 2,
    "tipo": "Conceito",
    "nivel": "facil",
    "enunciado": "As embarcações construídas com casco robusto para resistir às ondas e à atracação aos navios em qualquer condição de tempo são as:",
    "afirmativas": [],
    "opcoes": [
-    "alvarengas.",
-    "embarcações de práticos.",
     "lanchas de combate.",
+    "alvarengas.",
     "barcas.",
+    "embarcações de práticos.",
     "embarcações de porto."
    ],
-   "correta": 1,
+   "correta": 3,
    "comentario": "Art. 3.21g.",
    "fonte": "Arte Naval v.1, art. 3.21g, PDF 172"
   },
   {
-   "id": "an031-10",
-   "bloco": 1,
+   "id": "an031-27",
+   "bloco": 2,
    "tipo": "EXCETO",
    "nivel": "medio",
    "enunciado": "São vantagens do casco metálico sobre o de madeira, EXCETO:",
@@ -177,35 +498,35 @@
    "opcoes": [
     "menor perturbação das agulhas magnéticas.",
     "economia de peso do casco ou mais resistência.",
-    "maior capacidade interior disponível.",
+    "maior segurança contra alagamento.",
     "menor perigo de incêndio.",
-    "maior segurança contra alagamento."
+    "maior capacidade interior disponível."
    ],
    "correta": 0,
    "comentario": "O magnetismo era uma DESVANTAGEM do aço, contornada por compensação e agulha giroscópica.",
    "fonte": "Arte Naval v.1, art. 3.24, PDF 173"
   },
   {
-   "id": "an031-11",
-   "bloco": 1,
+   "id": "an031-28",
+   "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "dificil",
    "enunciado": "Com o consumo específico citado no texto, um motor diesel de 4.000 CV efetivos consome, em 10 horas, aproximadamente:",
    "afirmativas": [],
    "opcoes": [
-    "14 t.",
+    "70 t.",
     "1,75 t.",
-    "3,5 t.",
     "7 t.",
-    "70 t."
+    "3,5 t.",
+    "14 t."
    ],
-   "correta": 3,
+   "correta": 2,
    "comentario": "175 g/CV·h × 4.000 × 10 = 7.000 kg. A máquina a vapor (350 g) consumiria o dobro.",
    "fonte": "Arte Naval v.1, art. 3.28.2, PDF 177"
   },
   {
-   "id": "an031-12",
-   "bloco": 1,
+   "id": "an031-29",
+   "bloco": 2,
    "tipo": "Afirmativas",
    "nivel": "medio",
    "enunciado": "Sobre motores diesel marítimos, analise as afirmativas e assinale a opção correta.",
@@ -216,118 +537,118 @@
     "Têm menor custo de instalação que as alternativas de propulsão."
    ],
    "opcoes": [
-    "Apenas II e III são verdadeiras.",
     "Apenas I, II e IV são verdadeiras.",
+    "Apenas II e III são verdadeiras.",
     "Apenas I é verdadeira.",
-    "Apenas I, II e III são verdadeiras.",
-    "Apenas I e III são verdadeiras."
+    "Apenas I e III são verdadeiras.",
+    "Apenas I, II e III são verdadeiras."
    ],
-   "correta": 3,
+   "correta": 4,
    "comentario": "I – verdadeira: art. 3.28.2. II – verdadeira: art. 3.28.2. III – verdadeira: art. 3.28.2. IV – falsa: o maior custo de instalação é desvantagem listada.",
    "fonte": "Arte Naval v.1, art. 3.28.2, PDF 177–178"
   },
   {
-   "id": "an031-13",
-   "bloco": 1,
+   "id": "an031-30",
+   "bloco": 2,
    "tipo": "Lacunas",
    "nivel": "dificil",
    "enunciado": "Motor diesel é máquina de ________ constante; turbinas e motores elétricos são máquinas de ________ constante.",
    "afirmativas": [],
    "opcoes": [
-    "conjugado motor; rotação",
-    "potência; rotação",
     "conjugado motor; potência",
-    "rotação; potência",
-    "potência; conjugado motor"
+    "conjugado motor; rotação",
+    "potência; conjugado motor",
+    "potência; rotação",
+    "rotação; potência"
    ],
-   "correta": 2,
+   "correta": 0,
    "comentario": "Por isso a turbina perde menos velocidade quando a resistência aumenta, mas exige eixos e pás mais robustos.",
    "fonte": "Arte Naval v.1, art. 3.28.3, PDF 179"
   },
   {
-   "id": "an031-14",
-   "bloco": 1,
+   "id": "an031-31",
+   "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "dificil",
    "enunciado": "Dois navios, um a diesel e outro a turbina, enfrentam mar e vento contrários que aumentam a resistência. Segundo o texto:",
    "afirmativas": [],
    "opcoes": [
-    "o de turbina perde cerca de 1/3 da velocidade que o diesel perderia.",
     "o de turbina perde o triplo da velocidade e alivia o eixo propulsor.",
+    "o de turbina perde cerca de 1/3 da velocidade que o diesel perderia.",
     "o diesel perde cerca de 1/3 da velocidade que o de turbina perderia.",
     "ambos perdem a mesma velocidade, mas o diesel sofre mais no eixo.",
     "o de turbina não perde velocidade, pois seu conjugado é constante."
    ],
-   "correta": 0,
+   "correta": 1,
    "comentario": "Em compensação, aumentam os esforços no eixo e no propulsor da turbina.",
    "fonte": "Arte Naval v.1, art. 3.28.3, PDF 179"
   },
   {
-   "id": "an031-15",
-   "bloco": 1,
+   "id": "an031-32",
+   "bloco": 2,
    "tipo": "EXCETO",
    "nivel": "medio",
    "enunciado": "São vantagens das turbinas a gás, EXCETO:",
    "afirmativas": [],
    "opcoes": [
     "partida rápida, mesmo a frio.",
-    "instalação simples e compacta.",
     "alto consumo de óleo lubrificante.",
-    "pronta resposta às variações de carga.",
-    "peso muito menor que o de outras máquinas."
+    "instalação simples e compacta.",
+    "peso muito menor que o de outras máquinas.",
+    "pronta resposta às variações de carga."
    ],
-   "correta": 2,
+   "correta": 1,
    "comentario": "Quase não gastam óleo lubrificante.",
    "fonte": "Arte Naval v.1, art. 3.28.4, PDF 180"
   },
   {
-   "id": "an031-16",
-   "bloco": 1,
+   "id": "an031-33",
+   "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
-   "enunciado": "Associe cada componente do reator nuclear à sua função e assinale a sequência correta.\n(1) Moderador\n(2) Barras de controle\n(3) Refletor\n(4) Resfriador\n\n( ) Reduzir a velocidade dos nêutrons.\n( ) Remover o calor do núcleo e levá-lo ao gerador de vapor.\n( ) Devolver à reação os nêutrons que escapariam.\n( ) Absorver nêutrons e regular a potência.",
+   "enunciado": "Associe cada componente do reator nuclear à sua função e assinale a sequência correta.\n(1) Moderador\n(2) Barras de controle\n(3) Refletor\n(4) Resfriador\n\n( ) Remover o calor do núcleo e levá-lo ao gerador de vapor.\n( ) Reduzir a velocidade dos nêutrons.\n( ) Devolver à reação os nêutrons que escapariam.\n( ) Absorver nêutrons e regular a potência.",
    "afirmativas": [],
    "opcoes": [
-    "1 – 2 – 3 – 4",
-    "3 – 1 – 4 – 2",
-    "4 – 3 – 2 – 1",
-    "4 – 1 – 2 – 3",
-    "1 – 4 – 3 – 2"
+    "1 – 3 – 4 – 2",
+    "1 – 4 – 2 – 3",
+    "3 – 4 – 2 – 1",
+    "2 – 1 – 3 – 4",
+    "4 – 1 – 3 – 2"
    ],
    "correta": 4,
    "comentario": "Moderador: reduzir a velocidade dos nêutrons. Barras de controle: absorver nêutrons e regular a potência. Refletor: devolver à reação os nêutrons que escapariam. Resfriador: remover o calor do núcleo e levá-lo ao gerador de vapor.",
    "fonte": "Arte Naval v.1, art. 3.29c, PDF 182–183"
   },
   {
-   "id": "an031-17",
-   "bloco": 1,
+   "id": "an031-34",
+   "bloco": 2,
    "tipo": "INCORRETA",
    "nivel": "dificil",
    "enunciado": "Assinale a opção INCORRETA sobre a propulsão nuclear marítima.",
    "afirmativas": [],
    "opcoes": [
-    "O vapor que sai do gerador é radioativo e circula só no circuito blindado.",
+    "A água do circuito primário é mantida sob pressão para não vaporizar.",
     "O U-235 é o único dos três materiais físseis encontrado na natureza.",
-    "As barras de controle totalmente arriadas cortam a reação em cadeia.",
     "Nas instalações marítimas, a água leve é moderador e resfriador.",
-    "A água do circuito primário é mantida sob pressão para não vaporizar."
+    "O vapor que sai do gerador é radioativo e circula só no circuito blindado.",
+    "As barras de controle totalmente arriadas cortam a reação em cadeia."
    ],
-   "correta": 0,
+   "correta": 3,
    "comentario": "O vapor do circuito secundário NÃO é radioativo.",
    "fonte": "Arte Naval v.1, art. 3.29, PDF 182–185"
   },
   {
-   "id": "an031-18",
-   "bloco": 1,
+   "id": "an031-35",
+   "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
    "enunciado": "As três configurações de hidrofólios incluem a estabilização por proximidade da superfície, por equilíbrio de área imersa e:",
    "afirmativas": [],
    "opcoes": [
-    "parcialmente submersos, com colchão de ar lateral.",
     "retráteis, com estabilização por lastro líquido.",
-    "supercavitantes, com estabilização por peso.",
     "totalmente emersos, com sustentação aerostática.",
+    "supercavitantes, com estabilização por peso.",
+    "parcialmente submersos, com colchão de ar lateral.",
     "totalmente submersos, com dispositivos de controle."
    ],
    "correta": 4,
@@ -335,44 +656,44 @@
    "fonte": "Arte Naval v.1, art. 3.33, PDF 191"
   },
   {
-   "id": "an031-19",
-   "bloco": 1,
+   "id": "an031-36",
+   "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "medio",
    "enunciado": "Uma empresa quer um aerobarco de passageiros para uma baía abrigada, com estabilidade natural e sem sistema de controle complexo, como os conhecidos no Brasil. Trata-se de hidrofólios:",
    "afirmativas": [],
    "opcoes": [
     "de sustentação aerodinâmica (WIG).",
-    "totalmente submersos (fully submerged foils).",
     "de câmara plena com saia flexível.",
     "de área imersa (surface piercing foils).",
+    "totalmente submersos (fully submerged foils).",
     "supercavitantes para alta velocidade."
    ],
-   "correta": 3,
+   "correta": 2,
    "comentario": "Desconfortáveis com ondas; nesse caso o aerobarco pousa na água.",
    "fonte": "Arte Naval v.1, art. 3.33, PDF 192"
   },
   {
-   "id": "an031-20",
-   "bloco": 1,
+   "id": "an031-37",
+   "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
    "enunciado": "A principal dificuldade para aerobarcos superarem cerca de 60 nós é:",
    "afirmativas": [],
    "opcoes": [
     "o peso das saias flexíveis.",
-    "a cavitação nos hidrofólios.",
-    "a potência limitada do hélice aéreo.",
     "a formação de ondas pelo casco.",
-    "a resistência do ar na superestrutura."
+    "a potência limitada do hélice aéreo.",
+    "a resistência do ar na superestrutura.",
+    "a cavitação nos hidrofólios."
    ],
-   "correta": 1,
+   "correta": 4,
    "comentario": "A solução seriam hidrofólios supercavitantes.",
    "fonte": "Arte Naval v.1, art. 3.33, PDF 194"
   },
   {
-   "id": "an031-21",
-   "bloco": 1,
+   "id": "an031-38",
+   "bloco": 2,
    "tipo": "V ou F",
    "nivel": "dificil",
    "enunciado": "Sobre veículos sobre colchão de ar (VCA), coloque V ou F e assinale a sequência correta.",
@@ -383,18 +704,18 @@
     "(   ) O NES contém o colchão de ar entre os dois cascos de uma plataforma tipo catamarã."
    ],
    "opcoes": [
+    "V – V – V – F",
+    "V – F – V – V",
     "V – V – F – V",
     "V – F – F – V",
-    "V – F – V – V",
-    "V – V – V – F",
     "V – V – F – F"
    ],
-   "correta": 0,
+   "correta": 2,
    "comentario": "1ª V: art. 3.32. 2ª V: art. 3.34. 3ª F: isso descreve o não anfíbio; o anfíbio usa propulsão aérea e é afetado pelo vento. 4ª V: art. 3.34.",
    "fonte": "Arte Naval v.1, arts. 3.32 e 3.34, PDF 189–196"
   },
   {
-   "id": "an031-22",
+   "id": "an031-39",
    "bloco": 1,
    "tipo": "EXCETO",
    "nivel": "facil",
@@ -412,7 +733,7 @@
    "fonte": "Arte Naval v.1, art. 3.1, b, PDF 123"
   },
   {
-   "id": "an031-23",
+   "id": "an031-40",
    "bloco": 1,
    "tipo": "Lacunas",
    "nivel": "facil",
@@ -430,7 +751,7 @@
    "fonte": "Arte Naval v.1, art. 3.1, c, PDF 123"
   },
   {
-   "id": "an031-24",
+   "id": "an031-41",
    "bloco": 1,
    "tipo": "V ou F",
    "nivel": "medio",
@@ -453,7 +774,7 @@
    "fonte": "Arte Naval v.1, art. 3.19, a, PDF 166–167"
   },
   {
-   "id": "an031-25",
+   "id": "an031-42",
    "bloco": 1,
    "tipo": "Caso prático",
    "nivel": "medio",
@@ -471,7 +792,7 @@
    "fonte": "Arte Naval v.1, art. 3.19, a, (4), PDF 168"
   },
   {
-   "id": "an031-26",
+   "id": "an031-43",
    "bloco": 1,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -489,7 +810,7 @@
    "fonte": "Arte Naval v.1, art. 3.19, a, (6), PDF 168–169"
   },
   {
-   "id": "an031-27",
+   "id": "an031-44",
    "bloco": 1,
    "tipo": "Afirmativas",
    "nivel": "medio",
@@ -512,7 +833,7 @@
    "fonte": "Arte Naval v.1, arts. 3.19 e 3.21, PDF 166, 169 e 172"
   },
   {
-   "id": "an031-28",
+   "id": "an031-45",
    "bloco": 1,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -530,7 +851,7 @@
    "fonte": "Arte Naval v.1, art. 3.19, b, (3), PDF 169"
   },
   {
-   "id": "an031-29",
+   "id": "an031-46",
    "bloco": 1,
    "tipo": "Associação",
    "nivel": "medio",
@@ -548,7 +869,7 @@
    "fonte": "Arte Naval v.1, art. 3.21, a–f, PDF 171–172"
   },
   {
-   "id": "an031-30",
+   "id": "an031-47",
    "bloco": 1,
    "tipo": "INCORRETA",
    "nivel": "dificil",
@@ -566,7 +887,7 @@
    "fonte": "Arte Naval v.1, art. 3.21, a, c e d, PDF 171–172"
   },
   {
-   "id": "an031-31",
+   "id": "an031-48",
    "bloco": 1,
    "tipo": "Caso prático",
    "nivel": "medio",
@@ -584,7 +905,7 @@
    "fonte": "Arte Naval v.1, art. 3.21, h, PDF 172"
   },
   {
-   "id": "an031-32",
+   "id": "an031-49",
    "bloco": 1,
    "tipo": "Lacunas",
    "nivel": "facil",
@@ -602,7 +923,7 @@
    "fonte": "Arte Naval v.1, art. 3.20, PDF 171"
   },
   {
-   "id": "an031-33",
+   "id": "an031-50",
    "bloco": 1,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -620,7 +941,7 @@
    "fonte": "Arte Naval v.1, art. 3.22, PDF 172"
   },
   {
-   "id": "an031-34",
+   "id": "an031-51",
    "bloco": 1,
    "tipo": "V ou F",
    "nivel": "medio",
@@ -643,7 +964,7 @@
    "fonte": "Arte Naval v.1, arts. 3.23, 3.25 e 3.26, PDF 173–174"
   },
   {
-   "id": "an031-35",
+   "id": "an031-52",
    "bloco": 2,
    "tipo": "Lacunas",
    "nivel": "medio",
@@ -661,7 +982,7 @@
    "fonte": "Arte Naval v.1, art. 3.28, PDF 174"
   },
   {
-   "id": "an031-36",
+   "id": "an031-53",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -679,7 +1000,7 @@
    "fonte": "Arte Naval v.1, art. 3.28, PDF 174–175"
   },
   {
-   "id": "an031-37",
+   "id": "an031-54",
    "bloco": 2,
    "tipo": "INCORRETA",
    "nivel": "dificil",
@@ -697,7 +1018,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.1.2, PDF 176"
   },
   {
-   "id": "an031-38",
+   "id": "an031-55",
    "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "medio",
@@ -715,7 +1036,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.1.2, a, PDF 176"
   },
   {
-   "id": "an031-39",
+   "id": "an031-56",
    "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "dificil",
@@ -733,7 +1054,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.1.2, d, PDF 177"
   },
   {
-   "id": "an031-40",
+   "id": "an031-57",
    "bloco": 2,
    "tipo": "EXCETO",
    "nivel": "dificil",
@@ -751,7 +1072,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.1.2, d, PDF 177"
   },
   {
-   "id": "an031-41",
+   "id": "an031-58",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "medio",
@@ -769,7 +1090,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.2, a–c, PDF 178"
   },
   {
-   "id": "an031-42",
+   "id": "an031-59",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -787,7 +1108,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.2, PDF 179"
   },
   {
-   "id": "an031-43",
+   "id": "an031-60",
    "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "medio",
@@ -805,7 +1126,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.4, PDF 180"
   },
   {
-   "id": "an031-44",
+   "id": "an031-61",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -823,7 +1144,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.4, PDF 180"
   },
   {
-   "id": "an031-45",
+   "id": "an031-62",
    "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "facil",
@@ -841,7 +1162,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.3, PDF 179–180"
   },
   {
-   "id": "an031-46",
+   "id": "an031-63",
    "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "dificil",
@@ -859,7 +1180,7 @@
    "fonte": "Arte Naval v.1, art. 3.28.3, PDF 179"
   },
   {
-   "id": "an031-47",
+   "id": "an031-64",
    "bloco": 2,
    "tipo": "Lacunas",
    "nivel": "medio",
@@ -877,7 +1198,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, a, PDF 180–181"
   },
   {
-   "id": "an031-48",
+   "id": "an031-65",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "facil",
@@ -895,7 +1216,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, a, PDF 181"
   },
   {
-   "id": "an031-49",
+   "id": "an031-66",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
@@ -913,7 +1234,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, b, PDF 181–182"
   },
   {
-   "id": "an031-50",
+   "id": "an031-67",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -931,7 +1252,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, b, PDF 182"
   },
   {
-   "id": "an031-51",
+   "id": "an031-68",
    "bloco": 2,
    "tipo": "EXCETO",
    "nivel": "medio",
@@ -949,7 +1270,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, c, (1) e (2), PDF 182"
   },
   {
-   "id": "an031-52",
+   "id": "an031-69",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
@@ -967,7 +1288,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, c, (5) e (6), PDF 183"
   },
   {
-   "id": "an031-53",
+   "id": "an031-70",
    "bloco": 2,
    "tipo": "V ou F",
    "nivel": "dificil",
@@ -990,7 +1311,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, d, PDF 183–184"
   },
   {
-   "id": "an031-54",
+   "id": "an031-71",
    "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "medio",
@@ -1008,7 +1329,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, e, PDF 184–185"
   },
   {
-   "id": "an031-55",
+   "id": "an031-72",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -1026,7 +1347,7 @@
    "fonte": "Arte Naval v.1, art. 3.29, e, PDF 185"
   },
   {
-   "id": "an031-56",
+   "id": "an031-73",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -1044,7 +1365,7 @@
    "fonte": "Arte Naval v.1, art. 3.31, PDF 188"
   },
   {
-   "id": "an031-57",
+   "id": "an031-74",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
@@ -1062,7 +1383,7 @@
    "fonte": "Arte Naval v.1, art. 3.32, PDF 189"
   },
   {
-   "id": "an031-58",
+   "id": "an031-75",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "facil",
@@ -1080,7 +1401,7 @@
    "fonte": "Arte Naval v.1, art. 3.33, PDF 191"
   },
   {
-   "id": "an031-59",
+   "id": "an031-76",
    "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "medio",
@@ -1098,7 +1419,7 @@
    "fonte": "Arte Naval v.1, art. 3.33, PDF 191–192"
   },
   {
-   "id": "an031-60",
+   "id": "an031-77",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -1116,7 +1437,7 @@
    "fonte": "Arte Naval v.1, art. 3.33, PDF 193"
   },
   {
-   "id": "an031-61",
+   "id": "an031-78",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -1134,7 +1455,7 @@
    "fonte": "Arte Naval v.1, art. 3.33, PDF 194"
   },
   {
-   "id": "an031-62",
+   "id": "an031-79",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "medio",
@@ -1152,7 +1473,7 @@
    "fonte": "Arte Naval v.1, art. 3.34, PDF 195"
   },
   {
-   "id": "an031-63",
+   "id": "an031-80",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -1170,7 +1491,7 @@
    "fonte": "Arte Naval v.1, art. 3.34, PDF 195"
   },
   {
-   "id": "an031-64",
+   "id": "an031-81",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -1188,7 +1509,7 @@
    "fonte": "Arte Naval v.1, art. 3.34, PDF 195–196"
   },
   {
-   "id": "an031-65",
+   "id": "an031-82",
    "bloco": 2,
    "tipo": "Caso prático",
    "nivel": "dificil",
@@ -1206,7 +1527,7 @@
    "fonte": "Arte Naval v.1, art. 3.34, PDF 196–197"
   },
   {
-   "id": "an031-66",
+   "id": "an031-83",
    "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "dificil",
@@ -1224,7 +1545,7 @@
    "fonte": "Arte Naval v.1, art. 3.34, PDF 196"
   },
   {
-   "id": "an031-67",
+   "id": "an031-84",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "facil",

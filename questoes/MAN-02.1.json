@@ -10,16 +10,16 @@
    "bloco": 1,
    "tipo": "Associação",
    "nivel": "medio",
-   "enunciado": "Associe cada autor à contribuição citada por Santos e assinale a sequência correta.\n(1) George H. Bryan\n(2) George Weinblum\n(3) Martin Abkowitz\n(4) Max Munk\n\n( ) Modelo de manobrabilidade do navio com derivadas hidrodinâmicas (1937).\n( ) Momento observado em corpo alongado com ângulo de ataque (1922).\n( ) Expansão em série de Taylor das forças nos seis graus de liberdade (1964).\n( ) Equações de movimento em seis graus de liberdade para aeronaves (1911).",
+   "enunciado": "Associe cada autor à contribuição citada por Santos e assinale a sequência correta.\n(1) George H. Bryan\n(2) George Weinblum\n(3) Martin Abkowitz\n(4) Max Munk\n\n( ) Expansão em série de Taylor das forças nos seis graus de liberdade (1964).\n( ) Equações de movimento em seis graus de liberdade para aeronaves (1911).\n( ) Momento observado em corpo alongado com ângulo de ataque (1922).\n( ) Modelo de manobrabilidade do navio com derivadas hidrodinâmicas (1937).",
    "afirmativas": [],
    "opcoes": [
-    "2 – 4 – 3 – 1",
-    "4 – 2 – 3 – 1",
-    "4 – 3 – 2 – 1",
-    "3 – 4 – 1 – 2",
-    "3 – 2 – 1 – 4"
+    "3 – 1 – 2 – 4",
+    "1 – 4 – 2 – 3",
+    "3 – 1 – 4 – 2",
+    "2 – 1 – 3 – 4",
+    "1 – 2 – 4 – 3"
    ],
-   "correta": 0,
+   "correta": 2,
    "comentario": "George H. Bryan: equações de movimento em seis graus de liberdade para aeronaves (1911). George Weinblum: modelo de manobrabilidade do navio com derivadas hidrodinâmicas (1937). Martin Abkowitz: expansão em série de Taylor das forças nos seis graus de liberdade (1964). Max Munk: momento observado em corpo alongado com ângulo de ataque (1922).",
    "fonte": "Santos, itens 3.1 e 3.2.3, PDF 28 e 32"
   },
@@ -31,13 +31,13 @@
    "enunciado": "No fundamento do capítulo, o casco é uma ________ submetida a um ângulo de ataque (ângulo de deriva), e o leme é o seu ________.",
    "afirmativas": [],
    "opcoes": [
-    "quilha; flape",
+    "asa; propulsor",
     "placa; estabilizador",
-    "asa; flape",
     "hélice; aerofólio",
-    "asa; propulsor"
+    "asa; flape",
+    "quilha; flape"
    ],
-   "correta": 2,
+   "correta": 3,
    "comentario": "Item 3.1.",
    "fonte": "Santos, item 3.1, PDF 28"
   },
@@ -54,11 +54,11 @@
     "O ângulo de enflechamento é, em geral, fortemente positivo."
    ],
    "opcoes": [
-    "Apenas II, III e IV são verdadeiras.",
-    "Apenas I, II e III são verdadeiras.",
-    "I, II, III e IV são verdadeiras.",
     "Apenas II e III são verdadeiras.",
-    "Apenas I e III são verdadeiras."
+    "Apenas I, II e III são verdadeiras.",
+    "Apenas II, III e IV são verdadeiras.",
+    "Apenas I e III são verdadeiras.",
+    "I, II, III e IV são verdadeiras."
    ],
    "correta": 1,
    "comentario": "I – verdadeira: item 3.2. II – verdadeira: item 3.2. III – verdadeira: item 3.2. IV – falsa: é em geral levemente negativo.",
@@ -72,13 +72,13 @@
    "enunciado": "O arrasto da asa-casco pode ser decomposto nos seguintes elementos, EXCETO:",
    "afirmativas": [],
    "opcoes": [
-    "força de massa adicional pela aceleração.",
-    "resistência friccional na camada-limite.",
     "vórtices gerados em contornos íngremes.",
     "arrasto pelo descolamento da camada-limite.",
-    "amortecimento potencial por pressão."
+    "resistência friccional na camada-limite.",
+    "amortecimento potencial por pressão.",
+    "força de massa adicional pela aceleração."
    ],
-   "correta": 0,
+   "correta": 4,
    "comentario": "Arrasto = friccional + amortecimento potencial (arrasto de forma) + descolamento de vórtices. A massa adicional é força de aceleração.",
    "fonte": "Santos, item 3.2.1, PDF 29"
   },
@@ -91,12 +91,12 @@
    "afirmativas": [],
    "opcoes": [
     "0,70.",
-    "0,25.",
-    "0,10.",
     "0,40.",
-    "0,50."
+    "0,50.",
+    "0,10.",
+    "0,25."
    ],
-   "correta": 1,
+   "correta": 4,
    "comentario": "Abaixo de 0,25. O limite 0,1 aparece depois, para a força longitudinal no escoamento cruzado; 0,3 é o da série de Taylor até 3ª ordem.",
    "fonte": "Santos, item 3.2.1, PDF 29"
   },
@@ -109,12 +109,12 @@
    "afirmativas": [],
    "opcoes": [
     "0,05.",
-    "20.",
     "10.",
+    "0,10.",
     "0,20.",
-    "0,10."
+    "20."
    ],
-   "correta": 4,
+   "correta": 2,
    "comentario": "Razão efetiva = 2T/L = 24/240 = 0,10. Sem duplicar o corpo, seria 0,05.",
    "fonte": "Santos, item 3.2.1, PDF 29"
   },
@@ -127,12 +127,12 @@
    "afirmativas": [],
    "opcoes": [
     "Frederick Lanchester, em 1908.",
-    "Max Munk, em 1922.",
     "William Froude, em 1875.",
-    "Osborne Reynolds, em 1883.",
-    "Ludwig Prandtl, em 1908."
+    "Ludwig Prandtl, em 1908.",
+    "Max Munk, em 1922.",
+    "Osborne Reynolds, em 1883."
    ],
-   "correta": 2,
+   "correta": 1,
    "comentario": "Item 3.2.1.",
    "fonte": "Santos, item 3.2.1, PDF 30"
   },
@@ -149,13 +149,13 @@
     "(   ) A altura do sistema primário de ondas varia quadraticamente com a velocidade."
    ],
    "opcoes": [
-    "F – F – F – V",
     "V – V – V – F",
     "V – F – F – V",
-    "V – F – V – F",
-    "V – F – V – V"
+    "V – F – V – V",
+    "F – F – F – V",
+    "V – F – V – F"
    ],
-   "correta": 4,
+   "correta": 2,
    "comentario": "1ª V: item 3.2.1. 2ª F: é o contrário: pressão maior nas extremidades, onde o escoamento é mais lento. 3ª V: item 3.2.1. 4ª V: item 3.2.1.",
    "fonte": "Santos, item 3.2.1, PDF 30"
   },
@@ -167,13 +167,13 @@
    "enunciado": "A força de sustentação do casco, descrita pela teoria da circulação (Kutta-Joukowski, L = ρΓv), atua no plano:",
    "afirmativas": [],
    "opcoes": [
-    "vertical longitudinal do navio.",
-    "vertical, como a sustentação de um avião.",
-    "horizontal do navio.",
     "diametral, paralela à linha-d'água.",
-    "transversal, como num casco de planeio."
+    "vertical, como a sustentação de um avião.",
+    "vertical longitudinal do navio.",
+    "transversal, como num casco de planeio.",
+    "horizontal do navio."
    ],
-   "correta": 2,
+   "correta": 4,
    "comentario": "Item 3.2.2: no navio a sustentação referida é a do plano horizontal.",
    "fonte": "Santos, item 3.2.2, PDF 30"
   },
@@ -185,13 +185,13 @@
    "enunciado": "Um aluno afirma que, por ter razão de aspecto muito baixa, o casco gera forças menores que as do leme. A resposta correta é que:",
    "afirmativas": [],
    "opcoes": [
-    "a afirmação procede, pois a razão de aspecto determina sozinha o valor da força.",
     "a área do casco é tão maior que suas forças e momentos superam muito os do leme.",
+    "o leme domina porque sua área é cerca de 10% da área perfilada do casco.",
+    "a afirmação procede, pois a razão de aspecto determina sozinha o valor da força.",
     "as forças se equivalem, e por isso o leme é classificado como força principal.",
-    "o casco só gera forças relevantes com o navio parado e sem ângulo de deriva.",
-    "o leme domina porque sua área é cerca de 10% da área perfilada do casco."
+    "o casco só gera forças relevantes com o navio parado e sem ângulo de deriva."
    ],
-   "correta": 1,
+   "correta": 0,
    "comentario": "O leme tem cerca de 1% da área do casco. As forças principais vêm da asa-casco; o leme controla, como um flape.",
    "fonte": "Santos, item 3.2.2, PDF 32"
   },
@@ -203,13 +203,13 @@
    "enunciado": "A grande série de experimentos com aerofólios usada universalmente para analisar arrasto e sustentação foi feita:",
    "afirmativas": [],
    "opcoes": [
-    "na década de 1970, na Suécia, por Norrbin.",
-    "na década de 1980, no Japão, por Obokata.",
+    "na década de 1930, nos EUA, pela NACA.",
     "na década de 1920, na Alemanha, por Weinblum.",
+    "na década de 1980, no Japão, por Obokata.",
     "na década de 1950, no Reino Unido, pela SNAME.",
-    "na década de 1930, nos EUA, pela NACA."
+    "na década de 1970, na Suécia, por Norrbin."
    ],
-   "correta": 4,
+   "correta": 0,
    "comentario": "NACA, atual NASA. A fórmula de Jones (1952) adapta esses resultados ao casco.",
    "fonte": "Santos, item 3.2.2, PDF 32"
   },
@@ -227,12 +227,12 @@
    ],
    "opcoes": [
     "Apenas I é verdadeira.",
-    "Apenas II é verdadeira.",
-    "Apenas II e III são verdadeiras.",
     "Apenas I, II e III são verdadeiras.",
-    "I, II, III e IV são verdadeiras."
+    "I, II, III e IV são verdadeiras.",
+    "Apenas II é verdadeira.",
+    "Apenas II e III são verdadeiras."
    ],
-   "correta": 3,
+   "correta": 1,
    "comentario": "I – verdadeira: item 3.2.3. II – verdadeira: item 3.2.3. III – verdadeira: item 3.2.3. IV – falsa: surge mesmo em fluido ideal (invíscido).",
    "fonte": "Santos, item 3.2.3, PDF 32"
   },
@@ -244,8 +244,8 @@
    "enunciado": "O momento de Munk varia com o ângulo de deriva β proporcionalmente a ________, e o momento viscoso, a ________.",
    "afirmativas": [],
    "opcoes": [
-    "sen 2β; cos² β",
     "sen β; cos β |cos β|",
+    "sen 2β; cos² β",
     "sen β |sen β|; sen 2β",
     "sen 2β; sen β |sen β|",
     "cos 2β; sen β"
@@ -262,13 +262,13 @@
    "enunciado": "Assinale a opção INCORRETA sobre o momento de Munk no navio.",
    "afirmativas": [],
    "opcoes": [
+    "Opõe-se à guinada, ajudando o navio a manter o rumo.",
+    "Sua resultante é aplicada no centro do navio.",
     "Age para girar o corpo no sentido perpendicular ao escoamento incidente.",
     "No plano horizontal, desestabiliza a manutenção do aproamento.",
-    "Sua resultante é aplicada no centro do navio.",
-    "Soma-se ao momento da força de sustentação aplicada no centro de pressão.",
-    "Opõe-se à guinada, ajudando o navio a manter o rumo."
+    "Soma-se ao momento da força de sustentação aplicada no centro de pressão."
    ],
-   "correta": 4,
+   "correta": 0,
    "comentario": "É desestabilizador: aumenta o ângulo de deriva, favorecendo a guinada.",
    "fonte": "Santos, itens 3.2.3 e 3.2.4, PDF 32–33"
   },
@@ -280,13 +280,13 @@
    "enunciado": "Um navio manobra em velocidade muito baixa, com grande ângulo de deriva. O efeito hidrodinâmico predominante no casco e o princípio usado para descrevê-lo são:",
    "afirmativas": [],
    "opcoes": [
-    "a massa adicional; o princípio de Bernoulli.",
+    "a sustentação; a teoria da circulação.",
     "a sustentação; a teoria de asas de baixa razão de aspecto.",
     "o arrasto; a teoria da quantidade de movimento.",
-    "a sustentação; a teoria da circulação.",
-    "o arrasto; o princípio do arrasto cruzado."
+    "o arrasto; o princípio do arrasto cruzado.",
+    "a massa adicional; o princípio de Bernoulli."
    ],
-   "correta": 4,
+   "correta": 3,
    "comentario": "Item 3.2.4.",
    "fonte": "Santos, item 3.2.4, PDF 33"
   },
@@ -298,13 +298,13 @@
    "enunciado": "O princípio do arrasto cruzado assume que o arrasto é função somente:",
    "afirmativas": [],
    "opcoes": [
+    "da velocidade lateral do fluido.",
     "da razão de aspecto do casco.",
     "da área do leme e do seu ângulo.",
-    "do número de Froude do casco.",
-    "da velocidade lateral do fluido.",
-    "da velocidade longitudinal do navio."
+    "da velocidade longitudinal do navio.",
+    "do número de Froude do casco."
    ],
-   "correta": 3,
+   "correta": 0,
    "comentario": "Os coeficientes de arrasto transversal permitem calcular as forças de sway e yaw.",
    "fonte": "Santos, item 3.2.4, PDF 33"
   },
@@ -313,16 +313,16 @@
    "bloco": 1,
    "tipo": "Associação",
    "nivel": "medio",
-   "enunciado": "Associe cada componente de força do leme à sua direção e assinale a sequência correta.\n(1) Sustentação (L)\n(2) Arrasto (D)\n(3) Força normal de controle\n\n( ) Paralela à direção do movimento.\n( ) Normal à direção do movimento.\n( ) Na direção y, perpendicular ao eixo x do navio.",
+   "enunciado": "Associe cada componente de força do leme à sua direção e assinale a sequência correta.\n(1) Sustentação (L)\n(2) Arrasto (D)\n(3) Força normal de controle\n\n( ) Na direção y, perpendicular ao eixo x do navio.\n( ) Paralela à direção do movimento.\n( ) Normal à direção do movimento.",
    "afirmativas": [],
    "opcoes": [
-    "2 – 3 – 1",
     "3 – 2 – 1",
+    "1 – 3 – 2",
     "3 – 1 – 2",
     "1 – 2 – 3",
-    "2 – 1 – 3"
+    "2 – 3 – 1"
    ],
-   "correta": 4,
+   "correta": 0,
    "comentario": "Sustentação (L): normal à direção do movimento. Arrasto (D): paralela à direção do movimento. Força normal de controle: na direção y, perpendicular ao eixo x do navio.",
    "fonte": "Santos, item 3.2.5, PDF 33"
   },
@@ -334,11 +334,11 @@
    "enunciado": "O leme está com δ = 20º, o ângulo de deriva do casco no leme é βr = 12º e a influência de endireitamento ε = 3º. Pela expressão de Santos, o ângulo de ataque do leme é:",
    "afirmativas": [],
    "opcoes": [
-    "5º.",
     "29º.",
+    "5º.",
     "11º.",
-    "17º.",
-    "35º."
+    "35º.",
+    "17º."
    ],
    "correta": 2,
    "comentario": "α = δ − βr + ε = 20 − 12 + 3 = 11º. Ao começar a guinar, o ângulo de ataque do leme diminui.",
@@ -357,13 +357,13 @@
     "(   ) A interação com o casco reduz a força do leme e leva o centro de pressões para ré."
    ],
    "opcoes": [
-    "V – V – V – F",
-    "V – F – V – F",
-    "F – V – F – F",
     "V – F – F – F",
-    "V – V – V – V"
+    "F – V – F – F",
+    "V – V – V – V",
+    "V – F – V – F",
+    "V – V – V – F"
    ],
-   "correta": 0,
+   "correta": 4,
    "comentario": "1ª V: item 3.2.5. 2ª V: item 3.2.5. 3ª V: item 3.2.5. 4ª F: normalmente a força fica MAIOR e o centro de pressões vai mais para VANTE.",
    "fonte": "Santos, item 3.2.5, PDF 34"
   },
@@ -375,13 +375,13 @@
    "enunciado": "Assinale a opção INCORRETA sobre o escoamento no leme.",
    "afirmativas": [],
    "opcoes": [
-    "Na esteira, o leme recebe velocidades variáveis ao longo de sua altura.",
-    "Na descarga do propulsor, a velocidade no leme supera a velocidade do navio.",
-    "Casco e apêndices à frente alteram a direção e a velocidade do escoamento no leme.",
+    "A viscosidade impede o aumento de pressão no bordo de fuga.",
     "Fora da descarga do hélice, o casco faz o fluxo no leme ser mais veloz que o navio.",
-    "A viscosidade impede o aumento de pressão no bordo de fuga."
+    "Na descarga do propulsor, a velocidade no leme supera a velocidade do navio.",
+    "Na esteira, o leme recebe velocidades variáveis ao longo de sua altura.",
+    "Casco e apêndices à frente alteram a direção e a velocidade do escoamento no leme."
    ],
-   "correta": 3,
+   "correta": 1,
    "comentario": "A presença do navio REDUZ a velocidade do escoamento no leme.",
    "fonte": "Santos, item 3.2.5, PDF 34"
   },
@@ -393,18 +393,18 @@
    "enunciado": "Sobre o efeito do leme na guinada, assinale a opção correta.",
    "afirmativas": [],
    "opcoes": [
-    "É indireto: o leme orienta o casco num ângulo de ataque, e o casco faz o navio guinar.",
+    "É direto: o momento da força do leme é o que sustenta toda a guinada do navio.",
     "É indireto: o leme aumenta a resistência e o navio gira apenas por perder seguimento.",
     "É direto no início e permanece como a maior força durante o giro estabilizado.",
-    "É nulo: a guinada resulta apenas do hélice e do momento viscoso do casco.",
-    "É direto: o momento da força do leme é o que sustenta toda a guinada do navio."
+    "É indireto: o leme orienta o casco num ângulo de ataque, e o casco faz o navio guinar.",
+    "É nulo: a guinada resulta apenas do hélice e do momento viscoso do casco."
    ],
-   "correta": 0,
+   "correta": 3,
    "comentario": "Item 3.3.",
    "fonte": "Santos, item 3.3, PDF 34"
   },
   {
-   "id": "man021-22",
+   "id": "man021-57",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "facil",
@@ -422,7 +422,7 @@
    "fonte": "Santos, item 3.1, PDF 28"
   },
   {
-   "id": "man021-23",
+   "id": "man021-58",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -440,7 +440,7 @@
    "fonte": "Santos, item 3.1, PDF 28"
   },
   {
-   "id": "man021-24",
+   "id": "man021-59",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
@@ -458,7 +458,7 @@
    "fonte": "Santos, itens 3.1 e 3.2.2, PDF 28 e 32"
   },
   {
-   "id": "man021-25",
+   "id": "man021-60",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -476,7 +476,7 @@
    "fonte": "Santos, item 3.1, PDF 28"
   },
   {
-   "id": "man021-26",
+   "id": "man021-61",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -494,7 +494,7 @@
    "fonte": "Santos, item 3.2, PDF 29"
   },
   {
-   "id": "man021-27",
+   "id": "man021-62",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -512,7 +512,7 @@
    "fonte": "Santos, item 3.2, PDF 29"
   },
   {
-   "id": "man021-28",
+   "id": "man021-63",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "medio",
@@ -530,7 +530,7 @@
    "fonte": "Santos, item 3.2.1, PDF 29"
   },
   {
-   "id": "man021-29",
+   "id": "man021-64",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -548,7 +548,7 @@
    "fonte": "Santos, item 3.2, PDF 29"
   },
   {
-   "id": "man021-30",
+   "id": "man021-65",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "medio",
@@ -566,7 +566,7 @@
    "fonte": "Santos, item 3.2.1, PDF 30"
   },
   {
-   "id": "man021-31",
+   "id": "man021-66",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -584,7 +584,7 @@
    "fonte": "Santos, item 3.2.1, PDF 30"
   },
   {
-   "id": "man021-32",
+   "id": "man021-67",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
@@ -602,7 +602,7 @@
    "fonte": "Santos, item 3.2.2, PDF 30–32"
   },
   {
-   "id": "man021-33",
+   "id": "man021-68",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -620,7 +620,7 @@
    "fonte": "Santos, item 3.2.2, PDF 32"
   },
   {
-   "id": "man021-34",
+   "id": "man021-69",
    "bloco": 2,
    "tipo": "Conceito",
    "nivel": "dificil",
@@ -638,7 +638,7 @@
    "fonte": "Santos, item 3.2.3, PDF 32"
   },
   {
-   "id": "man021-35",
+   "id": "man021-70",
    "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "dificil",
@@ -656,7 +656,7 @@
    "fonte": "Santos, item 3.2.5, PDF 34"
   },
   {
-   "id": "man021-36",
+   "id": "man021-71",
    "bloco": 2,
    "tipo": "Cálculo",
    "nivel": "dificil",
@@ -674,7 +674,7 @@
    "fonte": "Santos, item 3.2.5, PDF 34"
   },
   {
-   "id": "man021-37",
+   "id": "man021-72",
    "bloco": 2,
    "tipo": "Associação",
    "nivel": "dificil",
